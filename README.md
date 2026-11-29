@@ -75,7 +75,7 @@ Run in PowerShell from this folder:
 
 ```powershell
 New-Item -ItemType Directory -Force dist | Out-Null
-Copy-Item *.html,style.css,app.js,projects.js,vote.js,.nojekyll -Destination dist -Force
+Copy-Item *.html,style.css,app.js,projects.js,vote.js,page-views.js,.nojekyll -Destination dist -Force
 Copy-Item img -Destination dist -Recurse -Force
 ```
 
@@ -93,6 +93,10 @@ from haniho_poll.votes
 group by choice
 order by votes desc, choice;
 ```
+
+## Enable page view counts
+
+Run `page-views.sql` in the Supabase SQL Editor. Each page footer shows its total after the first counted visit. Supabase stores one aggregate row per page without individual visit records, and the browser reuses its last total for 30 minutes in the same tab. The numbers measure page views and can include repeat visitors. When adding a page, register its slug in the SQL allowlist and give it the matching `data-page-views` footer and `page-views.js` script.
 
 ## Free hosting
 
