@@ -414,7 +414,7 @@ window.HAKO_PROJECTS = [
     "description": "Kiếm Hiệp: Phong Trần Luyến Khúc là một tựa game RPG mang đậm phong cách võ hiệp cổ điển xen lẫn yếu tố ngôn tình lãng mạn, tái hiện một thế giới giang hồ đầy biến động nhưng cũng không kém phần thơ mộng.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "version": "1.0",
-    "releaseNotes": "Bản dịch Việt hóa Blades of Jianghu.",
+    "releaseNotes": "Bản dịch Việt hóa Blades of Jianghu. Bản vá yêu cầu game v1.18 dành cho Windows x64 (DLsite), BepInEx 6 cho Unity IL2CPP x64 và XUnity.AutoTranslator bản BepInEx IL2CPP.",
     "sourceLabel": "Facebook · Bài viết cộng đồng",
     "sourceUrl": "https://www.facebook.com/groups/2390405871734944/permalink/2409937889781742/",
     "downloads": [
@@ -473,7 +473,7 @@ window.HAKO_PROJECTS = [
     "description": "Đại kết cục của dòng game Rance huyền thoại sau gần 3 thập kỷ. Cuộc chiến tổng lực giữa nhân loại và Ma vương giới với quy mô hoành tráng chưa từng có.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "version": "1.0",
-    "releaseNotes": "Bản Việt hóa Rance X — Quyết Chiến v1.0 đã ra mắt. Bản vá bổ sung phím tắt để thao tác trong trận, chỉnh đội hình trước trận và chọn đường trên bản đồ nhiệm vụ. Cảm ơn Đức Trần và Mango-chan đã giúp chơi thử bản Việt hóa.",
+    "releaseNotes": "Bản Việt hóa Rance X — Quyết Chiến v1.0 đã dịch 100% nội dung game, bao gồm giao diện và phụ đề trước phim mở đầu (OP). Cần cài đặt game gốc tiếng Nhật phiên bản 1.0.4 trước khi áp dụng bản vá. Bản vá bổ sung phím tắt để thao tác trong trận, chỉnh đội hình trước trận và chọn đường trên bản đồ nhiệm vụ. Cảm ơn Đức Trần và Mango-chan đã giúp chơi thử bản Việt hóa.",
     "controlsTitle": "Phím tắt thêm trong bản Việt hóa",
     "controlsCaption": "Phím tắt theo màn hình",
     "controls": [
