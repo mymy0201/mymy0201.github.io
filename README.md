@@ -36,6 +36,8 @@ No project-specific version, progress, release date or patch size has been inven
 
 ## Artwork
 
+The voting thumbnails show [Rance X](https://www.alicesoft.com/rance10/), [Daiteikoku](https://enquete.alicesoft.com/daiteikoku/special2_15.html), [Baldr Heart](https://flagments.jp/collabo/giga_final/), and [Amayui Labyrinth Meister](https://home.gamer.com.tw/artwork.php?sn=5015898).
+
 All three images are real product artwork or a game screenshot, downloaded on 26 October 2026. No AI-generated artwork is used. Images are displayed with object-fit: contain so the original covers remain uncropped. Original game images replace the unrelated Rewrite template image and avatar on the active pages.
 
 | Local file | Image | Source page | Original asset |
@@ -79,7 +81,7 @@ Copy-Item img -Destination dist -Recurse -Force
 
 ## Enable shared project voting
 
-1. Run `poll.sql` in the Supabase project's SQL Editor.
+1. Run `poll.sql` followed by `poll-counts.sql` in the Supabase project's SQL Editor. For an existing poll, run only `poll-counts.sql` to enable public per-series totals.
 2. In `vote.html`, set `data-poll-url` to the Supabase project URL and `data-poll-key` to its browser publishable key. The page keeps submissions disabled until both are set. [Supabase API setup](https://supabase.com/docs/guides/api/creating-routes)
 3. Deploy the updated static site. For deployments from `dist/`, refresh it after configuring the page.
 

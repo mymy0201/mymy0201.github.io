@@ -5,6 +5,8 @@
   const ballot = document.querySelector('#ballot');
   const recommendation = document.querySelector('#recommendation');
   const voteStatus = document.querySelector('#vote-status');
+  const countStatus = document.querySelector('#count-status');
+  const counts = ballot.querySelectorAll('[data-choice]');
   const recommendationStatus = document.querySelector('#recommendation-status');
   const details = document.querySelector('#recommendations');
   const list = document.querySelector('#recommendation-list');
@@ -22,6 +24,27 @@
     if (!response.ok) throw new Error('Poll request failed');
     return response.json();
   }
+
+  let countRequest = 0;
+  async function loadCounts() {
+    const currentRequest = ++countRequest;
+    countStatus.textContent = 'Đang tải số lượt bình chọn…';
+    try {
+      const totals = await request('haniho_vote_counts', {});
+      if (currentRequest !== countRequest) return;
+      const format = new Intl.NumberFormat('vi-VN');
+      for (const count of counts) {
+        count.textContent = format.format(totals[count.dataset.choice] ?? 0) + ' phiếu';
+      }
+      countStatus.textContent = '';
+    } catch {
+      if (currentRequest !== countRequest) return;
+      for (const count of counts) count.textContent = '';
+      countStatus.textContent = 'Chưa thể tải số lượt bình chọn.';
+    }
+  }
+
+  loadCounts();
 
   let voter;
   try {
@@ -48,7 +71,9 @@
       const savedChoice = await request('haniho_cast_vote', { voter, choice });
       ballot.elements.series.value = savedChoice;
       const selected = ballot.querySelector('input:checked');
-      voteStatus.textContent = 'Bình chọn của bạn đã được ghi nhận. ' + selected.labels[0].textContent.trim();
+      voteStatus.textContent = 'Bình chọn của bạn đã được ghi nhận. ' +
+        selected.labels[0].querySelector('.poll-option-name').textContent;
+      loadCounts();
     } catch {
       ballotFields.disabled = false;
       voteStatus.textContent = 'Chưa thể xác nhận bình chọn. Vui lòng thử lại.';

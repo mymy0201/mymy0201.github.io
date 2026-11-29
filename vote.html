@@ -12,7 +12,10 @@
 <header class="homepage-nav-bar">
   <div class="container homepage-nav-inner">
     <a class="nav-brand" href="index.html"><span class="brand-mark">H</span> HANIHO</a>
-    <a class="poll-nav-link" href="index.html">Trang chủ</a>
+    <nav class="poll-page-nav" aria-label="Điều hướng chính">
+      <a href="index.html">Trang chủ</a>
+      <a class="poll-nav-link" href="vote.html" aria-current="page">Bình chọn</a>
+    </nav>
   </div>
 </header>
 <main class="container poll-page">
@@ -20,13 +23,34 @@
   <form id="ballot" class="poll-panel">
     <fieldset disabled>
       <legend>Bạn muốn Haniho thực hiện dự án nào tiếp theo?</legend>
-      <label><input type="radio" name="series" value="rance" required> Rance series (Alicesoft)</label>
-      <label><input type="radio" name="series" value="dai"> Dai series (Alicesoft)</label>
-      <label><input type="radio" name="series" value="baldr"> Baldr series (Giga)</label>
-      <label><input type="radio" name="series" value="meister"> Meister series (Eushully)</label>
+      <label class="poll-option">
+        <input type="radio" name="series" value="rance" required>
+        <img src="img/poll/rance-x.webp" width="88" height="56" alt="">
+        <span><strong class="poll-option-name">Rance series (Alicesoft)</strong><small>Rance X</small></span>
+        <span class="poll-count" data-choice="rance"></span>
+      </label>
+      <label class="poll-option">
+        <input type="radio" name="series" value="dai">
+        <img src="img/poll/daiteikoku.webp" width="88" height="56" alt="">
+        <span><strong class="poll-option-name">Dai series (Alicesoft)</strong><small>Daiteikoku</small></span>
+        <span class="poll-count" data-choice="dai"></span>
+      </label>
+      <label class="poll-option">
+        <input type="radio" name="series" value="baldr">
+        <img src="img/poll/baldr-heart.webp" width="88" height="56" alt="">
+        <span><strong class="poll-option-name">Baldr series (Giga)</strong><small>Baldr Heart</small></span>
+        <span class="poll-count" data-choice="baldr"></span>
+      </label>
+      <label class="poll-option">
+        <input type="radio" name="series" value="meister">
+        <img src="img/poll/amayui-labyrinth-meister.webp" width="88" height="56" alt="">
+        <span><strong class="poll-option-name">Meister series (Eushully)</strong><small>Amayui Labyrinth Meister</small></span>
+        <span class="poll-count" data-choice="meister"></span>
+      </label>
       <button type="submit">Gửi bình chọn</button>
     </fieldset>
     <p role="status" id="vote-status">Bình chọn hiện chưa mở.</p>
+    <p role="status" id="count-status"></p>
   </form>
   <section class="poll-panel" aria-labelledby="recommendation-heading">
     <h2 id="recommendation-heading">Đề xuất dự án khác</h2>
