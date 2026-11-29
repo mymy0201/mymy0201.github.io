@@ -973,6 +973,28 @@ footer a:hover {
   z-index: 90;
 }
 
+.series-filter:not(:empty) {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-block: 16px;
+  color: #eee;
+}
+
+.series-filter select {
+  color: inherit;
+  background: #252525;
+  border: 1px solid #777;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font: inherit;
+}
+
+#banners.banner-gallery .project-banner[hidden] {
+  display: none;
+}
+
 .homepage-nav-inner {
   display: flex;
   align-items: center;

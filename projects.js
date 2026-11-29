@@ -4,22 +4,22 @@ window.HAKO_PROJECTS = [
     "id": "vestaria",
     "screenshots": [
       {
-        "src": "img/857400250_30126556173599748_5366072847796714907_n.jpg",
+        "src": "img/vestaria-saga-i-plus/screenshots/01.jpg",
         "caption": "Đối thoại tại cổng thành"
       },
       {
-        "src": "img/857806080_30126581676930531_6371710890894986514_n.jpg",
+        "src": "img/vestaria-saga-i-plus/screenshots/02.jpg",
         "caption": "Thông tin nhân vật Dune"
       },
       {
-        "src": "img/856857538_30126559246932774_7136072977704277133_n.jpg",
+        "src": "img/vestaria-saga-i-plus/screenshots/03.jpg",
         "caption": "Chương 2 — Đảo hải tặc"
       }
     ],
     "page": "vestaria-saga-i-plus.html",
-    "banner": "img/vestaria-banner.jpg",
+    "banner": "img/vestaria-saga-i-plus/cover/banner.jpg",
     "bannerAlt": "Ảnh chụp gameplay Vestaria Saga I+",
-    "gridImage": "img/vestaria-grid.jpg",
+    "gridImage": "img/vestaria-saga-i-plus/cover/poster.jpg",
     "artworkSource": "https://automaton-media.com/articles/newsjp/20240425-291095/",
     "artworkCredit": "AUTOMATON · Vestaria Saga I+",
     "title": "Vestaria Saga I+",
@@ -167,32 +167,33 @@ window.HAKO_PROJECTS = [
         "Thoát",
         "Esc"
       ]
-    ]
+    ],
+    "series": "Vestaria"
   },
   {
     "id": "rance",
     "screenshots": [
       {
-        "src": "img/860150597_30169473419308023_6214584365153630648_n.jpg",
+        "src": "img/kichikuou-rance/screenshots/01.jpg",
         "caption": "Đối thoại giữa Rance và Soul Less"
       },
       {
-        "src": "img/858357192_30169509339304431_5173334059944878090_n.jpg",
+        "src": "img/kichikuou-rance/screenshots/02.jpg",
         "caption": "Thông tin nhân vật Shizuka Masou"
       },
       {
-        "src": "img/860021717_30169523169303048_2378545015233429767_n.jpg",
+        "src": "img/kichikuou-rance/screenshots/03.jpg",
         "caption": "Giao diện chiến đấu"
       },
       {
-        "src": "img/864303195_30169481579307207_3052704232320775067_n.jpg",
+        "src": "img/kichikuou-rance/screenshots/04.jpg",
         "caption": "Thông tin công thành"
       }
     ],
     "page": "kichikuou-rance.html",
-    "banner": "img/rance-banner.jpg",
+    "banner": "img/kichikuou-rance/cover/banner.jpg",
     "bannerAlt": "Bìa gốc Kichikuou Rance của AliceSoft",
-    "gridImage": "img/rance-grid.jpg",
+    "gridImage": "img/kichikuou-rance/cover/poster.jpg",
     "artworkSource": "https://stash.games/games/kichikuou-rance",
     "artworkCredit": "IGDB / Stash · Kichikuou Rance",
     "title": "Kichikuou Rance",
@@ -206,17 +207,24 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Một nhánh truyện giả định trong thế giới Rance, nơi chiến tranh và tham vọng mở ra trên quy mô vương quốc. Trò chơi kết hợp quản lý lực lượng, chinh phục lãnh thổ và những lựa chọn dẫn đến nhiều diễn biến khác nhau.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
-    "version": "0.8",
-    "releaseNotes": "Kichikuou Rance Việt hóa v0.8 [PC]",
+    "version": "1.0",
+    "releaseNotes": "Kichikuou Rance Việt hóa v1.0 [PC]",
     "sourceLabel": "AliceSoft",
     "sourceUrl": "https://www.alicesoft.com/",
     "downloads": [
       {
-        "label": "Tải Kichikuou Rance Việt hóa v0.8 · PC",
-        "url": "https://drive.google.com/file/d/1A9xwXcG9QFZh2xG1RnI9h0Xfey_6zR2W/view?usp=drive_link"
+        "label": "Tải Kichikuou Rance Việt hóa v1.0 · PC",
+        "url": "https://drive.google.com/file/d/1285iwtbB69V6vDdtPhjKLOb_lHCdZnmo/view?usp=sharing"
       }
     ],
     "changelog": [
+      {
+        "title": "Phiên bản 1.0",
+        "items": [
+          "Biên tập lại toàn bộ kịch bản.",
+          "Thêm cơ chế tự động ngắt dòng theo từ."
+        ]
+      },
       {
         "title": "Phiên bản 0.8",
         "items": [
@@ -236,32 +244,33 @@ window.HAKO_PROJECTS = [
         "linkLabel": "Tải xsystem35 cho Android ↗",
         "url": "https://github.com/kichikuou/xsystem35-sdl2/releases"
       }
-    ]
+    ],
+    "series": "Rance"
   },
   {
     "id": "renalith",
     "screenshots": [
       {
-        "src": "img/renalith-screenshot-1.webp",
+        "src": "img/renalith-saga/screenshots/01.webp",
         "caption": "Đồn sơn tặc"
       },
       {
-        "src": "img/renalith-screenshot-2.webp",
+        "src": "img/renalith-saga/screenshots/02.webp",
         "caption": "Giao chiến với giáp ma và nút Auto"
       },
       {
-        "src": "img/renalith-screenshot-3.webp",
+        "src": "img/renalith-saga/screenshots/03.webp",
         "caption": "Bản đồ hầm ngục"
       },
       {
-        "src": "img/renalith-screenshot-4.webp",
+        "src": "img/renalith-saga/screenshots/04.webp",
         "caption": "Đối thoại với Yogiri"
       }
     ],
     "page": "renalith-saga.html",
-    "banner": "img/renalith-banner.jpg",
+    "banner": "img/renalith-saga/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Renalith Saga của CHERIS SOFT",
-    "gridImage": "img/renalith-grid.jpg",
+    "gridImage": "img/renalith-saga/cover/poster.jpg",
     "artworkSource": "https://www.dlsite.com/maniax/work/=/product_id/RJ235129.html",
     "artworkCredit": "DLsite · Renalith Saga",
     "title": "Renalith Saga",
@@ -275,7 +284,7 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Theo chân Renalith trong hành trình giành lại quê hương. Một cuộc phiêu lưu nhập vai fantasy với những cuộc gặp gỡ, thử thách và câu chuyện về một miền đất cần được cứu lấy.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên. Bản vá yêu cầu game gốc tiếng Nhật.",
-    "version": "Chưa công bố",
+    "version": "1.0",
     "releaseNotes": "Bản Việt hóa chuyển game sang Ponscripter để hỗ trợ tiếng Việt và bổ sung nút Auto.",
     "sourceLabel": "DLsite · Trang sản phẩm (18+)",
     "sourceUrl": "https://www.dlsite.com/maniax/work/=/product_id/RJ235129.html",
@@ -294,32 +303,33 @@ window.HAKO_PROJECTS = [
         "title": "Dùng chế độ đánh tự động",
         "text": "Nhấn Auto để nhân vật tự chọn quái ngoài cùng bên trái và tấn công. Chế độ tự động dừng khi trận chiến kết thúc hoặc khi bạn nhấn chuột phải."
       }
-    ]
+    ],
+    "series": "Renalith Saga"
   },
   {
     "id": "vestaria2",
     "screenshots": [
       {
-        "src": "img/vestaria2-screenshot-1.webp",
+        "src": "img/vestaria-saga-ii-remake/screenshots/01.webp",
         "caption": "Màn hình tựa game"
       },
       {
-        "src": "img/vestaria2-screenshot-2.webp",
+        "src": "img/vestaria-saga-ii-remake/screenshots/02.webp",
         "caption": "Lời dẫn mở đầu"
       },
       {
-        "src": "img/vestaria2-screenshot-3.webp",
+        "src": "img/vestaria-saga-ii-remake/screenshots/03.webp",
         "caption": "Màn hình chỉ số của Ashram"
       },
       {
-        "src": "img/vestaria2-screenshot-4.webp",
+        "src": "img/vestaria-saga-ii-remake/screenshots/04.webp",
         "caption": "Sujata giao chiến với oan hồn nghĩa địa"
       }
     ],
     "page": "vestaria-saga-ii-remake.html",
-    "banner": "img/vestaria2-banner.jpg",
+    "banner": "img/vestaria-saga-ii-remake/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Vestaria Saga II Remake",
-    "gridImage": "img/vestaria2-grid.jpg",
+    "gridImage": "img/vestaria-saga-ii-remake/cover/poster.jpg",
     "artworkSource": "https://store.steampowered.com/app/1811600/Vestaria_Saga_II_The_Sacred_Sword_of_Silvanister/",
     "artworkCredit": "Steam · Vestaria Saga II",
     "title": "Vestaria Saga II Remake",
@@ -363,32 +373,33 @@ window.HAKO_PROJECTS = [
         "title": "Chạy bản Việt hóa",
         "text": "Giải nén tệp tải về, rồi chạy game.exe trong thư mục vừa giải nén để chơi."
       }
-    ]
+    ],
+    "series": "Vestaria"
   },
   {
     "id": "jianghu",
     "screenshots": [
       {
-        "src": "img/jianghu-screenshot-1.webp",
+        "src": "img/blades-of-jianghu/screenshots/01.webp",
         "caption": "Menu chính tiếng Việt"
       },
       {
-        "src": "img/jianghu-screenshot-2.webp",
+        "src": "img/blades-of-jianghu/screenshots/02.webp",
         "caption": "Bản đồ trấn Ngọc Khê"
       },
       {
-        "src": "img/jianghu-screenshot-3.webp",
+        "src": "img/blades-of-jianghu/screenshots/03.webp",
         "caption": "Giao diện chiến đấu và nút Auto"
       },
       {
-        "src": "img/jianghu-screenshot-4.webp",
+        "src": "img/blades-of-jianghu/screenshots/04.webp",
         "caption": "Cảnh truyện dưới ánh trăng"
       }
     ],
     "page": "blades-of-jianghu.html",
-    "banner": "img/jianghu-banner.jpg",
+    "banner": "img/blades-of-jianghu/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Blades of Jianghu",
-    "gridImage": "img/jianghu-grid.jpg",
+    "gridImage": "img/blades-of-jianghu/cover/poster.jpg",
     "artworkSource": "https://store.steampowered.com/app/2179300/Blades_of_Jianghu_Ballad_of_Wind_and_Dust/",
     "artworkCredit": "Steam · Blades of Jianghu",
     "title": "Blades of Jianghu",
@@ -421,32 +432,33 @@ window.HAKO_PROJECTS = [
           "Ghi nhớ tốc độ hoạt ảnh và thêm chế độ Auto để tự động dùng tiếp combo hiện tại. Nhấn F để bật hoặc tắt nhanh."
         ]
       }
-    ]
+    ],
+    "series": "Blades of Jianghu"
   },
   {
     "id": "rance-x",
     "screenshots": [
       {
-        "src": "img/rance-x-screenshot-1.webp",
+        "src": "img/rance-x/screenshots/01.webp",
         "caption": "Bản đồ tình hình chiến sự"
       },
       {
-        "src": "img/rance-x-screenshot-2.webp",
+        "src": "img/rance-x/screenshots/02.webp",
         "caption": "Nhiệm vụ Trinh sát mặt đất"
       },
       {
-        "src": "img/rance-x-screenshot-3.webp",
+        "src": "img/rance-x/screenshots/03.webp",
         "caption": "Màn hình chuẩn bị chiến đấu"
       },
       {
-        "src": "img/rance-x-screenshot-4.webp",
+        "src": "img/rance-x/screenshots/04.webp",
         "caption": "Màn hình lập đội"
       }
     ],
     "page": "rance-x.html",
-    "banner": "img/rance-x-banner.jpg",
+    "banner": "img/rance-x/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Rance X của AliceSoft",
-    "gridImage": "img/rance-x-grid.jpg",
+    "gridImage": "img/rance-x/cover/poster.jpg",
     "artworkSource": "https://www.alicesoft.com/rance10/",
     "artworkCredit": "AliceSoft · Rance X",
     "title": "Rance X",
@@ -460,53 +472,94 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Đại kết cục của dòng game Rance huyền thoại sau gần 3 thập kỷ. Cuộc chiến tổng lực giữa nhân loại và Ma vương giới với quy mô hoành tráng chưa từng có.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
-    "version": "Sắp ra mắt",
-    "releaseNotes": "Dự án Việt hóa Rance X đang được chuẩn bị (coming soon). Thông tin bản vá sẽ được cập nhật sớm.",
+    "version": "1.0",
+    "releaseNotes": "Bản Việt hóa Rance X — Quyết Chiến v1.0 đã ra mắt. Bản vá bổ sung phím tắt để thao tác trong trận, chỉnh đội hình trước trận và chọn đường trên bản đồ nhiệm vụ. Cảm ơn Đức Trần và Mango-chan đã giúp chơi thử bản Việt hóa.",
+    "controlsTitle": "Phím tắt thêm trong bản Việt hóa",
+    "controlsCaption": "Phím tắt theo màn hình",
+    "controls": [
+      [
+        "Trong trận, khi đang chọn lệnh",
+        "Kết thúc lượt (Turn End)",
+        "E"
+      ],
+      [
+        "Trong trận, khi đang chọn lệnh",
+        "Phòng thủ (Defense)",
+        "D"
+      ],
+      [
+        "Trong trận, khi đang chọn lệnh",
+        "Đổi đội hình giữa trận (SWAP)",
+        "Q"
+      ],
+      [
+        "Trong trận, khi đang chọn lệnh",
+        "Đánh lại từ đầu (MENU → Retry). Game sẽ hỏi xác nhận.",
+        "R"
+      ],
+      [
+        "Màn thông tin trước trận, khi nút Bắt đầu còn bấm được",
+        "Mở màn lập đội (Form squad) để chỉnh đội hình trước khi đánh.",
+        "F"
+      ],
+      [
+        "Màn thông tin trận tự động",
+        "Đổi ngẫu nhiên một lần (One-Time Reroll). Chỉ dùng được một lần mỗi trận.",
+        "F"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi các nút chọn đường đã hiện",
+        "Chọn đường thứ 1, 2 hoặc 3 tính từ trên xuống. Dùng được cả cụm phím số bên phải.",
+        "1 / 2 / 3"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chỉ có một nút chọn đường",
+        "Chọn ngay đường duy nhất.",
+        "E"
+      ]
+    ],
     "sourceLabel": "AliceSoft · Trang sản phẩm",
     "sourceUrl": "https://www.alicesoft.com/rance10/",
     "downloads": [
       {
         "label": "Tải Rance X Việt hóa (Google Drive)",
         "url": "https://drive.google.com/file/d/1QN2yn5ItCSdI-kIQJ6_6sZVA7Pr1gExg/view?usp=drive_link"
-      },
-      {
-        "label": "Tải Font tiếng Việt (Google Drive)",
-        "url": "https://drive.google.com/file/d/1yhPZvKIBcI3l-oiRDZlwQZsKoKd0nHNW/view?usp=sharing"
       }
-    ]
+    ],
+    "series": "Rance"
   },
   {
     "id": "gloria",
     "screenshots": [
       {
-        "src": "img/gloria-screenshot-1.webp",
+        "src": "img/gloria-union/screenshots/01.webp",
         "caption": "Đoạn phim mở đầu"
       },
       {
-        "src": "img/gloria-screenshot-2.webp",
+        "src": "img/gloria-union/screenshots/02.webp",
         "caption": "Pinger trong chương 1"
       },
       {
-        "src": "img/gloria-screenshot-3.webp",
+        "src": "img/gloria-union/screenshots/03.webp",
         "caption": "Chọn thẻ chiến thuật"
       },
       {
-        "src": "img/gloria-screenshot-4.webp",
+        "src": "img/gloria-union/screenshots/04.webp",
         "caption": "Ishut giao chiến với lính gác"
       },
       {
-        "src": "img/gloria-screenshot-5.webp",
+        "src": "img/gloria-union/screenshots/05.webp",
         "caption": "Kích hoạt Thunder Bolt"
       },
       {
-        "src": "img/gloria-screenshot-6.webp",
+        "src": "img/gloria-union/screenshots/06.webp",
         "caption": "Kết quả giao chiến"
       }
     ],
     "page": "gloria-union.html",
-    "banner": "img/gloria-banner.jpg",
+    "banner": "img/gloria-union/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Gloria Union: Twin Fates in Blue Ocean",
-    "gridImage": "img/gloria-grid.jpg",
+    "gridImage": "img/gloria-union/cover/poster.jpg",
     "artworkSource": "https://www.sting.co.jp/game/ships/",
     "artworkCredit": "Sting · Gloria Union FHD Edition",
     "title": "Gloria Union",
@@ -521,7 +574,7 @@ window.HAKO_PROJECTS = [
     "description": "Gloria Union: Twin Fates in Blue Ocean — Phiêu lưu chiến thuật theo lượt trên biển cả cùng thủy thủ đoàn trẻ tuổi. Phần tiếp nối tinh thần của Yggdra Union với hệ thống Union đặc trưng và đồ họa FHD.",
     "note": "Bản vá này cần tệp APK Android gốc của Gloria Union FHD Edition.",
     "version": "1.0",
-    "releaseNotes": "Gloria Union Việt hóa — phiên bản 1.0, dịch bởi cộng đồng Fire Emblem Việt Nam.",
+    "releaseNotes": "Gloria Union Việt hóa — phiên bản 1.0.",
     "sourceLabel": "Facebook · Fire Emblem Việt Nam",
     "sourceUrl": "https://www.facebook.com/groups/858372374288786/posts/28698220599877256/",
     "downloads": [
@@ -535,6 +588,7 @@ window.HAKO_PROJECTS = [
         "title": "Cài bản vá trên Android",
         "text": "Giải nén tệp RAR và làm theo README đi kèm. Dùng xdelta3 để áp dụng bản vá lên APK gốc. Trên Android, bạn có thể dùng UniPatcher."
       }
-    ]
+    ],
+    "series": "Gloria Union"
   }
 ];

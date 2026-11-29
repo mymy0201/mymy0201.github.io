@@ -20,6 +20,7 @@
 
   const gallery = document.querySelector('#banners');
   if (gallery) {
+    const cards = [];
     projects.forEach(project => {
       const banner = el('a', 'project-banner banner-' + project.id);
       banner.href = project.page;
@@ -51,7 +52,32 @@
       if (project.age) content.append(el('span', 'banner-age', project.age));
       banner.append(content, el('span', 'banner-open', 'Xem dự án →'));
       gallery.append(banner);
+      cards.push({ banner, series: project.series });
     });
+
+    const filter = document.querySelector('#series-filter');
+    if (filter) {
+      const label = el('label', '', 'Dòng game');
+      label.htmlFor = 'project-series';
+      const select = el('select');
+      select.id = 'project-series';
+      select.setAttribute('aria-controls', 'banners');
+      const all = el('option', '', 'Tất cả');
+      all.value = '';
+      select.append(all);
+      const groups = [...new Set(cards.map(card => card.series))];
+      groups.sort((a, b) => a.localeCompare(b, 'vi')).forEach(series => {
+        const option = el('option', '', series);
+        option.value = series;
+        select.append(option);
+      });
+      select.addEventListener('change', () => {
+        cards.forEach(({ banner, series }) => {
+          banner.hidden = Boolean(select.value && select.value !== series);
+        });
+      });
+      filter.append(label, select);
+    }
 
     /* ── Interactive features for homepage ── */
     initViewSwitcher();
@@ -195,10 +221,10 @@
         guide.append(block);
       });
       if (project.controls?.length) {
-        guide.append(el('h3', 'controls-title', 'Điều khiển mặc định — SRPG Studio'));
+        guide.append(el('h3', 'controls-title', project.controlsTitle || 'Điều khiển mặc định — SRPG Studio'));
         const wrapper = el('div', 'controls-wrapper');
         const table = el('table', 'controls-table');
-        const caption = el('caption', '', 'Bàn phím mặc định của engine SRPG');
+        const caption = el('caption', '', project.controlsCaption || 'Bàn phím mặc định của engine SRPG');
         const head = el('thead'); const header = el('tr');
         ['Thiết lập', 'Thao tác', 'Phím'].forEach(label => { const cell = el('th', '', label); cell.scope = 'col'; header.append(cell); }); head.append(header);
         const body = el('tbody');

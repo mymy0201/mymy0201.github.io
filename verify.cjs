@@ -11,7 +11,7 @@ class Element {
 }
 const flatten = node => [node, ...node.children.flatMap(flatten)];
 function render(id) {
-  const roots = id ? { '#project-list': new Element('div'), '#download-list': new Element('div'), '#project-guide-content': new Element('div'), '#screenshot-list': new Element('div'), '#image-viewer': new Element('dialog'), '#viewer-image': new Element('img'), '#viewer-caption': new Element('p'), '#viewer-count': new Element('span'), '#viewer-close': new Element('button'), '#viewer-prev': new Element('button'), '#viewer-next': new Element('button') } : { '#banners': new Element('main') };
+  const roots = id ? { '#project-list': new Element('div'), '#download-list': new Element('div'), '#project-guide-content': new Element('div'), '#screenshot-list': new Element('div'), '#image-viewer': new Element('dialog'), '#viewer-image': new Element('img'), '#viewer-caption': new Element('p'), '#viewer-count': new Element('span'), '#viewer-close': new Element('button'), '#viewer-prev': new Element('button'), '#viewer-next': new Element('button') } : { '#banners': new Element('main'), '#series-filter': new Element('div') };
   const context = { window: {}, URL, document: { body: { dataset: { project: id } }, createElement: tag => new Element(tag), querySelector: selector => roots[selector] || null } };
   vm.createContext(context);
   vm.runInContext(fs.readFileSync('projects.js','utf8'),context);
@@ -20,6 +20,14 @@ function render(id) {
 }
 const home = render();
 assert.equal(home.roots['#banners'].children.length,home.context.window.HAKO_PROJECTS.length);
+const seriesFilter = home.roots['#series-filter'].children.find(node => node.tag === 'select');
+for (const series of ['Vestaria', 'Rance', '']) {
+  seriesFilter.value = series;
+  seriesFilter.events.change();
+  const visible = home.roots['#banners'].children.filter(card => !card.hidden);
+  assert.equal(visible.length, series ? 2 : 7);
+  assert(visible.every(card => !series || home.context.window.HAKO_PROJECTS.find(project => project.page === card.href).series === series));
+}
 const homepage = fs.readFileSync('index.html','utf8');
 assert(!homepage.includes('id="downloads"'));
 assert(!homepage.includes('id="project-list"'));
@@ -62,9 +70,10 @@ for (const project of home.context.window.HAKO_PROJECTS) {
 }
 console.log('PASS: local JPEG assets, detail-page images and artwork credits, no unrelated template art, matching deployed images.');
 
-for (const [id, count] of [['vestaria',3],['rance',4],['renalith',4],['gloria',6],['vestaria2',4],['jianghu',4],['rance-x',4]]) {
+for (const { id } of home.context.window.HAKO_PROJECTS) {
   const { roots, context }=render(id);
   const project=context.window.HAKO_PROJECTS.find(p=>p.id===id);
+  const count = project.screenshots.length;
   const cards=roots['#screenshot-list'].children.filter(node=>node.tag==='figure');
   assert.equal(cards.length,count);
   for(const shot of project.screenshots) {
@@ -88,7 +97,7 @@ for (const [id, count] of [['vestaria',3],['rance',4],['renalith',4],['gloria',6
 }
 console.log('PASS: All project screenshot galleries, image files, enlarged viewer, previous/next wrap, arrow keys, close and normal new-tab behavior.');
 
-for (const [id, version, fileId] of [['rance','0.8','1A9xwXcG9QFZh2xG1RnI9h0Xfey_6zR2W'],['vestaria','1.0','1FccgbILy9kiOHPJW_T_xcpESbPp9FjqF']]) {
+for (const [id, version, fileId] of [['rance','1.0','1285iwtbB69V6vDdtPhjKLOb_lHCdZnmo'],['vestaria','1.0','1FccgbILy9kiOHPJW_T_xcpESbPp9FjqF']]) {
   const { roots, context } = render(id);
   const project = context.window.HAKO_PROJECTS.find(item=>item.id===id);
   assert.equal(project.version,version);
@@ -111,3 +120,10 @@ assert(vestariaNotes.some(node => node.tag === 'a' && node.textContent === 'Trun
 const vestaria2Notes = flatten(render('vestaria2').roots['#download-list']);
 assert(vestaria2Notes.some(node => node.textContent?.includes('Đã dịch 100%')));
 assert(vestaria2Notes.some(node => node.textContent?.includes('629') && node.textContent.includes('276')));
+
+const ranceX = render('rance-x').roots;
+assert.deepEqual(flatten(ranceX['#project-guide-content']).filter(node => node.tag === 'kbd').map(node => node.textContent),
+  ['E', 'D', 'Q', 'R', 'F', 'F', '1 / 2 / 3', 'E']);
+const ranceXDownloads = flatten(ranceX['#download-list']);
+assert.equal(ranceXDownloads.filter(node => node.tag === 'a').length, 1);
+assert(ranceXDownloads.some(node => node.textContent?.includes('Đức Trần và Mango-chan')));
