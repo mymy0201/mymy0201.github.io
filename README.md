@@ -73,8 +73,23 @@ Run in PowerShell from this folder:
 
 ```powershell
 New-Item -ItemType Directory -Force dist | Out-Null
-Copy-Item *.html,style.css,app.js,projects.js,.nojekyll -Destination dist -Force
+Copy-Item *.html,style.css,app.js,projects.js,vote.js,.nojekyll -Destination dist -Force
 Copy-Item img -Destination dist -Recurse -Force
+```
+
+## Enable shared project voting
+
+1. Run `poll.sql` in the Supabase project's SQL Editor.
+2. In `vote.html`, set `data-poll-url` to the Supabase project URL and `data-poll-key` to its browser publishable key. The page keeps submissions disabled until both are set. [Supabase API setup](https://supabase.com/docs/guides/api/creating-routes)
+3. Deploy the updated static site. For deployments from `dist/`, refresh it after configuring the page.
+
+The poll accepts one vote per browser storage profile. Recommendations are public and appear in a separate expandable list. To tally votes as the site maintainer, run:
+
+```sql
+select choice, count(*) as votes
+from haniho_poll.votes
+group by choice
+order by votes desc, choice;
 ```
 
 ## Free hosting
