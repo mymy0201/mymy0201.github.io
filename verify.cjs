@@ -19,7 +19,7 @@ function render(id) {
   return { roots, context };
 }
 const home = render();
-assert.equal(home.roots['#banners'].children.length,3);
+assert.equal(home.roots['#banners'].children.length,home.context.window.HAKO_PROJECTS.length);
 const homepage = fs.readFileSync('index.html','utf8');
 assert(!homepage.includes('id="downloads"'));
 assert(!homepage.includes('id="project-list"'));
@@ -31,17 +31,23 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   assert.equal(roots['#download-list'].children.length,1);
   assert.equal(roots['#project-list'].children[0].id,project.id);
   assert.equal(flatten(roots['#download-list']).filter(node=>node.className==='pending').length,project.downloads.filter(item=>!item.url).length);
+  const sidebar = flatten(roots['#project-list']).find(node => node.tag === 'aside');
+  const info = flatten(sidebar);
+  assert(info.some(node => node.textContent === 'Thông tin bản Việt hóa'));
+  assert.deepEqual(info.filter(node => node.tag === 'dt').map(node => node.textContent),
+    ['Tựa gốc', 'Nhà phát triển', 'Nền tảng', 'Engine']);
+  assert(info.filter(node => node.tag === 'dd').every(node => node.textContent));
   const html=fs.readFileSync(project.page,'utf8');
   assert(html.includes(`data-project="${project.id}"`));
-  assert(html.includes(`<title>${project.title} — Hako</title>`));
+  assert(html.includes(`<title>${project.title} — Haniho</title>`));
   const ids = new Set([...html.matchAll(/id="([^"]+)"/g)].map(match=>match[1]));
   for(const root of Object.values(roots)) for(const node of flatten(root)) if(node.id) { assert(!ids.has(node.id)); ids.add(node.id); }
   for(const match of html.matchAll(/href="#([^"]+)"/g)) assert(ids.has(match[1]));
   for(const root of Object.values(roots)) for(const node of flatten(root)) if(node.href?.startsWith('#')) assert(ids.has(node.href.slice(1)));
   assert(html.includes('href="index.html"'));
 }
-for(const file of ['index.html','vestaria-saga-i-plus.html','kichikuou-rance.html','renalith-saga.html','style.css','app.js','projects.js']) assert(fs.readFileSync(file).equals(fs.readFileSync('dist/'+file)));
-console.log('PASS: banners-only homepage, three separate project URLs, isolated content and downloads, page titles, return links, anchors and deployment copies.');
+for(const file of ['index.html', ...home.context.window.HAKO_PROJECTS.map(project => project.page), 'style.css', 'app.js', 'projects.js']) assert(fs.readFileSync(file).equals(fs.readFileSync('dist/'+file)));
+console.log('PASS: banners-only homepage, separate project URLs, isolated content and downloads, page titles, return links, anchors and deployment copies.');
 for (const project of home.context.window.HAKO_PROJECTS) {
   assert(project.banner.startsWith('img/'));
   const bytes=fs.readFileSync(project.banner);
@@ -54,9 +60,9 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   assert(!html.includes('header-img-background.jpg'));
   assert(html.includes(project.artworkSource));
 }
-console.log('PASS: three real local JPEG assets, detail-page images and artwork credits, no unrelated template art, matching deployed images.');
+console.log('PASS: local JPEG assets, detail-page images and artwork credits, no unrelated template art, matching deployed images.');
 
-for (const [id, count] of [['vestaria',3],['rance',4],['renalith',0]]) {
+for (const [id, count] of [['vestaria',3],['rance',4],['renalith',4],['gloria',6],['vestaria2',4],['jianghu',4],['rance-x',4]]) {
   const { roots, context }=render(id);
   const project=context.window.HAKO_PROJECTS.find(p=>p.id===id);
   const cards=roots['#screenshot-list'].children.filter(node=>node.tag==='figure');
@@ -80,7 +86,7 @@ for (const [id, count] of [['vestaria',3],['rance',4],['renalith',0]]) {
     assert.equal(prevented,false);
   } else assert(roots['#screenshot-list'].children.some(node=>node.className==='gallery-empty'));
 }
-console.log('PASS: 3 Vestaria and 4 Rance screenshots, Renalith empty state, image files, enlarged viewer, previous/next wrap, arrow keys, close and normal new-tab behavior.');
+console.log('PASS: All project screenshot galleries, image files, enlarged viewer, previous/next wrap, arrow keys, close and normal new-tab behavior.');
 
 for (const [id, version, fileId] of [['rance','0.8','1A9xwXcG9QFZh2xG1RnI9h0Xfey_6zR2W'],['vestaria','1.0','1FccgbILy9kiOHPJW_T_xcpESbPp9FjqF']]) {
   const { roots, context } = render(id);
@@ -99,3 +105,9 @@ for (const [id, version, fileId] of [['rance','0.8','1A9xwXcG9QFZh2xG1RnI9h0Xfey
   }
 }
 console.log('PASS: verified Drive mapping, release versions, changelog entries, 15 Vestaria controls and Rance PC/Android guide.');
+
+const vestariaNotes = flatten(render('vestaria').roots['#download-list']);
+assert(vestariaNotes.some(node => node.tag === 'a' && node.textContent === 'Trung Bùi'));
+const vestaria2Notes = flatten(render('vestaria2').roots['#download-list']);
+assert(vestaria2Notes.some(node => node.textContent?.includes('Đã dịch 100%')));
+assert(vestaria2Notes.some(node => node.textContent?.includes('629') && node.textContent.includes('276')));
