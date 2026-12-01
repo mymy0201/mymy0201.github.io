@@ -43,7 +43,7 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   const info = flatten(sidebar);
   assert(info.some(node => node.textContent === 'Thông tin bản Việt hóa'));
   assert.deepEqual(info.filter(node => node.tag === 'dt').map(node => node.textContent),
-    ['Tựa gốc', 'Nhà phát triển', 'Nền tảng', 'Engine']);
+    ['Tựa gốc', 'Nhà phát triển', 'Nền tảng', 'Engine', 'Độ dài script', 'Dạng phát hành']);
   assert(info.filter(node => node.tag === 'dd').every(node => node.textContent));
   const html=fs.readFileSync(project.page,'utf8');
   assert(html.includes(`data-project="${project.id}"`));

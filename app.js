@@ -111,7 +111,9 @@
       ['Tựa gốc', project.japanese],
       ['Nhà phát triển', project.developer],
       ['Nền tảng', project.platform],
-      ['Engine', project.engine || 'Chưa xác minh']
+      ['Engine', project.engine || 'Chưa xác minh'],
+      ['Độ dài script', project.scriptLength || 'Chưa xác minh'],
+      ['Dạng phát hành', project.releaseFormat || 'Chưa xác minh']
     ];
     facts.forEach(([label, value]) => {
       const pair = el('div'); pair.append(el('dt', '', label), el('dd', '', value)); meta.append(pair);
