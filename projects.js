@@ -206,7 +206,7 @@ window.HAKO_PROJECTS = [
     "developer": "AliceSoft",
     "platform": "Windows, Android (xsystem35-sdl2)",
     "engine": "System 3.5",
-    "scriptLength": "201 tệp kịch bản .ADV",
+    "scriptLength": "82357 dòng, 201 tệp kịch bản .ADV",
     "releaseFormat": "Gói game Việt hóa chạy trực tiếp trên Windows (.ZIP)",
     "age": "18+",
     "description": "Một nhánh truyện giả định trong thế giới Rance, nơi chiến tranh và tham vọng mở ra trên quy mô vương quốc. Trò chơi kết hợp quản lý lực lượng, chinh phục lãnh thổ và những lựa chọn dẫn đến nhiều diễn biến khác nhau.",
