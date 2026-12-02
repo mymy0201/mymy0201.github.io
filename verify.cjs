@@ -25,7 +25,7 @@ for (const series of ['Vestaria', 'Rance', '']) {
   seriesFilter.value = series;
   seriesFilter.events.change();
   const visible = home.roots['#banners'].children.filter(card => !card.hidden);
-  assert.equal(visible.length, series ? 2 : 7);
+  assert.equal(visible.length, series ? 2 : 8);
   assert(visible.every(card => !series || home.context.window.HAKO_PROJECTS.find(project => project.page === card.href).series === series));
 }
 const homepage = fs.readFileSync('index.html','utf8');

@@ -30,7 +30,7 @@ window.HAKO_PROJECTS = [
     "developer": "Vestaria Project",
     "platform": "Windows, Steam Deck (Wine)",
     "engine": "SRPG Studio",
-    "scriptLength": "20 chương chính, có thêm chương phụ và các đoạn kết",
+    "scriptLength": "60.433 dòng, 61.949 từ (39.263 mục trong 107 tệp JSON)",
     "releaseFormat": "Gói Việt hóa cho PC (.RAR)",
     "age": "",
     "description": "Một cuộc phiêu lưu chiến thuật trong thế giới fantasy của Vestaria. Dẫn dắt các đơn vị qua những bản đồ theo lượt, cân nhắc từng bước đi và khám phá câu chuyện giữa những vương quốc.",
@@ -206,7 +206,7 @@ window.HAKO_PROJECTS = [
     "developer": "AliceSoft",
     "platform": "Windows, Android (xsystem35-sdl2)",
     "engine": "System 3.5",
-    "scriptLength": "82357 dòng, 201 tệp kịch bản .ADV",
+    "scriptLength": "82.357 dòng thoại (512.467 dòng tổng, ~1.173.518 từ trong 201 tệp .ADV)",
     "releaseFormat": "Gói game Việt hóa chạy trực tiếp trên Windows (.ZIP)",
     "age": "18+",
     "description": "Một nhánh truyện giả định trong thế giới Rance, nơi chiến tranh và tham vọng mở ra trên quy mô vương quốc. Trò chơi kết hợp quản lý lực lượng, chinh phục lãnh thổ và những lựa chọn dẫn đến nhiều diễn biến khác nhau.",
@@ -346,7 +346,7 @@ window.HAKO_PROJECTS = [
     "developer": "Vestaria Project",
     "platform": "Windows, Steam Deck (Wine)",
     "engine": "SRPG Studio",
-    "scriptLength": "905 trường văn bản trong đợt cập nhật 25/11/2026. Tổng số chưa xác minh.",
+    "scriptLength": "58.606 dòng, 220.166 từ (34.422 mục trong 102 tệp JSON)",
     "releaseFormat": "Gói game Việt hóa chạy trực tiếp bằng game.exe",
     "age": "",
     "description": "Phần tiếp theo và là hồi kết cho câu chuyện của Zade trong thế giới Vestaria. Lối chơi chiến thuật theo lượt chuyên sâu với các thử thách địa hình và cốt truyện hào hùng.",
@@ -604,5 +604,63 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Gloria Union"
+  },
+  {
+    "id": "amayui",
+    "page": "amayui-castle-meister.html",
+    "banner": "img/amayui-castle-meister/cover/banner.jpg",
+    "gridImage": "img/amayui-castle-meister/cover/poster.jpg",
+    "logoImage": null,
+    "bannerAlt": "Ảnh bìa Amayui Castle Meister",
+    "screenshots": [
+      {
+        "src": "img/amayui-castle-meister/screenshots/01.jpg",
+        "caption": "Amayui Castle Meister — Ảnh trong game 1"
+      },
+      {
+        "src": "img/amayui-castle-meister/screenshots/02.jpg",
+        "caption": "Amayui Castle Meister — Ảnh trong game 2"
+      },
+      {
+        "src": "img/amayui-castle-meister/screenshots/03.jpg",
+        "caption": "Amayui Castle Meister — Ảnh trong game 3"
+      },
+      {
+        "src": "img/amayui-castle-meister/screenshots/04.jpg",
+        "caption": "Amayui Castle Meister — Ảnh trong game 4"
+      }
+    ],
+    "artworkSource": "https://vndb.org/v20418",
+    "artworkCredit": "Eushully · Amayui Castle Meister (VNDB)",
+    "title": "Amayui Castle Meister",
+    "japanese": "天結いキャッスルマイスター",
+    "category": "TACTICAL RPG",
+    "symbol": "🏰",
+    "theme": "gold",
+    "developer": "Eushully",
+    "platform": "Windows",
+    "engine": "Eushully Engine (AGE)",
+    "scriptLength": "Chưa xác minh",
+    "releaseFormat": "Coming soon",
+    "age": "18+",
+    "description": "Theo chân Avaro Lucrel, một thợ thủ công bán tinh linh (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guaracuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
+    "note": "Dự án đang trong quá trình chuẩn bị (Coming soon). Trò chơi có nội dung 18+.",
+    "version": "Coming soon",
+    "releaseNotes": "Bản vá Tiếng Việt đang được chuẩn bị và sẽ cập nhật trong thời gian tới.",
+    "sourceLabel": "VNDB · Amayui Castle Meister",
+    "sourceUrl": "https://vndb.org/v20418",
+    "downloads": [
+      {
+        "label": "Bản vá Tiếng Việt (Coming soon)",
+        "url": null
+      }
+    ],
+    "installation": [
+      {
+        "title": "Trạng thái phát hành",
+        "text": "Bản vá đang được thực hiện (Coming soon). Hướng dẫn cài đặt chi tiết sẽ được bổ sung khi phát hành."
+      }
+    ],
+    "series": "Meister"
   }
 ];
