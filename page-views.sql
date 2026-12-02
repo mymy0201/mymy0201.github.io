@@ -4,12 +4,16 @@ create schema if not exists haniho_metrics;
 
 create table if not exists haniho_metrics.page_views (
   page text primary key,
-  total bigint not null default 0 check (total >= 0),
-  check (page in (
-    'index', 'vote', 'blades-of-jianghu', 'gloria-union', 'kichikuou-rance',
-    'rance-x', 'renalith-saga', 'vestaria-saga-i-plus', 'vestaria-saga-ii-remake'
-  ))
+  total bigint not null default 0 check (total >= 0)
 );
+
+-- Page allowlist: kept as a named constraint so re-running this script updates it.
+alter table haniho_metrics.page_views drop constraint if exists page_views_page_check;
+alter table haniho_metrics.page_views add constraint page_views_page_check check (page in (
+  'index', 'vote', 'amayui-castle-meister', 'blades-of-jianghu', 'gloria-union',
+  'kichikuou-rance', 'rance-x', 'renalith-saga', 'vestaria-saga-i-plus',
+  'vestaria-saga-ii-remake'
+));
 
 alter table haniho_metrics.page_views enable row level security;
 
