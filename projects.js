@@ -618,12 +618,16 @@ window.HAKO_PROJECTS = [
         "caption": "Amayui Castle Meister — Ảnh trong game 1"
       },
       {
-        "src": "img/amayui-castle-meister/screenshots/03.jpg",
+        "src": "img/amayui-castle-meister/screenshots/02.jpg",
         "caption": "Amayui Castle Meister — Ảnh trong game 2"
       },
       {
-        "src": "img/amayui-castle-meister/screenshots/04.jpg",
+        "src": "img/amayui-castle-meister/screenshots/03.jpg",
         "caption": "Amayui Castle Meister — Ảnh trong game 3"
+      },
+      {
+        "src": "img/amayui-castle-meister/screenshots/04.jpg",
+        "caption": "Amayui Castle Meister — Ảnh trong game 4"
       }
     ],
     "artworkSource": "https://vndb.org/v20418",
