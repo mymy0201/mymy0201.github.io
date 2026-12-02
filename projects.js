@@ -603,7 +603,7 @@ window.HAKO_PROJECTS = [
         "text": "Giải nén tệp RAR và làm theo README đi kèm. Dùng xdelta3 để áp dụng bản vá lên APK gốc. Trên Android, bạn có thể dùng UniPatcher."
       }
     ],
-    "series": "Gloria Union"
+    "series": "Dept. Heaven"
   },
   {
     "id": "amayui",
@@ -643,7 +643,7 @@ window.HAKO_PROJECTS = [
     "scriptLength": "Chưa xác minh",
     "releaseFormat": "Coming soon",
     "age": "18+",
-    "description": "Theo chân Avaro Lucrel, một thợ thủ công bán tinh linh (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guaracuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
+    "description": "Theo chân Avaro Lucrel, một thợ kiến tạo bán tiên (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guarakuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
     "note": "Dự án đang trong quá trình chuẩn bị (Coming soon). Trò chơi có nội dung 18+.",
     "version": "Coming soon",
     "releaseNotes": "Bản vá Tiếng Việt đang được chuẩn bị và sẽ cập nhật trong thời gian tới.",
