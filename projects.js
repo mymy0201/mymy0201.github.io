@@ -646,16 +646,10 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Theo chân Avaro Lucrel, một thợ kiến tạo bán tiên (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guarakuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
     "note": "Dự án đang trong quá trình chuẩn bị (Coming soon). Trò chơi có nội dung 18+.",
-    "version": "Coming soon",
     "releaseNotes": "Bản vá Tiếng Việt đang được chuẩn bị và sẽ cập nhật trong thời gian tới.",
     "sourceLabel": "VNDB · Amayui Castle Meister",
     "sourceUrl": "https://vndb.org/v20418",
-    "downloads": [
-      {
-        "label": "Bản vá Tiếng Việt (Coming soon)",
-        "url": null
-      }
-    ],
+    "downloads": [],
     "installation": [
       {
         "title": "Trạng thái phát hành",
@@ -669,8 +663,17 @@ window.HAKO_PROJECTS = [
     "page": "sengoku-rance.html",
     "banner": "img/sengoku-rance/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Sengoku Rance của AliceSoft",
-    "gridImage": "img/sengoku-rance/cover/banner.jpg",
-    "screenshots": [],
+    "gridImage": "img/sengoku-rance/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/sengoku-rance/screenshots/01.jpg",
+        "caption": "Gia tộc Houjou"
+      },
+      {
+        "src": "img/sengoku-rance/screenshots/02.jpg",
+        "caption": "Yuki Asakura trên bản đồ chiến dịch"
+      }
+    ],
     "artworkSource": "https://store.steampowered.com/app/3867170/Sengoku_Rance/",
     "artworkCredit": "Steam · Sengoku Rance",
     "title": "Sengoku Rance",
@@ -686,6 +689,12 @@ window.HAKO_PROJECTS = [
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "releaseNotes": "Bản Việt hóa đang được chuẩn bị.",
     "downloads": [],
+    "installation": [
+      {
+        "title": "Cài đặt bản vá",
+        "text": "Hướng dẫn cài đặt và phiên bản game tương thích sẽ được công bố khi bản vá phát hành."
+      }
+    ],
     "series": "Rance"
   }
 ];

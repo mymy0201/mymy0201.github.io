@@ -194,7 +194,6 @@
     const card = el('article', 'download-card'); card.id = `download-${project.id}`;
     card.append(el('p', 'download-project-name', project.title));
     const links = el('div', 'download-links');
-    if (!patchAvailable) links.append(comingSoon());
     project.downloads.forEach(item => {
       const url = safeUrl(item.url);
       if (url) { const link = el('a', 'download-button', `${item.label} ↗`); link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; links.append(link); }
@@ -246,7 +245,8 @@
         table.append(caption, head, body); wrapper.append(table); guide.append(wrapper);
       }
     }
-    card.append(links, notes);
+    if (project.downloads.length) card.append(links);
+    card.append(notes);
     const dList = document.querySelector('#download-list');
     if (dList) dList.append(card);
   });

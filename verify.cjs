@@ -40,9 +40,8 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   assert.equal(roots['#download-list'].children.length,1);
   const hasPatch = project.downloads.some(item => item.kind !== 'guide' && item.url);
   const banner = home.roots['#banners'].children.find(node => node.href === project.page);
-  for (const area of [banner, roots['#download-list']]) {
-    assert.equal(flatten(area).some(node => node.textContent === 'Coming soon'), !hasPatch);
-  }
+  assert.equal(flatten(banner).some(node => node.textContent === 'Coming soon'), !hasPatch);
+  assert(!flatten(roots['#download-list']).some(node => /coming soon/i.test(node.textContent ?? '')));
   assert.equal(roots['#project-list'].children[0].id,project.id);
   assert.equal(flatten(roots['#download-list']).filter(node=>node.className==='pending').length,project.downloads.filter(item=>!item.url).length);
   const sidebar = flatten(roots['#project-list']).find(node => node.tag === 'aside');
