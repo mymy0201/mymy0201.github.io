@@ -10,6 +10,8 @@
   const safeUrl = value => {
     try { const url = new URL(value); return ['https:', 'http:'].includes(url.protocol) ? url.href : null; } catch { return null; }
   };
+  const hasPatch = project => project.downloads.some(item => item.kind !== 'guide' && safeUrl(item.url));
+  const comingSoon = () => el('span', 'project-coming-soon', 'Coming soon');
   // Optional local banner images; no remote dependencies required.
   const safeImage = value => typeof value === 'string' && /^img\/[a-zA-Z0-9_./-]+$/.test(value) && !value.includes('..') ? value : null;
 
@@ -50,6 +52,7 @@
       const content = el('div', 'banner-content');
       content.append(el('span', 'banner-category', project.category), el('h2', '', project.title), el('span', 'banner-japanese', project.japanese));
       if (project.age) content.append(el('span', 'banner-age', project.age));
+      if (!hasPatch(project)) content.append(comingSoon());
       banner.append(content, el('span', 'banner-open', 'Xem dự án →'));
       gallery.append(banner);
       cards.push({ banner, series: project.series });
@@ -95,12 +98,14 @@
   const currentProject = document.body && document.body.dataset ? document.body.dataset.project : null;
   const selected = projects.filter(project => project.id === currentProject);
   selected.forEach(project => {
+    const patchAvailable = hasPatch(project);
+    if (!patchAvailable) document.querySelector('.hero-actions')?.prepend(comingSoon());
     const article = el('article', 'project'); article.id = project.id;
     const layout = el('div', 'project-layout');
     const body = el('div', 'project-summary');
 
     body.append(el('h4', '', 'Tóm tắt'), el('p', 'description', project.description), el('h4', '', 'Lưu ý'), el('p', '', project.note));
-    const download = el('a', 'text-link', 'Đến phần tải xuống ↓');
+    const download = el('a', 'text-link', patchAvailable ? 'Đến phần tải xuống ↓' : 'Xem tình trạng bản vá ↓');
     download.href = `#download-${project.id}`;
     body.append(download);
 
@@ -189,12 +194,16 @@
     const card = el('article', 'download-card'); card.id = `download-${project.id}`;
     card.append(el('p', 'download-project-name', project.title));
     const links = el('div', 'download-links');
+    if (!patchAvailable) links.append(comingSoon());
     project.downloads.forEach(item => {
       const url = safeUrl(item.url);
       if (url) { const link = el('a', 'download-button', `${item.label} ↗`); link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; links.append(link); }
       else { links.append(el('span', 'pending', `${item.label} — Chưa có liên kết`)); }
     });
-    const notes = el('div', 'patch-info-content'); notes.append(el('h4', '', 'Thông tin bản phát hành'), el('p', '', `Phiên bản: ${project.version}`), el('p', '', project.releaseNotes));
+    const notes = el('div', 'patch-info-content');
+    notes.append(el('h4', '', 'Thông tin bản phát hành'));
+    if (project.version) notes.append(el('p', '', `Phiên bản: ${project.version}`));
+    if (project.releaseNotes) notes.append(el('p', '', project.releaseNotes));
     (project.changelog || []).forEach(entry => {
       const block = el('section', 'changelog-entry');
       block.append(el('h5', '', entry.title));

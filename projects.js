@@ -301,6 +301,7 @@ window.HAKO_PROJECTS = [
       },
       {
         "label": "Hướng dẫn cài đặt",
+        "kind": "guide",
         "url": "https://github.com/mymy0201/Renalith-Saga-Vietnamese#h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t"
       }
     ],
@@ -662,5 +663,29 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Meister"
+  },
+  {
+    "id": "sengoku-rance",
+    "page": "sengoku-rance.html",
+    "banner": "img/sengoku-rance/cover/banner.jpg",
+    "bannerAlt": "Ảnh quảng bá Sengoku Rance của AliceSoft",
+    "gridImage": "img/sengoku-rance/cover/banner.jpg",
+    "screenshots": [],
+    "artworkSource": "https://store.steampowered.com/app/3867170/Sengoku_Rance/",
+    "artworkCredit": "Steam · Sengoku Rance",
+    "title": "Sengoku Rance",
+    "japanese": "戦国ランス",
+    "category": "STRATEGY RPG",
+    "theme": "sage",
+    "developer": "AliceSoft",
+    "platform": "Windows",
+    "engine": "System 4",
+    "scriptLength": "73.823 dòng",
+    "age": "18+",
+    "description": "Rance đặt chân đến vùng đất JAPAN giữa thời chiến loạn. Chiêu mộ tướng lĩnh, quản lý quân đội và tranh giành lãnh thổ trong các trận đánh theo lượt.",
+    "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
+    "releaseNotes": "Bản Việt hóa đang được chuẩn bị.",
+    "downloads": [],
+    "series": "Rance"
   }
 ];

@@ -922,6 +922,30 @@ footer::before {
   color: #ddd;
 }
 
+.project-coming-soon {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  padding: 5px 11px;
+  border: 1px solid rgba(240, 219, 38, .38);
+  border-radius: 999px;
+  background: #242218;
+  color: #ffeb82;
+  font-size: .8125rem;
+  font-weight: 650;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.project-coming-soon::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
 footer a {
   color: #eee;
   font-size: 12px;
@@ -1010,18 +1034,43 @@ footer a:hover {
 
 .poll-nav-link,
 .nav-links .poll-nav-link {
-  display: inline-block;
-  padding: 6px 12px;
-  border: 1px solid var(--yellow);
-  border-radius: 16px;
-  color: var(--yellow);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1px solid rgba(240, 219, 38, .42);
+  border-radius: 999px;
+  background: rgba(240, 219, 38, .09);
+  color: #ffeb82;
   font-size: .875rem;
   font-weight: 700;
+  line-height: 1.35;
   white-space: nowrap;
+  transition: background-color .2s, border-color .2s, color .2s;
 }
 
+.poll-nav-link::before {
+  content: '';
+  width: .85em;
+  height: .85em;
+  background:
+    linear-gradient(currentColor, currentColor) left bottom / 20% 48%,
+    linear-gradient(currentColor, currentColor) center bottom / 20% 75%,
+    linear-gradient(currentColor, currentColor) right bottom / 20% 100%;
+  background-repeat: no-repeat;
+}
+
+.poll-nav-link:hover,
 .nav-links .poll-nav-link:hover {
-  color: var(--yellow);
+  border-color: #ffeb82;
+  background-color: rgba(240, 219, 38, .17);
+  color: #fff3b1;
+  text-decoration: none;
+}
+
+.poll-nav-link:focus-visible {
+  outline: 2px solid #ffeb82;
+  outline-offset: 3px;
 }
 
 .nav-links .poll-nav-link::after {
@@ -1041,6 +1090,10 @@ footer a:hover {
 .poll-nav-link[aria-current="page"] {
   background: var(--yellow);
   color: var(--ink);
+}
+
+.poll-nav-link[aria-current="page"]:hover {
+  background: #ffeb82;
 }
 
 .poll-page {
