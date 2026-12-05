@@ -645,7 +645,7 @@ window.HAKO_PROJECTS = [
     "releaseFormat": "Bản vá tiếng Việt cho Windows (gói ZIP)",
     "age": "18+",
     "description": "Theo chân Avaro Lucrel, một thợ kiến tạo bán tiên (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guarakuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
-    "note": "Việt hóa: Nguyen Pham. Bản vá phát hành miễn phí. Trò chơi có nội dung 18+.",
+    "note": "Bản vá phát hành miễn phí. Trò chơi có nội dung 18+.",
     "version": "1.0",
     "releaseNotes": "Bản phát hành v1.0 Việt hóa kịch bản và hình ảnh giao diện, kèm cẩm nang công lược theo sơ đồ (PDF).",
     "sourceLabel": "VNDB · Amayui Castle Meister",
