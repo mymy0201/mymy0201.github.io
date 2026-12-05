@@ -631,8 +631,8 @@ window.HAKO_PROJECTS = [
         "caption": "Amayui Castle Meister — Ảnh trong game 4"
       }
     ],
-    "artworkSource": "https://vndb.org/v20418",
-    "artworkCredit": "Eushully · Amayui Castle Meister (VNDB)",
+    "artworkSource": "https://www.steamgriddb.com/grid/252357",
+    "artworkCredit": "Banner · 「NIMP ♪」 (SteamGridDB)",
     "title": "Amayui Castle Meister",
     "japanese": "天結いキャッスルマイスター",
     "category": "TACTICAL RPG",
@@ -641,19 +641,33 @@ window.HAKO_PROJECTS = [
     "developer": "Eushully",
     "platform": "Windows",
     "engine": "Eushully Engine (AGE)",
-    "scriptLength": "Chưa xác minh",
-    "releaseFormat": "Coming soon",
+    "scriptLength": "43.753 mục văn bản trong 458 tệp JSON (30.250 trang thoại và 13.503 chuỗi khác)",
+    "releaseFormat": "Bản vá tiếng Việt cho Windows (gói ZIP)",
     "age": "18+",
     "description": "Theo chân Avaro Lucrel, một thợ kiến tạo bán tiên (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guarakuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
-    "note": "Dự án đang trong quá trình chuẩn bị (Coming soon). Trò chơi có nội dung 18+.",
-    "releaseNotes": "Bản vá Tiếng Việt đang được chuẩn bị và sẽ cập nhật trong thời gian tới.",
+    "note": "Việt hóa: Nguyen Pham. Bản vá phát hành miễn phí. Trò chơi có nội dung 18+.",
+    "version": "1.0",
+    "releaseNotes": "Bản phát hành v1.0 Việt hóa kịch bản và hình ảnh giao diện, kèm cẩm nang công lược theo sơ đồ (PDF).",
     "sourceLabel": "VNDB · Amayui Castle Meister",
     "sourceUrl": "https://vndb.org/v20418",
-    "downloads": [],
+    "downloads": [
+      {
+        "label": "Tải bản vá tiếng Việt v1.0 (Google Drive)",
+        "url": "https://drive.google.com/file/d/1t4u-94zsLL4djORdPFnl8pXA6jNV-bDf/view?usp=sharing"
+      }
+    ],
     "installation": [
       {
-        "title": "Trạng thái phát hành",
-        "text": "Bản vá đang được thực hiện (Coming soon). Hướng dẫn cài đặt chi tiết sẽ được bổ sung khi phát hành."
+        "title": "Chuẩn bị",
+        "text": "Cần game bản Nhật đầy đủ đã cài Append 1–5 và Locale Emulator. Không cần cài bản vá tiếng Anh."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Tắt game, giải nén gói ZIP rồi chép cả thư mục VietPatch vào thư mục chứa AGE.EXE. Chạy VietPatch\\install.bat. Trình cài đặt kiểm tra phiên bản game và sao lưu các tệp bị thay đổi vào VietPatch_backup. Sau khi cài, chạy game bằng Locale Emulator với thiết lập tiếng Nhật."
+      },
+      {
+        "title": "Gỡ bản vá",
+        "text": "Chạy VietPatch\\uninstall.bat để khôi phục các tệp chỉ mục gốc và các tệp rời đã được chuyển đi."
       }
     ],
     "series": "Meister"
