@@ -648,6 +648,14 @@ window.HAKO_PROJECTS = [
     "note": "Bản vá phát hành miễn phí. Trò chơi có nội dung 18+.",
     "version": "1.0",
     "releaseNotes": "Bản phát hành v1.0 Việt hóa kịch bản và hình ảnh giao diện, kèm cẩm nang công lược theo sơ đồ (PDF).",
+    "changelog": [
+      {
+        "title": "Hotfix 06/12/2026",
+        "items": [
+          "Sửa lỗi NPC Kisnir đứng yên trong màn tutorial"
+        ]
+      }
+    ],
     "sourceLabel": "VNDB · Amayui Castle Meister",
     "sourceUrl": "https://vndb.org/v20418",
     "downloads": [
