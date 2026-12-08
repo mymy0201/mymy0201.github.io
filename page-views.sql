@@ -10,7 +10,7 @@ create table if not exists haniho_metrics.page_views (
 -- Page allowlist: kept as a named constraint so re-running this script updates it.
 alter table haniho_metrics.page_views drop constraint if exists page_views_page_check;
 alter table haniho_metrics.page_views add constraint page_views_page_check check (page in (
-  'index', 'vote', 'amayui-castle-meister', 'blades-of-jianghu', 'gloria-union',
+  'index', 'vote', 'amayui-castle-meister', 'baldr-heart', 'blades-of-jianghu', 'gloria-union',
   'kichikuou-rance', 'rance-x', 'renalith-saga', 'sengoku-rance', 'vestaria-saga-i-plus',
   'vestaria-saga-ii-remake'
 ));

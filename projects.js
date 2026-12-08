@@ -718,5 +718,54 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Rance"
+  },
+  {
+    "id": "baldr-heart",
+    "page": "baldr-heart.html",
+    "banner": "img/baldr-heart/cover/banner.jpg",
+    "bannerAlt": "Ảnh bìa BALDR HEART của Team Baldrhead",
+    "gridImage": "img/baldr-heart/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/baldr-heart/screenshots/01.jpg",
+        "caption": "Simulacrum trong trận chiến đường phố"
+      },
+      {
+        "src": "img/baldr-heart/screenshots/02.jpg",
+        "caption": "Đối đầu Simulacrum giữa khu rừng đổ nát"
+      },
+      {
+        "src": "img/baldr-heart/screenshots/03.jpg",
+        "caption": "Chiến dịch hợp lực cùng đồng đội"
+      },
+      {
+        "src": "img/baldr-heart/screenshots/04.jpg",
+        "caption": "Học viện Kouka xuất trận"
+      }
+    ],
+    "artworkSource": "https://vndb.org/v18783",
+    "artworkCredit": "VNDB · BALDR HEART",
+    "title": "Baldr Heart",
+    "japanese": "バルドハート",
+    "category": "ACTION RPG",
+    "theme": "ocean",
+    "developer": "Team Baldrhead (Giga)",
+    "platform": "Windows",
+    "engine": "NeXAS (Giga)",
+    "scriptLength": "26.346 dòng thoại và dẫn truyện trong 97 tệp kịch bản",
+    "age": "18+",
+    "description": "Sau một sự cố, Sou — lính đánh thuê điều khiển Simulacrum — mất khả năng chiến đấu và cả công việc. Anh trở về nhà cha nuôi trên đảo Wadatsumi, theo sau là cộng sự cũ Yuuri. Tại đây, anh cứu Tsukuyomi, cô gái mất trí nhớ, rồi nhận lời một người bí ẩn: chuyển vào Học viện Kouka để điều tra xem học sinh có dính líu đến các vụ khủng bố trên đảo hay không. Trò chơi kết hợp tiểu thuyết hình ảnh khoa học viễn tưởng cyberpunk với chiến đấu hành động 2D bằng Simulacrum.",
+    "note": "Dự án đang trong quá trình chuẩn bị (Coming soon). Trò chơi có nội dung 18+.",
+    "releaseNotes": "Bản vá Tiếng Việt đang được chuẩn bị và sẽ cập nhật trong thời gian tới.",
+    "sourceLabel": "VNDB · BALDR HEART",
+    "sourceUrl": "https://vndb.org/v18783",
+    "downloads": [],
+    "installation": [
+      {
+        "title": "Trạng thái phát hành",
+        "text": "Hướng dẫn cài đặt và phiên bản game tương thích sẽ được công bố khi bản vá phát hành."
+      }
+    ],
+    "series": "Baldr"
   }
 ];
