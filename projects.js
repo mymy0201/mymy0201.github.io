@@ -790,7 +790,7 @@ window.HAKO_PROJECTS = [
     "page": "rance-03.html",
     "banner": "img/rance-03/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Rance 03 của AliceSoft",
-    "gridImage": "img/rance-03/cover/banner.jpg",
+    "gridImage": "img/rance-03/cover/poster.jpg",
     "screenshots": [
       {
         "src": "img/rance-03/screenshots/01.jpg",
