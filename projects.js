@@ -784,5 +784,54 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Baldr"
+  },
+  {
+    "id": "rance-03",
+    "page": "rance-03.html",
+    "banner": "img/rance-03/cover/banner.jpg",
+    "bannerAlt": "Ảnh quảng bá Rance 03 của AliceSoft",
+    "gridImage": "img/rance-03/cover/banner.jpg",
+    "screenshots": [
+      {
+        "src": "img/rance-03/screenshots/01.jpg",
+        "caption": "Kanami trên bản đồ hành trình"
+      },
+      {
+        "src": "img/rance-03/screenshots/02.jpg",
+        "caption": "Đòn kỹ năng trong trận chiến"
+      },
+      {
+        "src": "img/rance-03/screenshots/03.jpg",
+        "caption": "Một cảnh đối thoại trong cốt truyện"
+      },
+      {
+        "src": "img/rance-03/screenshots/04.jpg",
+        "caption": "Đối thoại trong lâu đài"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/3867190/",
+    "artworkCredit": "Steam · Rance 03",
+    "title": "Rance 03",
+    "japanese": "ランス03 リーザス陥落",
+    "category": "RPG / ADVENTURE",
+    "theme": "rose",
+    "developer": "AliceSoft",
+    "platform": "Windows",
+    "engine": "System 4",
+    "scriptLength": "32.705 mục văn bản kịch bản (MSG1)",
+    "age": "18+",
+    "description": "Rance 03 — The Fall of Leazas là bản làm lại của phần ba trong dòng game Rance. Khi quân Helman chiếm lâu đài Leazas và bắt giữ công chúa Lia, nữ ninja Kanami trốn thoát để tìm Rance. Trên đường giành lại vương quốc, người chơi chiêu mộ đồng đội, phối hợp kỹ năng trong các trận đánh theo lượt và chọn đường qua những hầm ngục được thể hiện bằng thẻ bài.",
+    "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
+    "releaseNotes": "Bản Việt hóa đang được chuẩn bị. Nhóm dịch đối chiếu với kịch bản tiếng Nhật gốc và dùng bản tiếng Anh của MangaGamer làm nền phát triển.",
+    "sourceLabel": "MangaGamer · Rance 03 — The Fall of Leazas",
+    "sourceUrl": "https://mangagamer.org/rance/03/",
+    "downloads": [],
+    "installation": [
+      {
+        "title": "Trạng thái phát hành",
+        "text": "Hướng dẫn cài đặt và phiên bản game tương thích sẽ được công bố khi bản vá phát hành."
+      }
+    ],
+    "series": "Rance"
   }
 ];
