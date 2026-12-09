@@ -715,7 +715,7 @@ window.HAKO_PROJECTS = [
     "description": "Rance đặt chân đến vùng đất JAPAN giữa thời chiến loạn. Chiêu mộ tướng lĩnh, quản lý quân đội và tranh giành lãnh thổ trong các trận đánh theo lượt.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "version": "1.0",
-    "releaseNotes": "Bản vá Việt hóa toàn bộ lời thoại và lời dẫn truyện từ kịch bản tiếng Nhật gốc. Bản vá cũng Việt hóa giao diện, chữ trên các nút và bảng, lời dẫn trong phim mở đầu và danh đề cuối game, đồng thời bổ sung phông chữ có dấu tiếng Việt. Tên nhân vật giữ nguyên phiên âm. Một số chữ trang trí trên hình và tên bài nhạc giữ nguyên. Bản vá chỉ tương thích với bản tiếng Anh của Sengoku Rance trên Steam khi các tệp game còn nguyên gốc.",
+    "releaseNotes": "Bản vá Việt hóa toàn bộ lời thoại và lời dẫn truyện từ kịch bản tiếng Nhật gốc. Bản vá cũng Việt hóa giao diện, chữ trên các nút và bảng, lời dẫn trong phim mở đầu và danh đề cuối game, đồng thời bổ sung phông chữ có dấu tiếng Việt. Tên nhân vật giữ nguyên phiên âm. Một số chữ trang trí trên hình và tên bài nhạc giữ nguyên. Bản vá chỉ tương thích với bản tiếng Anh của Sengoku Rance trên Steam đã cài bản vá của Kagura Games.",
     "downloads": [
       {
         "label": "Tải bản vá tiếng Việt v1.0 (Google Drive)",
@@ -724,8 +724,14 @@ window.HAKO_PROJECTS = [
     ],
     "installation": [
       {
-        "title": "Cài đặt bản vá",
-        "text": "Tắt game, giải nén gói ZIP vào thư mục cài Sengoku Rance trên Steam rồi chạy Cai_dat.bat. Trình cài đặt sẽ kiểm tra các tệp game gốc trước khi áp dụng bản vá."
+        "title": "Cài bản vá Kagura Games trước",
+        "text": "Cài Sengoku Rance bản tiếng Anh trên Steam, sau đó tải và cài bản vá của Kagura Games vào cùng thư mục game. Đây là bước bắt buộc trước khi cài bản Việt hóa.",
+        "url": "https://www.kaguragames.com/product/sengoku-rance-patch/",
+        "linkLabel": "Tải bản vá Sengoku Rance từ Kagura Games"
+      },
+      {
+        "title": "Cài bản Việt hóa",
+        "text": "Sau khi cài bản vá Kagura Games, tắt game, giải nén gói ZIP Việt hóa vào thư mục game trên Steam rồi chạy Cai_dat.bat. Trình cài đặt sẽ kiểm tra các tệp game trước khi áp dụng bản Việt hóa."
       }
     ],
     "series": "Rance"
