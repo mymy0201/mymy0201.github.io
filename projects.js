@@ -710,12 +710,12 @@ window.HAKO_PROJECTS = [
     "platform": "Windows",
     "engine": "System 4",
     "scriptLength": "73.823 dòng",
-    "releaseFormat": "Bản vá tiếng Việt cho Windows (gói ZIP)",
+    "releaseFormat": "Bản vá tiếng Việt cho bản Steam trên Windows (gói ZIP)",
     "age": "18+",
     "description": "Rance đặt chân đến vùng đất JAPAN giữa thời chiến loạn. Chiêu mộ tướng lĩnh, quản lý quân đội và tranh giành lãnh thổ trong các trận đánh theo lượt.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "version": "1.0",
-    "releaseNotes": "Đã phát hành bản vá tiếng Việt v1.0 cho Sengoku Rance.",
+    "releaseNotes": "Bản vá Việt hóa toàn bộ lời thoại và lời dẫn truyện từ kịch bản tiếng Nhật gốc. Bản vá cũng Việt hóa giao diện, chữ trên các nút và bảng, lời dẫn trong phim mở đầu và danh đề cuối game, đồng thời bổ sung phông chữ có dấu tiếng Việt. Tên nhân vật giữ nguyên phiên âm. Một số chữ trang trí trên hình và tên bài nhạc giữ nguyên. Bản vá chỉ tương thích với bản tiếng Anh của Sengoku Rance trên Steam khi các tệp game còn nguyên gốc.",
     "downloads": [
       {
         "label": "Tải bản vá tiếng Việt v1.0 (Google Drive)",
@@ -725,7 +725,7 @@ window.HAKO_PROJECTS = [
     "installation": [
       {
         "title": "Cài đặt bản vá",
-        "text": "Tải và giải nén gói ZIP. Kiểm tra phiên bản game tương thích và làm theo hướng dẫn của bản vá trước khi cài đặt."
+        "text": "Tắt game, giải nén gói ZIP vào thư mục cài Sengoku Rance trên Steam rồi chạy Cai_dat.bat. Trình cài đặt sẽ kiểm tra các tệp game gốc trước khi áp dụng bản vá."
       }
     ],
     "series": "Rance"
