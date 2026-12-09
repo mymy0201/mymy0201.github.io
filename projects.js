@@ -689,11 +689,15 @@ window.HAKO_PROJECTS = [
     "screenshots": [
       {
         "src": "img/sengoku-rance/screenshots/01.jpg",
-        "caption": "Gia tộc Houjou"
+        "caption": "Sengoku Rance — Ảnh trong game 1"
       },
       {
         "src": "img/sengoku-rance/screenshots/02.jpg",
-        "caption": "Yuki Asakura trên bản đồ chiến dịch"
+        "caption": "Sengoku Rance — Ảnh trong game 2"
+      },
+      {
+        "src": "img/sengoku-rance/screenshots/03.jpg",
+        "caption": "Sengoku Rance — Ảnh trong game 3"
       }
     ],
     "artworkSource": "https://store.steampowered.com/app/3867170/Sengoku_Rance/",
@@ -706,15 +710,22 @@ window.HAKO_PROJECTS = [
     "platform": "Windows",
     "engine": "System 4",
     "scriptLength": "73.823 dòng",
+    "releaseFormat": "Bản vá tiếng Việt cho Windows (gói ZIP)",
     "age": "18+",
     "description": "Rance đặt chân đến vùng đất JAPAN giữa thời chiến loạn. Chiêu mộ tướng lĩnh, quản lý quân đội và tranh giành lãnh thổ trong các trận đánh theo lượt.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
-    "releaseNotes": "Bản Việt hóa đang được chuẩn bị.",
-    "downloads": [],
+    "version": "1.0",
+    "releaseNotes": "Đã phát hành bản vá tiếng Việt v1.0 cho Sengoku Rance.",
+    "downloads": [
+      {
+        "label": "Tải bản vá tiếng Việt v1.0 (Google Drive)",
+        "url": "https://drive.google.com/file/d/1E5RvGW38SGztdIL8V_BZ5VnJL63n_gDl/view?usp=drive_link"
+      }
+    ],
     "installation": [
       {
         "title": "Cài đặt bản vá",
-        "text": "Hướng dẫn cài đặt và phiên bản game tương thích sẽ được công bố khi bản vá phát hành."
+        "text": "Tải và giải nén gói ZIP. Kiểm tra phiên bản game tương thích và làm theo hướng dẫn của bản vá trước khi cài đặt."
       }
     ],
     "series": "Rance"
