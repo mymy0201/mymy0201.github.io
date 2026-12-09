@@ -1657,6 +1657,13 @@ footer a:hover {
   object-fit: contain;
 }
 
+#banners.view-mode-grid .banner-rance-03 .grid-poster-image {
+  box-sizing: border-box;
+  padding-inline: 5%;
+  object-fit: contain;
+  object-position: center 30%;
+}
+
 /* Rich cinematic vignette overlay */
 #banners.view-mode-grid .project-banner::before {
   content: '';
@@ -1792,6 +1799,10 @@ footer a:hover {
 #banners.view-mode-grid .project-banner:hover .grid-poster-image {
   transform: scale(1.08);
   filter: brightness(1.05);
+}
+
+#banners.view-mode-grid .banner-rance-03:hover .grid-poster-image {
+  transform: none;
 }
 
 #banners.view-mode-grid .project-banner:hover .grid-logo-image {
