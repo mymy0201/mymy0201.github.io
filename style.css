@@ -1789,6 +1789,13 @@ footer a:hover {
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7);
 }
 
+#banners.view-mode-grid .project-banner:hover .banner-open {
+  color: var(--grid-hover-text, #fff);
+  background: var(--grid-hover-accent, #e11d48);
+  border-color: var(--grid-hover-accent, #e11d48);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--grid-hover-accent, #e11d48) 35%, transparent);
+}
+
 #banners.view-mode-grid .project-banner:hover .grid-poster-image {
   transform: scale(1.08);
   filter: brightness(1.05);
@@ -1801,40 +1808,51 @@ footer a:hover {
 
 #banners.view-mode-grid .banner-vestaria:hover,
 #banners.view-mode-grid .banner-amayui:hover {
-  border-color: #d4af37;
+  --grid-hover-accent: #d4af37;
+  border-color: var(--grid-hover-accent);
+  --grid-hover-text: #111;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 175, 55, 0.25);
 }
 
 #banners.view-mode-grid .banner-rance:hover {
-  border-color: #e0314b;
+  --grid-hover-accent: #e0314b;
+  border-color: var(--grid-hover-accent);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(224, 49, 75, 0.25);
 }
 
 #banners.view-mode-grid .banner-renalith:hover {
-  border-color: #a855f7;
+  --grid-hover-accent: #a855f7;
+  border-color: var(--grid-hover-accent);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(168, 85, 247, 0.25);
 }
 #banners.view-mode-grid .banner-vestaria2:hover {
-  border-color: #3b82f6;
+  --grid-hover-accent: #3b82f6;
+  border-color: var(--grid-hover-accent);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(59, 130, 246, 0.25);
 }
 #banners.view-mode-grid .banner-jianghu:hover {
-  border-color: #f43f5e;
+  --grid-hover-accent: #f43f5e;
+  border-color: var(--grid-hover-accent);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(244, 63, 94, 0.25);
 }
 #banners.view-mode-grid .banner-rance-x:hover,
 #banners.view-mode-grid .banner-rance-03:hover {
-  border-color: #e11d48;
+  --grid-hover-accent: #e11d48;
+  border-color: var(--grid-hover-accent);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(225, 29, 72, 0.25);
 }
 #banners.view-mode-grid .banner-gloria:hover,
 #banners.view-mode-grid .banner-baldr-heart:hover {
-  border-color: #0ea5e9;
+  --grid-hover-accent: #0ea5e9;
+  border-color: var(--grid-hover-accent);
+  --grid-hover-text: #111;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(14, 165, 233, 0.25);
 }
 
 #banners.view-mode-grid .banner-sengoku-rance:hover {
-  border-color: #84a98c;
+  --grid-hover-accent: #84a98c;
+  border-color: var(--grid-hover-accent);
+  --grid-hover-text: #111;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(132, 169, 140, 0.25);
 }
 
