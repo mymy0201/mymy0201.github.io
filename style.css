@@ -1799,7 +1799,8 @@ footer a:hover {
   filter: drop-shadow(0 8px 24px var(--yellow-glow));
 }
 
-#banners.view-mode-grid .banner-vestaria:hover {
+#banners.view-mode-grid .banner-vestaria:hover,
+#banners.view-mode-grid .banner-amayui:hover {
   border-color: #d4af37;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 175, 55, 0.25);
 }
@@ -1821,15 +1822,21 @@ footer a:hover {
   border-color: #f43f5e;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(244, 63, 94, 0.25);
 }
-#banners.view-mode-grid .banner-rance-x:hover {
+#banners.view-mode-grid .banner-rance-x:hover,
+#banners.view-mode-grid .banner-rance-03:hover {
   border-color: #e11d48;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(225, 29, 72, 0.25);
 }
-#banners.view-mode-grid .banner-gloria:hover {
+#banners.view-mode-grid .banner-gloria:hover,
+#banners.view-mode-grid .banner-baldr-heart:hover {
   border-color: #0ea5e9;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(14, 165, 233, 0.25);
 }
 
+#banners.view-mode-grid .banner-sengoku-rance:hover {
+  border-color: #84a98c;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(132, 169, 140, 0.25);
+}
 
 /* ------------------------------------------------------------------
    14. SCREENSHOTS SECTION & GALLERY (Cinematic Dark Gallery)
