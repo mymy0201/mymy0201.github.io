@@ -17,6 +17,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "vestaria-saga-i-plus.html",
+    "publishedAt": "2026-11-03T16:57:02+07:00",
     "banner": "img/vestaria-saga-i-plus/cover/banner.jpg",
     "bannerAlt": "Ảnh chụp gameplay Vestaria Saga I+",
     "gridImage": "img/vestaria-saga-i-plus/cover/poster.jpg",
@@ -193,6 +194,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "kichikuou-rance.html",
+    "publishedAt": "2026-11-03T16:57:02+07:00",
     "banner": "img/kichikuou-rance/cover/banner.jpg",
     "bannerAlt": "Bìa gốc Kichikuou Rance của AliceSoft",
     "gridImage": "img/kichikuou-rance/cover/poster.jpg",
@@ -272,6 +274,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "renalith-saga.html",
+    "publishedAt": "2026-11-03T16:57:02+07:00",
     "banner": "img/renalith-saga/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Renalith Saga của CHERIS SOFT",
     "gridImage": "img/renalith-saga/cover/poster.jpg",
@@ -334,6 +337,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "vestaria-saga-ii-remake.html",
+    "publishedAt": "2026-11-24T18:48:17+07:00",
     "banner": "img/vestaria-saga-ii-remake/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Vestaria Saga II Remake",
     "gridImage": "img/vestaria-saga-ii-remake/cover/poster.jpg",
@@ -406,6 +410,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "blades-of-jianghu.html",
+    "publishedAt": "2026-11-24T18:48:17+07:00",
     "banner": "img/blades-of-jianghu/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Blades of Jianghu",
     "gridImage": "img/blades-of-jianghu/cover/poster.jpg",
@@ -467,6 +472,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "rance-x.html",
+    "publishedAt": "2026-11-24T18:48:17+07:00",
     "banner": "img/rance-x/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Rance X của AliceSoft",
     "gridImage": "img/rance-x/cover/poster.jpg",
@@ -570,6 +576,7 @@ window.HAKO_PROJECTS = [
       }
     ],
     "page": "gloria-union.html",
+    "publishedAt": "2026-11-24T19:39:25+07:00",
     "banner": "img/gloria-union/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Gloria Union: Twin Fates in Blue Ocean",
     "gridImage": "img/gloria-union/cover/poster.jpg",
@@ -609,6 +616,7 @@ window.HAKO_PROJECTS = [
   {
     "id": "amayui",
     "page": "amayui-castle-meister.html",
+    "publishedAt": "2026-12-02T12:35:48+07:00",
     "banner": "img/amayui-castle-meister/cover/banner.jpg",
     "gridImage": "img/amayui-castle-meister/cover/poster.jpg",
     "logoImage": null,
@@ -683,6 +691,7 @@ window.HAKO_PROJECTS = [
   {
     "id": "sengoku-rance",
     "page": "sengoku-rance.html",
+    "publishedAt": "2026-12-04T21:48:22+07:00",
     "banner": "img/sengoku-rance/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Sengoku Rance của AliceSoft",
     "gridImage": "img/sengoku-rance/cover/poster.jpg",
@@ -739,6 +748,7 @@ window.HAKO_PROJECTS = [
   {
     "id": "baldr-heart",
     "page": "baldr-heart.html",
+    "publishedAt": "2026-12-08T11:00:35+07:00",
     "banner": "img/baldr-heart/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa BALDR HEART của Team Baldrhead",
     "gridImage": "img/baldr-heart/cover/poster.jpg",
@@ -788,6 +798,7 @@ window.HAKO_PROJECTS = [
   {
     "id": "rance-03",
     "page": "rance-03.html",
+    "publishedAt": "2026-12-10T06:10:07+07:00",
     "banner": "img/rance-03/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Rance 03 của AliceSoft",
     "gridImage": "img/rance-03/cover/poster.jpg",

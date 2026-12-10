@@ -12,6 +12,11 @@
   };
   const hasPatch = project => project.downloads.some(item => item.kind !== 'guide' && safeUrl(item.url));
   const comingSoon = () => el('span', 'project-coming-soon', 'Coming soon');
+  const projectDateFormat = new Intl.DateTimeFormat('vi-VN', {
+    dateStyle: 'short',
+    timeStyle: 'short',
+    timeZone: 'Asia/Bangkok'
+  });
   // Optional local banner images; no remote dependencies required.
   const safeImage = value => typeof value === 'string' && /^img\/[a-zA-Z0-9_./-]+$/.test(value) && !value.includes('..') ? value : null;
 
@@ -23,7 +28,8 @@
   const gallery = document.querySelector('#banners');
   if (gallery) {
     const cards = [];
-    projects.forEach(project => {
+    const newestFirst = [...projects].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+    newestFirst.forEach((project, index) => {
       const banner = el('a', 'project-banner banner-' + project.id);
       banner.href = project.page;
 
@@ -33,7 +39,7 @@
         const img = el('img', 'banner-image');
         img.src = image;
         img.alt = project.bannerAlt || project.title;
-        img.loading = project.id === projects[0].id ? 'eager' : 'lazy';
+        img.loading = index === 0 ? 'eager' : 'lazy';
         img.decoding = 'async';
         banner.append(img);
       }
@@ -79,7 +85,17 @@
           banner.hidden = Boolean(select.value && select.value !== series);
         });
       });
-      filter.append(label, select);
+      const dateSort = el('button', '', 'Ngày đăng: Mới nhất');
+      dateSort.type = 'button';
+      dateSort.setAttribute('aria-controls', 'banners');
+      let descending = true;
+      dateSort.addEventListener('click', () => {
+        descending = !descending;
+        dateSort.textContent = descending ? 'Ngày đăng: Mới nhất' : 'Ngày đăng: Cũ nhất';
+        const banners = cards.map(({ banner }) => banner);
+        gallery.replaceChildren(...(descending ? banners : banners.reverse()));
+      });
+      filter.append(label, select, dateSort);
     }
 
     /* ── Interactive features for homepage ── */
@@ -123,6 +139,13 @@
     facts.forEach(([label, value]) => {
       const pair = el('div'); pair.append(el('dt', '', label), el('dd', '', value)); meta.append(pair);
     });
+    const published = el('time', '', projectDateFormat.format(new Date(project.publishedAt)));
+    published.dateTime = project.publishedAt;
+    const dateFact = el('div');
+    const dateValue = el('dd');
+    dateValue.append(published);
+    dateFact.append(el('dt', '', 'Đăng dự án (UTC+7)'), dateValue);
+    meta.append(dateFact);
     panel.append(meta); sidebar.append(panel);
     const source = safeUrl(project.sourceUrl);
     if (source) {
