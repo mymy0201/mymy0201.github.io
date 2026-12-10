@@ -60,7 +60,7 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   const info = flatten(sidebar);
   assert(info.some(node => node.textContent === 'Thông tin bản Việt hóa'));
   assert.deepEqual(info.filter(node => node.tag === 'dt').map(node => node.textContent),
-    ['Tựa gốc', 'Nhà phát triển', 'Nền tảng', 'Engine', 'Độ dài script', 'Dạng phát hành', 'Đăng dự án (UTC+7)']);
+    ['Tựa gốc', 'Nhà phát triển', 'Nền tảng', 'Engine', 'Độ dài script', 'Dạng phát hành', 'Ngày đăng']);
   assert(info.filter(node => node.tag === 'dd').every(node => node.textContent || node.children.length));
   const posted = info.find(node => node.tag === 'time');
   assert.equal(posted.dateTime, project.publishedAt);

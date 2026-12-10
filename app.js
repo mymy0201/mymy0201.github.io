@@ -144,7 +144,7 @@
     const dateFact = el('div');
     const dateValue = el('dd');
     dateValue.append(published);
-    dateFact.append(el('dt', '', 'Đăng dự án (UTC+7)'), dateValue);
+    dateFact.append(el('dt', '', 'Ngày đăng'), dateValue);
     meta.append(dateFact);
     panel.append(meta); sidebar.append(panel);
     const source = safeUrl(project.sourceUrl);
