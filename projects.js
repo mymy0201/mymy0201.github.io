@@ -805,19 +805,19 @@ window.HAKO_PROJECTS = [
     "screenshots": [
       {
         "src": "img/rance-03/screenshots/01.jpg",
-        "caption": "Kanami trên bản đồ hành trình"
+        "caption": "Màn hình chọn nơi đến"
       },
       {
         "src": "img/rance-03/screenshots/02.jpg",
-        "caption": "Đòn kỹ năng trong trận chiến"
+        "caption": "Chọn kỹ năng trước khi bắt đầu trận"
       },
       {
         "src": "img/rance-03/screenshots/03.jpg",
-        "caption": "Một cảnh đối thoại trong cốt truyện"
+        "caption": "Đoạn hội thoại với Noah Sailing"
       },
       {
         "src": "img/rance-03/screenshots/04.jpg",
-        "caption": "Đối thoại trong lâu đài"
+        "caption": "Lời dẫn truyện khi hai viên tướng giao chiến"
       }
     ],
     "artworkSource": "https://store.steampowered.com/app/3867190/",
@@ -833,15 +833,37 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Rance 03 — The Fall of Leazas là bản làm lại của phần ba trong dòng game Rance. Khi quân Helman chiếm lâu đài Leazas và bắt giữ công chúa Lia, nữ ninja Kanami trốn thoát để tìm Rance. Trên đường giành lại vương quốc, người chơi chiêu mộ đồng đội, phối hợp kỹ năng trong các trận đánh theo lượt và chọn đường qua những hầm ngục được thể hiện bằng thẻ bài.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
-    "releaseNotes": "Bản Việt hóa đang được chuẩn bị. Nhóm dịch đối chiếu với kịch bản tiếng Nhật gốc và dùng bản tiếng Anh của MangaGamer làm nền phát triển.",
+    "version": "1.0",
+    "releaseNotes": "Bản Việt hóa 1.0 do Nguyen Pham – Hanny Translation Team thực hiện. Lời thoại và dẫn truyện được dịch từ kịch bản tiếng Nhật gốc, có tham khảo bản tiếng Anh. Bản vá Việt hóa giao diện, trình sửa cảnh và chữ trên hình, đồng thời bổ sung phông chữ có dấu tiếng Việt và phím tắt.",
     "sourceLabel": "MangaGamer · Rance 03 — The Fall of Leazas",
     "sourceUrl": "https://mangagamer.org/rance/03/",
-    "downloads": [],
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa 1.0 (Google Drive)",
+        "url": "https://drive.google.com/file/d/1oGQcr4Ockt6CZ1fIpx9iPxcj_sfDWYu3/view?usp=sharing"
+      }
+    ],
     "installation": [
       {
-        "title": "Trạng thái phát hành",
-        "text": "Hướng dẫn cài đặt và phiên bản game tương thích sẽ được công bố khi bản vá phát hành."
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần bản tiếng Anh của MangaGamer chưa chỉnh sửa, Windows 10 hoặc 11 và khoảng 2 GB dung lượng trống để sao lưu. Trình cài đặt kiểm tra mã SHA-256 của các tệp game và dừng nếu có tệp không khớp."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Tắt game, rồi giải nén cả thư mục Rance03_VietHoa_v1.0 vào thư mục chứa Rance03.exe. Chạy Cai_dat.bat và đợi thông báo “Hoàn tất!” (khoảng 1–2 phút). Nếu giải nén ở nơi khác, trình cài đặt sẽ hỏi vị trí thư mục game. Các tệp gốc được sao lưu vào VietHoa_backup."
+      },
+      {
+        "title": "Gỡ cài đặt và cập nhật",
+        "text": "Chạy Go_cai_dat.bat để khôi phục các tệp tiếng Anh từ VietHoa_backup. Khi cập nhật, gỡ bản vá cũ trước khi cài bản mới. Bản lưu cũ vẫn dùng được."
       }
+    ],
+    "controlsTitle": "Phím tắt thêm trong bản Việt hóa",
+    "controlsCaption": "Phím tắt trên bàn phím trong bản 1.0",
+    "controls": [
+      ["Chiến đấu", "Chọn kỹ năng ở ô 1–8 từ trái sang phải", "Q W E R A S D C"],
+      ["Chiến đấu", "Bắt đầu trận", "F"],
+      ["Bản đồ / hầm ngục", "Dựng trại", "V"],
+      ["Trong trại", "Thu trại", "V"]
     ],
     "series": "Rance"
   }
