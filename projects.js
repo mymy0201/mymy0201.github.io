@@ -834,7 +834,7 @@ window.HAKO_PROJECTS = [
     "description": "Rance 03 — The Fall of Leazas là bản làm lại của phần ba trong dòng game Rance. Khi quân Helman chiếm lâu đài Leazas và bắt giữ công chúa Lia, nữ ninja Kanami trốn thoát để tìm Rance. Trên đường giành lại vương quốc, người chơi chiêu mộ đồng đội, phối hợp kỹ năng trong các trận đánh theo lượt và chọn đường qua những hầm ngục được thể hiện bằng thẻ bài.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "version": "1.0",
-    "releaseNotes": "Bản Việt hóa 1.0 do Nguyen Pham – Hanny Translation Team thực hiện. Lời thoại và dẫn truyện được dịch từ kịch bản tiếng Nhật gốc, có tham khảo bản tiếng Anh. Bản vá Việt hóa giao diện, trình sửa cảnh và chữ trên hình, đồng thời bổ sung phông chữ có dấu tiếng Việt và phím tắt.",
+    "releaseNotes": "Lời thoại và lời dẫn truyện được dịch từ kịch bản tiếng Nhật gốc, có tham khảo bản tiếng Anh. Bản vá Việt hóa trình đơn, cài đặt, kỹ năng, vật phẩm, thẻ, tên quái vật, địa danh, thông báo và trình sửa cảnh. Phần chữ trên hình cũng được dịch, gồm chữ trên nút, bảng, màn hình cảnh báo, tên hầm ngục và các nhãn trong danh đề chạy cuối game. Bản vá bổ sung phông chữ có dấu tiếng Việt và phím tắt.",
     "sourceLabel": "MangaGamer · Rance 03 — The Fall of Leazas",
     "sourceUrl": "https://mangagamer.org/rance/03/",
     "downloads": [
