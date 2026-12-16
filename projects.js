@@ -748,7 +748,7 @@ window.HAKO_PROJECTS = [
   {
     "id": "baldr-heart",
     "page": "baldr-heart.html",
-    "publishedAt": "2026-12-08T11:00:35+07:00",
+    "publishedAt": "2026-12-16T15:28:08+07:00",
     "banner": "img/baldr-heart/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa BALDR HEART của Team Baldrhead",
     "gridImage": "img/baldr-heart/cover/poster.jpg",
