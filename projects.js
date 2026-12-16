@@ -790,6 +790,14 @@ window.HAKO_PROJECTS = [
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
     "version": "1.0",
     "releaseNotes": "Bản Việt hóa 1.0 dịch lời thoại, lời dẫn truyện và giao diện, hiển thị chữ có dấu tiếng Việt bằng phông Noto Sans JP đi kèm. Phim kết thúc có phụ đề tiếng Việt nằm trong gói tải riêng và không bắt buộc. Nếu không cài gói này, game vẫn chạy bình thường với phim kết thúc gốc. Phim mở đầu được giữ nguyên.",
+    "changelog": [
+      {
+        "title": "Ghi công",
+        "items": [
+          "Hỗ trợ kỹ thuật: w8m — phương pháp đưa chữ tiếng Việt vào engine NeXAS"
+        ]
+      }
+    ],
     "sourceLabel": "VNDB · BALDR HEART",
     "sourceUrl": "https://vndb.org/v18783",
     "downloads": [
