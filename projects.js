@@ -755,19 +755,23 @@ window.HAKO_PROJECTS = [
     "screenshots": [
       {
         "src": "img/baldr-heart/screenshots/01.jpg",
-        "caption": "Simulacrum trong trận chiến đường phố"
+        "caption": "Tsukuyomi dưới ánh trăng"
       },
       {
         "src": "img/baldr-heart/screenshots/02.jpg",
-        "caption": "Đối đầu Simulacrum giữa khu rừng đổ nát"
+        "caption": "Trickster liên lạc với Yuuri giữa trận"
       },
       {
         "src": "img/baldr-heart/screenshots/03.jpg",
-        "caption": "Chiến dịch hợp lực cùng đồng đội"
+        "caption": "Lịch sử thoại giải thích về Outsider"
       },
       {
         "src": "img/baldr-heart/screenshots/04.jpg",
-        "caption": "Học viện Kouka xuất trận"
+        "caption": "Giao chiến với nhóm Kamagata trên đường phố"
+      },
+      {
+        "src": "img/baldr-heart/screenshots/05.jpg",
+        "caption": "Kết quả trận đấu và vũ khí lên cấp"
       }
     ],
     "artworkSource": "https://vndb.org/v18783",
@@ -780,18 +784,55 @@ window.HAKO_PROJECTS = [
     "platform": "Windows",
     "engine": "NeXAS (Giga)",
     "scriptLength": "26.346 dòng thoại và dẫn truyện trong 97 tệp kịch bản",
+    "releaseFormat": "Bản vá tiếng Việt cho Windows, cần game gốc v1.01 (gói ZIP)",
     "age": "18+",
     "description": "Sau một sự cố, Sou — lính đánh thuê điều khiển Simulacrum — mất khả năng chiến đấu và cả công việc. Anh trở về nhà cha nuôi trên đảo Wadatsumi, theo sau là cộng sự cũ Yuuri. Tại đây, anh cứu Tsukuyomi, cô gái mất trí nhớ, rồi nhận lời một người bí ẩn: chuyển vào Học viện Kouka để điều tra xem học sinh có dính líu đến các vụ khủng bố trên đảo hay không. Trò chơi kết hợp tiểu thuyết hình ảnh khoa học viễn tưởng cyberpunk với chiến đấu hành động 2D bằng Simulacrum.",
-    "note": "Dự án đang trong quá trình chuẩn bị (Coming soon). Trò chơi có nội dung 18+.",
-    "releaseNotes": "Bản vá Tiếng Việt đang được chuẩn bị và sẽ cập nhật trong thời gian tới.",
+    "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
+    "version": "1.0",
+    "releaseNotes": "Bản Việt hóa 1.0 dịch lời thoại, lời dẫn truyện và giao diện, hiển thị chữ có dấu tiếng Việt bằng phông Noto Sans JP đi kèm. Phim kết thúc có phụ đề tiếng Việt nằm trong gói tải riêng và không bắt buộc. Nếu không cài gói này, game vẫn chạy bình thường với phim kết thúc gốc. Phim mở đầu được giữ nguyên.",
     "sourceLabel": "VNDB · BALDR HEART",
     "sourceUrl": "https://vndb.org/v18783",
-    "downloads": [],
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa 1.0 (Google Drive, 155 MB)",
+        "url": "https://drive.google.com/file/d/115AbYe_ByBDb9kf8Ht4SM9Hu6EvU-O8h/view?usp=sharing"
+      },
+      {
+        "label": "Phim kết thúc có phụ đề — tùy chọn (Google Drive, 453 MB)",
+        "url": "https://drive.google.com/file/d/1eCrkAolYXxVWQYh_VXllSuto_SPsmSuQ/view?usp=sharing"
+      }
+    ],
     "installation": [
       {
-        "title": "Trạng thái phát hành",
-        "text": "Hướng dẫn cài đặt và phiên bản game tương thích sẽ được công bố khi bản vá phát hành."
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần BALDR HEART đã cập nhật lên bản 1.01 (bản cập nhật chính thức BaldrHeart101) và Windows 10 hoặc 11. Không cần đổi ngôn ngữ hệ thống sang tiếng Nhật hay dùng Locale Emulator."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Tắt game, rồi giải nén cả thư mục trong gói ZIP vào thư mục chứa BALDR HEART.exe. Chạy Install.bat. Tệp Update.pac gốc được giữ lại thành Update.pac.orig. Từ đó, luôn mở game bằng BALDR HEART Vietnamese.exe; nếu mở bằng shortcut cũ, chữ tiếng Việt sẽ hiển thị sai."
+      },
+      {
+        "title": "Cài phim kết thúc có phụ đề (không bắt buộc)",
+        "text": "Cài cùng lúc: giải nén cả hai gói vào thư mục game, chạy Install.bat và chọn Y khi được hỏi. Cài sau: giải nén gói phim vào thư mục game rồi chạy Install-EndingMovie.bat. Phụ đề được ghi thẳng vào hình nên không tắt được trong game."
+      },
+      {
+        "title": "Cập nhật và gỡ cài đặt",
+        "text": "Khi có bản mới, chạy Install.bat của bản mới, không chép riêng Update.pac. Để gỡ bản vá, tắt game rồi chạy Uninstall.bat; Update.pac và phim kết thúc gốc sẽ được khôi phục."
+      },
+      {
+        "title": "Nếu game không chạy",
+        "text": "Thông báo “Unsupported BALDR HEART executable” nghĩa là game chưa lên bản 1.01 hoặc là một bản khác. Phần mềm diệt virus có thể cảnh báo BALDR HEART Vietnamese.exe vì tệp này ghi vào bộ nhớ của game để vẽ chữ tiếng Việt."
       }
+    ],
+    "controlsTitle": "Phím bấm trong game",
+    "controlsCaption": "Phím trên bàn phím ứng với các nút A–E hiển thị trong game",
+    "controls": [
+      ["Nút trong game", "Nút A", "Z"],
+      ["Nút trong game", "Nút B", "X"],
+      ["Nút trong game", "Nút C", "C"],
+      ["Nút trong game", "Nút D", "Space / Shift / 5"],
+      ["Nút trong game", "Nút E", "V / 0"],
+      ["Hệ thống", "Tạm dừng", "Esc / P"]
     ],
     "series": "Baldr"
   },
