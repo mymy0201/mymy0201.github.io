@@ -915,5 +915,79 @@ window.HAKO_PROJECTS = [
       ["Trong trại", "Thu trại", "V"]
     ],
     "series": "Rance"
+  },
+  {
+    "id": "the-hungry-lamb",
+    "page": "the-hungry-lamb.html",
+    "publishedAt": "2026-12-17T14:25:00+07:00",
+    "banner": "img/the-hungry-lamb/cover/banner.jpg",
+    "bannerAlt": "Ảnh sản phẩm The Hungry Lamb",
+    "gridImage": "img/the-hungry-lamb/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/the-hungry-lamb/screenshots/01.jpg",
+        "caption": "Menu chính tiếng Việt"
+      },
+      {
+        "src": "img/the-hungry-lamb/screenshots/02.jpg",
+        "caption": "Dòng ký ức và các nhánh truyện"
+      },
+      {
+        "src": "img/the-hungry-lamb/screenshots/03.jpg",
+        "caption": "Màn hình thiết lập với tùy chọn Tiếng Việt"
+      },
+      {
+        "src": "img/the-hungry-lamb/screenshots/04.jpg",
+        "caption": "Lời kể của Mãn Tuệ"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/2593370/The_Hungry_Lamb_Traveling_in_the_Late_Ming_Dynasty/",
+    "artworkCredit": "Steam · The Hungry Lamb",
+    "title": "The Hungry Lamb",
+    "japanese": "饿殍：明末千里行",
+    "category": "VISUAL NOVEL",
+    "theme": "rose",
+    "developer": "ZerocreationGame (零创游戏)",
+    "platform": "Windows",
+    "engine": "Unity 2021.3.18f1c1 (IL2CPP v29)",
+    "scriptLength": "12.621 dòng kịch bản (37 chương/nhánh)",
+    "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP)",
+    "description": "Ngạ Phiêu: Minh Mạt Thiên Lý Hành là visual novel lấy bối cảnh nạn đói cuối triều Minh. Người chơi theo chân một tên đạo tặc tên Lương trên hành trình áp giải bốn bé gái, khám phá những bí mật của chuyến đi và đưa ra các lựa chọn dẫn đến nhiều kết cục khác nhau.",
+    "note": "Trò chơi đề cập đến các chủ đề đen tối như nạn đói, bạo lực, buôn người và ăn thịt người. Bản Việt hóa chưa được kiểm tra toàn bộ các nhánh trong game.",
+    "version": "1.0",
+    "releaseNotes": "Việt hóa toàn bộ 12.621 dòng kịch bản từ tiếng Trung giản thể, cùng giao diện, tên chương, lựa chọn, nhật ký và màn hình lưu/tải.",
+    "sourceLabel": "Steam · The Hungry Lamb",
+    "sourceUrl": "https://store.steampowered.com/app/2593370/The_Hungry_Lamb_Traveling_in_the_Late_Ming_Dynasty/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa v1.0 (Google Drive)",
+        "url": "https://drive.google.com/file/d/14zgAiwlKQWo4hYIDJmiSCsM9ddPhatuh/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "17/12/2026 — Phiên bản 1.0",
+        "items": [
+          "Thêm tùy chọn Tiếng Việt trong phần thiết lập.",
+          "Sửa ngắt dòng chữ có dấu trong phần xem trước bản lưu.",
+          "Dùng logo tiếng Trung nguyên bản trên màn hình tiêu đề."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần sở hữu bản game Windows tương thích (Unity 2021.3.18f1c1, IL2CPP v29). Tắt game và mở thư mục cài đặt trên Steam bằng Manage > Browse local files."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Sao lưu GameAssembly.dll và bốn tệp tương ứng trong The Hungry Lamb_Data. Giải nén GameAssembly.dll cùng thư mục The Hungry Lamb_Data từ gói ZIP vào thư mục cài đặt game, chấp nhận ghi đè. Mở game bằng Steam, vào Thiết lập > Ngôn ngữ và chọn Tiếng Việt."
+      },
+      {
+        "title": "Bản lưu và gỡ cài đặt",
+        "text": "Bản lưu cũ vẫn dùng được, nhưng phần xem trước có thể hiển thị tiếng Anh cho đến khi lưu lại. Để gỡ bản vá, thoát game rồi khôi phục năm tệp đã sao lưu hoặc dùng Verify integrity of game files trên Steam. Xem README_VI.txt trong gói ZIP để biết thêm thông tin tương thích."
+      }
+    ],
+    "series": "The Hungry Lamb"
   }
 ];
