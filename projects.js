@@ -952,7 +952,7 @@ window.HAKO_PROJECTS = [
     "engine": "Unity 2021.3.18f1c1 (IL2CPP v29)",
     "scriptLength": "12.621 dòng kịch bản (37 chương/nhánh)",
     "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP)",
-    "description": "Ngạ Phiêu: Minh Mạt Thiên Lý Hành là visual novel lấy bối cảnh nạn đói cuối triều Minh. Người chơi theo chân một tên đạo tặc tên Lương trên hành trình áp giải bốn bé gái, khám phá những bí mật của chuyến đi và đưa ra các lựa chọn dẫn đến nhiều kết cục khác nhau.",
+    "description": "Ngạ Biểu: Minh Mạt Thiên Lý Hành là visual novel lấy bối cảnh nạn đói cuối triều Minh. Người chơi theo chân một tên đạo tặc tên Lương trên hành trình áp giải bốn bé gái, khám phá những bí mật của chuyến đi và đưa ra các lựa chọn dẫn đến nhiều kết cục khác nhau.",
     "note": "Trò chơi đề cập đến các chủ đề đen tối như nạn đói, bạo lực, buôn người và ăn thịt người. Bản Việt hóa chưa được kiểm tra toàn bộ các nhánh trong game.",
     "version": "1.0",
     "releaseNotes": "Việt hóa toàn bộ 12.621 dòng kịch bản từ tiếng Trung giản thể, cùng giao diện, tên chương, lựa chọn, nhật ký và màn hình lưu/tải.",
