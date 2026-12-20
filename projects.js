@@ -989,5 +989,73 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "The Hungry Lamb"
+  },
+  {
+    "id": "legend-of-mortal",
+    "page": "legend-of-mortal.html",
+    "publishedAt": "2026-12-20T14:48:29+07:00",
+    "banner": "img/legend-of-mortal/cover/banner.jpg",
+    "bannerAlt": "Ảnh chụp Đường Môn trong Hoạt Hiệp Truyện Việt hóa",
+    "gridImage": "img/legend-of-mortal/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/legend-of-mortal/screenshots/01.jpg",
+        "caption": "Luyện Công Trường tại Đường Môn"
+      },
+      {
+        "src": "img/legend-of-mortal/screenshots/02.jpg",
+        "caption": "Giao diện quyết đấu với Đường Thăng"
+      },
+      {
+        "src": "img/legend-of-mortal/screenshots/03.jpg",
+        "caption": "Hành nang và sách võ công"
+      },
+      {
+        "src": "img/legend-of-mortal/screenshots/04.jpg",
+        "caption": "Đối thoại với Dư công tử"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/1859910/",
+    "artworkCredit": "Legend of Mortal · Ảnh chụp bản Việt hóa",
+    "title": "Legend of Mortal",
+    "japanese": "活俠傳",
+    "category": "WUXIA RPG",
+    "theme": "sage",
+    "developer": "Obb Studio",
+    "platform": "Windows (Steam)",
+    "engine": "Unity 2020.3.49f1 (Mono)",
+    "scriptLength": "92.229 mục văn bản (86.056 mục cốt truyện và liệt truyện, 49 bảng dữ liệu)",
+    "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP)",
+    "description": "Hoạt Hiệp Truyện là game nhập vai kiếm hiệp theo chân Triệu Hoạt, một đệ tử ngoại môn của Đường Môn. Người chơi rèn luyện võ công, kết giao với các nhân vật trong giang hồ, tham gia những trận quyết đấu theo lượt và đưa ra các lựa chọn ảnh hưởng đến số phận của Triệu Hoạt cùng môn phái.",
+    "note": "Bản vá yêu cầu đúng Steam build 27412509. Khi game cập nhật, hãy chờ bản Việt hóa tương thích.",
+    "version": "1.0",
+    "releaseNotes": "Bản Việt hóa 1.0 dịch toàn bộ cốt truyện, lời thoại, liệt truyện, sự kiện, vật phẩm, kỹ năng, giao diện và danh đề cuối game. Bổ sung phông chữ tiếng Việt, căn chỉnh giao diện và chuyển nhiều nhãn chữ dọc sang chữ ngang. Chữ vẽ sẵn trong hình như logo, ấn triện và băng rôn trận đấu vẫn giữ nguyên.",
+    "sourceLabel": "Steam · Legend of Mortal",
+    "sourceUrl": "https://store.steampowered.com/app/1859910/",
+    "downloads": [
+      {
+        "label": "Tải Legend of Mortal Việt hóa v1.0 (Google Drive)",
+        "url": "https://drive.google.com/file/d/1MLpWhi7-zMPAjxDIZ5pvrYgpjFX1USGi/view?usp=sharing"
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần bản game Steam build 27412509 (Unity 2020.3.49f1). Tắt game, mở thư mục cài đặt trên Steam qua Manage > Browse local files và sao lưu thư mục Mortal_Data."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Giải nén gói HoatHiepTruyen_VietHoa_v1.0.zip, chép thư mục Mortal_Data vào thư mục chứa Mortal.exe và chấp nhận ghi đè. Mở game, vào Cài đặt > Ngôn ngữ và chọn Tiếng Việt. Game tự chọn Tiếng Việt nếu Windows đang dùng ngôn ngữ này."
+      },
+      {
+        "title": "Hướng dẫn lộ trình",
+        "text": "Gói tải xuống đi kèm sơ đồ lộ trình cốt truyện. Mở HuongDan_LoTrinh/index.html trong trình duyệt để xem."
+      },
+      {
+        "title": "Gỡ cài đặt",
+        "text": "Khôi phục thư mục đã sao lưu hoặc dùng Properties > Installed Files > Verify integrity of game files trên Steam để tải lại các tệp gốc."
+      }
+    ],
+    "series": "Legend of Mortal"
   }
 ];
