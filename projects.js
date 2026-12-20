@@ -995,7 +995,7 @@ window.HAKO_PROJECTS = [
     "page": "legend-of-mortal.html",
     "publishedAt": "2026-12-20T14:48:29+07:00",
     "banner": "img/legend-of-mortal/cover/banner.jpg",
-    "bannerAlt": "Ảnh chụp Đường Môn trong Hoạt Hiệp Truyện Việt hóa",
+    "bannerAlt": "Ảnh bìa chính thức Hoạt Hiệp Truyện",
     "gridImage": "img/legend-of-mortal/cover/poster.jpg",
     "screenshots": [
       {
@@ -1015,8 +1015,8 @@ window.HAKO_PROJECTS = [
         "caption": "Đối thoại với Dư công tử"
       }
     ],
-    "artworkSource": "https://store.steampowered.com/app/1859910/",
-    "artworkCredit": "Legend of Mortal · Ảnh chụp bản Việt hóa",
+    "artworkSource": "https://www.steamgriddb.com/game/5313217",
+    "artworkCredit": "SteamGridDB · Ảnh bìa Steam chính thức",
     "title": "Legend of Mortal",
     "japanese": "活俠傳",
     "category": "WUXIA RPG",
