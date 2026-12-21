@@ -1028,14 +1028,31 @@ window.HAKO_PROJECTS = [
     "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP)",
     "description": "Hoạt Hiệp Truyện là game nhập vai kiếm hiệp theo chân Triệu Hoạt, một đệ tử ngoại môn của Đường Môn. Người chơi rèn luyện võ công, kết giao với các nhân vật trong giang hồ, tham gia những trận quyết đấu theo lượt và đưa ra các lựa chọn ảnh hưởng đến số phận của Triệu Hoạt cùng môn phái.",
     "note": "Bản vá yêu cầu đúng Steam build 27412509. Khi game cập nhật, hãy chờ bản Việt hóa tương thích.",
-    "version": "1.0",
-    "releaseNotes": "Bản Việt hóa 1.0 dịch toàn bộ cốt truyện, lời thoại, liệt truyện, sự kiện, vật phẩm, kỹ năng, giao diện và danh đề cuối game. Bổ sung phông chữ tiếng Việt, căn chỉnh giao diện và chuyển nhiều nhãn chữ dọc sang chữ ngang. Chữ vẽ sẵn trong hình như logo, ấn triện và băng rôn trận đấu vẫn giữ nguyên.",
+    "version": "1.1",
+    "releaseNotes": "Bản Việt hóa 1.1 sửa lỗi hiển thị ký tự xuống dòng thừa trong 1.615 câu thoại và sửa xưng hô trong cảnh người nhà Úc Trúc tới thăm. Bản vá dịch toàn bộ cốt truyện, lời thoại, liệt truyện, sự kiện, vật phẩm, kỹ năng, giao diện và danh đề cuối game. Bổ sung phông chữ tiếng Việt, căn chỉnh giao diện và chuyển nhiều nhãn chữ dọc sang chữ ngang. Chữ vẽ sẵn trong hình như logo, ấn triện và băng rôn trận đấu vẫn giữ nguyên.",
     "sourceLabel": "Steam · Legend of Mortal",
     "sourceUrl": "https://store.steampowered.com/app/1859910/",
     "downloads": [
       {
-        "label": "Tải Legend of Mortal Việt hóa v1.0 (Google Drive)",
-        "url": "https://drive.google.com/file/d/1MLpWhi7-zMPAjxDIZ5pvrYgpjFX1USGi/view?usp=sharing"
+        "label": "Tải Legend of Mortal Việt hóa v1.1 (Google Drive)",
+        "url": "https://drive.google.com/file/d/13SwQN-KopCav1-G-XF9l4BSKcrIgsVTq/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "21/12/2026 — Phiên bản 1.1",
+        "items": [
+          "Sửa lỗi hiện chữ \\r thừa trước chỗ xuống dòng trong 1.615 câu thoại (Story_17: 1.237 câu, Story_18: 378 câu), gồm Kỳ thi quý Không Động (181 câu) và các tuyến Đường Môn, Miêu Cương, Không Động, Thanh Thành cùng các cảnh khác.",
+          "Sửa xưng hô trong 24 câu thoại ở cảnh người nhà Úc Trúc tới thăm (Story_19).",
+          "Bổ sung bước kiểm tra các ký tự điều khiển viết thành chữ (\\r, \\n, \\t) trong bộ kiểm tra bản dịch.",
+          "Tiếp tục hỗ trợ Steam build 27412509."
+        ]
+      },
+      {
+        "title": "Phiên bản 1.0",
+        "items": [
+          "Phát hành bản Việt hóa đầu tiên."
+        ]
       }
     ],
     "installation": [
@@ -1045,7 +1062,11 @@ window.HAKO_PROJECTS = [
       },
       {
         "title": "Cài bản vá",
-        "text": "Giải nén gói HoatHiepTruyen_VietHoa_v1.0.zip, chép thư mục Mortal_Data vào thư mục chứa Mortal.exe và chấp nhận ghi đè. Mở game, vào Cài đặt > Ngôn ngữ và chọn Tiếng Việt. Game tự chọn Tiếng Việt nếu Windows đang dùng ngôn ngữ này."
+        "text": "Giải nén gói HoatHiepTruyen_VietHoa_v1.1.zip, chép thư mục Mortal_Data vào thư mục chứa Mortal.exe và chấp nhận ghi đè. Mở game, vào Cài đặt > Ngôn ngữ và chọn Tiếng Việt. Game tự chọn Tiếng Việt nếu Windows đang dùng ngôn ngữ này."
+      },
+      {
+        "title": "Cập nhật từ bản 1.0",
+        "text": "Chép đè thư mục Mortal_Data của gói 1.1 lên thư mục game như lần cài đầu. Không cần gỡ bản 1.0 trước."
       },
       {
         "title": "Hướng dẫn lộ trình",
