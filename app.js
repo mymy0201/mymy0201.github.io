@@ -226,6 +226,7 @@
     notes.append(el('h4', '', 'Thông tin bản phát hành'));
     if (project.version) notes.append(el('p', '', `Phiên bản: ${project.version}`));
     if (project.releaseNotes) notes.append(el('p', '', project.releaseNotes));
+    if (project.releaseCredit) notes.append(el('p', '', project.releaseCredit));
     (project.changelog || []).forEach(entry => {
       const block = el('section', 'changelog-entry');
       block.append(el('h5', '', entry.title));
