@@ -1116,7 +1116,7 @@ window.HAKO_PROJECTS = [
     "scriptLength": "15.339 mục kịch bản (70 cảnh theo thống kê dự án)",
     "releaseFormat": "Bản vá Việt hóa cho Windows",
     "description": "Phần đầu của visual novel ef kể những câu chuyện tình cảm đan xen giữa Hiro, Miyako, Kei và những người xung quanh. Qua lời kể của các nhân vật, người chơi khám phá những cuộc gặp gỡ, ký ức và lựa chọn làm thay đổi các mối quan hệ của họ.",
-    "note": "Bản Việt hóa được xây dựng trên bản tiếng Anh All Ages của MangaGamer trên Steam (build 16786924). Tên nhân vật hiển thị bằng romaji và một số nhãn, cửa sổ thông tin cùng tệp trợ giúp vẫn giữ nguyên.",
+    "note": "Bản Việt hóa yêu cầu bản tiếng Anh All Ages của MangaGamer trên Steam (build 16786924) đã cài add-on R18+ chính thức của MangaGamer. Tên nhân vật hiển thị bằng romaji và một số nhãn, cửa sổ thông tin cùng tệp trợ giúp vẫn giữ nguyên.",
     "releaseNotes": "Bản Việt hóa bao gồm lời thoại, lời dẫn truyện, lựa chọn, menu, thiết lập, giao diện lưu/tải, hồi ức, thẻ chương, danh đề và phụ đề phim kết. Bổ sung phông chữ đầy đủ dấu tiếng Việt, sửa hiển thị dấu thanh và hỗ trợ ngắt dòng theo từ.",
     "releaseCredit": "Bản Việt hóa được yêu cầu bởi Đức Trần",
     "sourceLabel": "Steam · ef - the first tale.",
@@ -1140,7 +1140,7 @@ window.HAKO_PROJECTS = [
     "installation": [
       {
         "title": "Yêu cầu cài đặt",
-        "text": "Cần bản tiếng Anh All Ages của MangaGamer trên Steam. Tắt game rồi mở thư mục cài đặt qua Manage > Browse local files."
+        "text": "Cần bản tiếng Anh All Ages của MangaGamer trên Steam đã cài add-on R18+ chính thức của MangaGamer trước khi áp dụng bản vá Việt hóa. Tắt game rồi mở thư mục cài đặt qua Manage > Browse local files."
       },
       {
         "title": "Cài bản vá",
