@@ -1078,5 +1078,78 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Legend of Mortal"
+  },
+  {
+    "id": "ef-the-first-tale",
+    "page": "ef-the-first-tale.html",
+    "publishedAt": "2026-12-22T18:39:21+07:00",
+    "banner": "img/ef-the-first-tale/cover/banner.jpg",
+    "bannerAlt": "Ảnh bìa chính thức ef - the first tale.",
+    "gridImage": "img/ef-the-first-tale/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/ef-the-first-tale/screenshots/01.jpg",
+        "caption": "Miyako trong đêm Giáng Sinh"
+      },
+      {
+        "src": "img/ef-the-first-tale/screenshots/02.jpg",
+        "caption": "Lời dẫn truyện trong bản Việt hóa"
+      },
+      {
+        "src": "img/ef-the-first-tale/screenshots/03.jpg",
+        "caption": "Màn hình lựa chọn hướng đi của câu chuyện"
+      },
+      {
+        "src": "img/ef-the-first-tale/screenshots/04.jpg",
+        "caption": "Danh đề và thông tin ca khúc chủ đề tiếng Việt"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/1144300/",
+    "artworkCredit": "Steam · ef - the first tale.",
+    "title": "ef - the first tale.",
+    "japanese": "ef - the first tale.",
+    "category": "VISUAL NOVEL",
+    "theme": "sage",
+    "developer": "minori",
+    "platform": "Windows (Steam)",
+    "engine": "Engine của minori (PAZ)",
+    "scriptLength": "15.339 mục kịch bản (70 cảnh theo thống kê dự án)",
+    "releaseFormat": "Bản vá Việt hóa cho Windows",
+    "description": "Phần đầu của visual novel ef kể những câu chuyện tình cảm đan xen giữa Hiro, Miyako, Kei và những người xung quanh. Qua lời kể của các nhân vật, người chơi khám phá những cuộc gặp gỡ, ký ức và lựa chọn làm thay đổi các mối quan hệ của họ.",
+    "note": "Bản Việt hóa được xây dựng trên bản tiếng Anh All Ages của MangaGamer trên Steam (build 16786924). Tên nhân vật hiển thị bằng romaji và một số nhãn, cửa sổ thông tin cùng tệp trợ giúp vẫn giữ nguyên.",
+    "releaseNotes": "Bản Việt hóa bao gồm lời thoại, lời dẫn truyện, lựa chọn, menu, thiết lập, giao diện lưu/tải, hồi ức, thẻ chương, danh đề và phụ đề phim kết. Bổ sung phông chữ đầy đủ dấu tiếng Việt, sửa hiển thị dấu thanh và hỗ trợ ngắt dòng theo từ.",
+    "sourceLabel": "Steam · ef - the first tale.",
+    "sourceUrl": "https://store.steampowered.com/app/1144300/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa ef - the first tale. (Google Drive)",
+        "url": "https://drive.google.com/file/d/1SToDyFNf4XU2aV0JdIxhdlcUUQAs04ge/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "22/12/2026 — Phát hành bản Việt hóa",
+        "items": [
+          "Việt hóa kịch bản và các lựa chọn trong truyện.",
+          "Việt hóa menu, hộp thông báo, màn hình lưu/tải, ảnh có chữ và phim kết.",
+          "Chỉnh phông chữ để các dấu tiếng Việt hiển thị đúng vị trí ở nhiều cỡ chữ."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần bản tiếng Anh All Ages của MangaGamer trên Steam. Tắt game rồi mở thư mục cài đặt qua Manage > Browse local files."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Sao lưu các tệp game gốc trước khi cài đặt. Giải nén gói tải xuống và làm theo hướng dẫn đi kèm bản vá trong thư mục chứa ef_first_AA.exe."
+      },
+      {
+        "title": "Gỡ cài đặt",
+        "text": "Khôi phục các tệp gốc đã sao lưu hoặc dùng Properties > Installed Files > Verify integrity of game files trên Steam."
+      }
+    ],
+    "series": "ef"
   }
 ];
