@@ -1112,7 +1112,7 @@ window.HAKO_PROJECTS = [
     "theme": "sage",
     "developer": "minori",
     "platform": "Windows (Steam)",
-    "engine": "Engine của minori (PAZ)",
+    "engine": "Musica",
     "scriptLength": "15.339 mục kịch bản (70 cảnh theo thống kê dự án)",
     "releaseFormat": "Bản vá Việt hóa cho Windows",
     "description": "Phần đầu của visual novel ef kể những câu chuyện tình cảm đan xen giữa Hiro, Miyako, Kei và những người xung quanh. Qua lời kể của các nhân vật, người chơi khám phá những cuộc gặp gỡ, ký ức và lựa chọn làm thay đổi các mối quan hệ của họ.",
