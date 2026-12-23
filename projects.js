@@ -4,7 +4,10 @@ window.HAKO_UPCOMING = [
   { "title": "Rance series", "detail": "Rance IX · Rance 01", "image": "img/poll/rance-x.webp", "status": "poll" },
   { "title": "Dai series", "detail": "Daiteikoku · Daibanchou · Daiakuji", "image": "img/poll/daiteikoku.webp", "status": "poll" },
   { "title": "Baldr series", "detail": "Baldr Sky Zero 2 · Baldr Sky Zero", "image": "img/poll/baldr-heart.webp", "status": "poll" },
-  { "title": "Meister series", "detail": "Amayui Labyrinth Meister · Kamidori Alchemy Meister", "image": "img/poll/amayui-labyrinth-meister.webp", "status": "poll" }
+  { "title": "Meister series", "detail": "Amayui Labyrinth Meister · Kamidori Alchemy Meister", "image": "img/poll/amayui-labyrinth-meister.webp", "status": "poll" },
+  { "title": "ef series", "detail": "ef - the latter tale.", "image": "img/poll/ef.webp", "status": "poll" },
+  { "title": "Dept. Heaven series", "detail": "Yggdra Union", "image": "img/poll/gloria-union.webp", "status": "poll" },
+  { "title": "Kiếm hiệp", "detail": "Path of Wuxia", "status": "poll" }
 ];
 
 window.HAKO_PROJECTS = [

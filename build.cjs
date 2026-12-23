@@ -134,7 +134,7 @@ function votePage() {
   return replaceOnce(readText(file), META, metaTags({
     file,
     title: 'Bình chọn dự án tiếp theo — Haniho',
-    description: 'Chọn dòng game bạn muốn Haniho Việt hóa tiếp theo, hoặc đề xuất một dự án khác.',
+    description: 'Chọn tối đa 3 game bạn muốn Haniho Việt hóa tiếp theo, hoặc đề xuất một game khác.',
     ...previewImage
   }), file);
 }

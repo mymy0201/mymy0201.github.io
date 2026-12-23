@@ -45,7 +45,7 @@ Every project needs these catalog fields:
 
 Add `size` (for example `"155 MB"`) to a download entry to show its file size.
 
-The homepage "Sắp tới" section comes from `HAKO_UPCOMING` at the top of `projects.js`. Use `"status": "progress"` for a game being translated and `"poll"` for a series open for votes. Keep poll entries in step with `vote.html`.
+The homepage "Sắp tới" section comes from `HAKO_UPCOMING` at the top of `projects.js`. Use `"status": "progress"` for a game being translated and `"poll"` for a series open for votes. Keep poll entries in step with `vote.html`; separate game titles with ` · `.
 
 After any change to `projects.js`, `app.js`, `style.css` or an image, run `node build.cjs`, then `node verify.cjs`. Update `SITE` in `build.cjs` if the domain changes.
 
@@ -113,11 +113,27 @@ Run `python optimize-images.py` (needs [Pillow](https://pypi.org/project/pillow/
 
 ## Enable shared project voting
 
-1. Run `poll.sql` followed by `poll-counts.sql` in the Supabase project's SQL Editor. For an existing poll, run only `poll-counts.sql` to enable public per-series totals.
+1. In the Supabase project's SQL Editor, run `poll.sql`, `poll-counts.sql` and `poll-games.sql`, in that order. For an existing poll, run only `poll-games.sql`. It checks itself and cancels everything if a check fails.
 2. In `vote.html`, set `data-poll-url` to the Supabase project URL and `data-poll-key` to its browser publishable key. The page keeps submissions disabled until both are set. [Supabase API setup](https://supabase.com/docs/guides/api/creating-routes)
-3. Deploy the updated static site. For deployments from `dist/`, refresh it after configuring the page.
+3. Deploy the updated static site. Always run the SQL first; the page cannot load the poll without it.
 
-The poll accepts one vote per browser storage profile. Recommendations are public and appear in a separate expandable list. To tally votes as the site maintainer, run:
+Each browser storage profile can pick up to 3 games and change them later. Percentages are the share of voters who picked a game, so they can add up to more than 100%. Results appear after voting or on request.
+
+To add a game, add a checkbox to `vote.html`, its ID to the list in `poll-games.sql` (same order), and its title to `HAKO_UPCOMING` in `projects.js`. Then run `poll-games.sql` again, build and verify. To retire one, remove it from the same three places; its votes stay in the database.
+
+Suggestions are public. Repeated titles are merged, and each browser can add 5 per day. To hide one:
+
+```sql
+update haniho_poll.recommendations set hidden = true where title = 'Exact title';
+```
+
+Votes from the earlier series poll stay in `haniho_poll.votes`. Once the new page is live, stop that table from accepting votes:
+
+```sql
+revoke execute on function public.haniho_cast_vote(uuid, text) from anon, authenticated;
+```
+
+To see the archived series totals:
 
 ```sql
 select choice, count(*) as votes

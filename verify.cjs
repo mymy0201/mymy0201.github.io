@@ -48,10 +48,16 @@ for (const project of all) {
 const latest = home.roots['#latest-updates'];
 assert.deepEqual(flatten(latest).filter(node => node.tag === 'a').map(node => node.href), pages(byUpdate).slice(0, 4));
 const upcomingItems = home.context.window.HAKO_UPCOMING;
-assert(upcomingItems.every(item => ['progress', 'poll'].includes(item.status) && fs.existsSync(item.image)));
+assert(upcomingItems.every(item => ['progress', 'poll'].includes(item.status) && (!item.image || fs.existsSync(item.image))));
 assert.equal(flatten(home.roots['#upcoming']).filter(node => node.className === 'upcoming-item').length, upcomingItems.length);
 const voteHtml = fs.readFileSync('vote.html', 'utf8');
-for (const item of upcomingItems.filter(item => item.status === 'poll')) assert(voteHtml.includes('<small>' + item.detail + '</small>'), item.title);
+const pollTitles = [...voteHtml.matchAll(/class="poll-option-name">([^<]+)</g)].map(match => match[1]);
+assert.deepEqual([...upcomingItems].filter(item => item.status === 'poll').flatMap(item => item.detail.split(' · ')), pollTitles);
+// Every poll option must be registered in the database script.
+const pollIds = [...voteHtml.matchAll(/name="game" value="([^"]+)"/g)].map(match => match[1]);
+const registered = fs.readFileSync('poll-games.sql', 'utf8').match(/insert into haniho_poll\.games \(id\) values([\s\S]*?)on conflict/)[1];
+assert.deepEqual([...registered.matchAll(/'([^']+)'/g)].map(match => match[1]), pollIds);
+assert.equal(pollTitles.length, pollIds.length);
 
 // Chips toggle, combine, and are saved in the URL.
 chip(home, 'Visual novel').events.click();
@@ -138,7 +144,7 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   for(const root of Object.values(roots)) for(const node of flatten(root)) if(node.href?.startsWith('#')) assert(ids.has(node.href.slice(1)));
   assert(html.includes('href="index.html"'));
 }
-for(const file of ['index.html', 'vote.html', ...home.context.window.HAKO_PROJECTS.map(project => project.page), 'style.css', 'app.js', 'projects.js']) assert(fs.readFileSync(file).equals(fs.readFileSync('dist/'+file)));
+for(const file of ['index.html', 'vote.html', ...home.context.window.HAKO_PROJECTS.map(project => project.page), 'style.css', 'app.js', 'projects.js', 'vote.js']) assert(fs.readFileSync(file).equals(fs.readFileSync('dist/'+file)));
 for (const file of ['favicon.svg', 'favicon-32.png', 'favicon-180.png', 'og-image.jpg']) assert(fs.readFileSync('img/' + file).equals(fs.readFileSync('dist/img/' + file)));
 for (const file of ['index.html', 'vote.html']) assert(fs.readFileSync(file, 'utf8').includes('img/og-image.jpg'));
 console.log('PASS: banners-only homepage, separate project URLs, isolated content and downloads, page titles, return links, anchors and deployment copies.');

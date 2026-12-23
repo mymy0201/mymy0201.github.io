@@ -2,17 +2,9 @@
   const { pollUrl, pollKey } = document.body.dataset;
   if (!pollUrl || !pollKey) return;
 
-  const ballot = document.querySelector('#ballot');
-  const recommendation = document.querySelector('#recommendation');
-  const voteStatus = document.querySelector('#vote-status');
-  const countStatus = document.querySelector('#count-status');
-  const counts = ballot.querySelectorAll('[data-choice]');
-  const recommendationStatus = document.querySelector('#recommendation-status');
-  const details = document.querySelector('#recommendations');
-  const list = document.querySelector('#recommendation-list');
-  const listStatus = document.querySelector('#list-status');
-  const ballotFields = ballot.querySelector('fieldset');
-  const recommendationFields = recommendation.querySelector('fieldset');
+  const MAX_PICKS = 3;
+  const $ = selector => document.querySelector(selector);
+  const format = new Intl.NumberFormat('vi-VN');
 
   async function request(name, parameters) {
     const response = await fetch(new URL('/rest/v1/rpc/' + name, pollUrl), {
@@ -25,60 +17,178 @@
     return response.json();
   }
 
-  let countRequest = 0;
-  async function loadCounts() {
-    const currentRequest = ++countRequest;
-    countStatus.textContent = 'Đang tải số lượt bình chọn…';
-    try {
-      const totals = await request('haniho_vote_counts', {});
-      if (currentRequest !== countRequest) return;
-      const format = new Intl.NumberFormat('vi-VN');
-      for (const count of counts) {
-        count.textContent = format.format(totals[count.dataset.choice] ?? 0) + ' phiếu';
-      }
-      countStatus.textContent = '';
-    } catch {
-      if (currentRequest !== countRequest) return;
-      for (const count of counts) count.textContent = '';
-      countStatus.textContent = 'Chưa thể tải số lượt bình chọn.';
-    }
-  }
-
-  loadCounts();
-
-  let voter;
+  let voter = null;
   try {
     voter = localStorage.getItem('haniho-project-voter');
     if (!voter) {
-      voter = crypto.randomUUID();
-      localStorage.setItem('haniho-project-voter', voter);
+      const created = crypto.randomUUID();
+      localStorage.setItem('haniho-project-voter', created);
+      voter = created;
     }
-    ballotFields.disabled = false;
-    recommendationFields.disabled = false;
-    voteStatus.textContent = 'Mỗi trình duyệt có một lượt bình chọn.';
   } catch {
-    voteStatus.textContent = 'Hãy cho phép trình duyệt lưu dữ liệu để tham gia.';
-    recommendationStatus.textContent = voteStatus.textContent;
+    voter = null;
   }
+  const storageMessage = 'Hãy cho phép trình duyệt lưu dữ liệu để tham gia.';
+
+  /* ── Ballot ── */
+  const ballot = $('#ballot');
+  const fields = ballot.querySelector('fieldset');
+  const inputs = [...ballot.querySelectorAll('input[name="game"]')];
+  const voteStatus = $('#vote-status');
+  const summary = $('#vote-summary');
+  const submitButton = $('#vote-submit');
+  const changeButton = $('#vote-change');
+  const cancelButton = $('#vote-cancel');
+  const resultsButton = $('#vote-results');
+  const retryButton = $('#vote-retry');
+
+  let poll = null; // Last state from the server: { voters, games, picks }
+  let editing = false;
+  let busy = false;
+  let showResults = false;
+
+  const chosen = () => inputs.filter(input => input.checked);
+  const titleOf = input => input.labels[0].querySelector('.poll-option-name').textContent;
+
+  function acceptState(state) {
+    poll = state;
+    // Ignore picks for games that are no longer listed.
+    poll.picks = inputs.map(input => input.value).filter(id => state.picks.includes(id));
+    editing = Boolean(voter) && !poll.picks.length;
+    if (poll.picks.length) showResults = true;
+  }
+
+  function restorePicks() {
+    for (const input of inputs) input.checked = poll.picks.includes(input.value);
+  }
+
+  function renderResults() {
+    const visible = Boolean(poll) && showResults;
+    ballot.classList.toggle('show-results', visible);
+    for (const input of inputs) {
+      const option = input.labels[0];
+      const votes = poll?.games[input.value] ?? 0;
+      const share = poll?.voters ? Math.round(votes / poll.voters * 100) : 0;
+      option.querySelector('.poll-count').textContent = visible ? `${format.format(votes)} phiếu · ${share}%` : '';
+      option.querySelector('.poll-bar').style.setProperty('--share', share + '%');
+    }
+    if (!visible) {
+      summary.textContent = '';
+      return;
+    }
+    const top = Math.max(...inputs.map(input => poll.games[input.value] ?? 0));
+    const leaders = inputs.filter(input => top && poll.games[input.value] === top).map(titleOf);
+    summary.textContent = leaders.length
+      ? `${format.format(poll.voters)} người đã bình chọn. Đang dẫn đầu: ${leaders.join(', ')}.`
+      : 'Chưa có bình chọn nào.';
+  }
+
+  /** Refreshes everything except the status message. */
+  function render() {
+    const voted = Boolean(poll?.picks.length);
+    const canPick = Boolean(poll) && editing && !busy;
+    const count = chosen().length;
+    fields.disabled = !canPick;
+    for (const input of inputs) input.disabled = !input.checked && count >= MAX_PICKS;
+    submitButton.hidden = Boolean(poll) && !editing;
+    submitButton.disabled = !canPick || !count;
+    submitButton.textContent = voted ? 'Lưu thay đổi' : 'Gửi bình chọn';
+    changeButton.hidden = !voted || editing;
+    cancelButton.hidden = !voted || !editing;
+    cancelButton.disabled = busy;
+    resultsButton.hidden = !poll || showResults;
+    renderResults();
+  }
+
+  function describe() {
+    if (!voter) return storageMessage;
+    if (editing) return `Đã chọn ${chosen().length}/${MAX_PICKS} game.`;
+    return `Bạn đã chọn: ${chosen().map(titleOf).join(', ')}.`;
+  }
+
+  async function loadPoll() {
+    retryButton.hidden = true;
+    voteStatus.textContent = 'Đang tải bình chọn…';
+    try {
+      acceptState(await request('haniho_poll_state', { voter }));
+      restorePicks();
+      render();
+      voteStatus.textContent = describe();
+    } catch {
+      voteStatus.textContent = 'Chưa thể tải bình chọn. Vui lòng thử lại.';
+      retryButton.hidden = false;
+    }
+  }
+
+  ballot.addEventListener('change', () => {
+    render();
+    voteStatus.textContent = describe();
+  });
 
   ballot.addEventListener('submit', async event => {
     event.preventDefault();
-    const choice = ballot.elements.series.value;
-    if (ballotFields.disabled || !choice) return;
-    ballotFields.disabled = true;
+    const picks = chosen().map(input => input.value);
+    if (!poll || !editing || busy || !picks.length) return;
+    busy = true;
+    render();
     voteStatus.textContent = 'Đang gửi bình chọn…';
+    let saved = false;
     try {
-      const savedChoice = await request('haniho_cast_vote', { voter, choice });
-      ballot.elements.series.value = savedChoice;
-      const selected = ballot.querySelector('input:checked');
-      voteStatus.textContent = 'Bình chọn của bạn đã được ghi nhận. ' +
-        selected.labels[0].querySelector('.poll-option-name').textContent;
-      loadCounts();
+      acceptState(await request('haniho_save_picks', { voter, picks }));
+      restorePicks();
+      saved = true;
     } catch {
-      ballotFields.disabled = false;
-      voteStatus.textContent = 'Chưa thể xác nhận bình chọn. Vui lòng thử lại.';
+      // The picks stay selected, so the visitor can send them again.
     }
+    busy = false;
+    render();
+    voteStatus.textContent = saved
+      ? 'Bình chọn đã được ghi nhận. ' + describe()
+      : 'Chưa thể xác nhận bình chọn. Vui lòng thử lại.';
+    (saved ? changeButton : submitButton).focus();
   });
+
+  changeButton.addEventListener('click', () => {
+    editing = true;
+    render();
+    voteStatus.textContent = describe();
+    chosen()[0].focus();
+  });
+
+  cancelButton.addEventListener('click', () => {
+    editing = false;
+    restorePicks();
+    render();
+    voteStatus.textContent = describe();
+    changeButton.focus();
+  });
+
+  resultsButton.addEventListener('click', () => {
+    showResults = true;
+    render();
+  });
+
+  retryButton.addEventListener('click', loadPoll);
+
+  // Browsers may restore old checkbox states on reload; the server decides.
+  for (const input of inputs) input.checked = false;
+  loadPoll();
+
+  /* ── Suggestions ── */
+  const recommendation = $('#recommendation');
+  const recommendationFields = recommendation.querySelector('fieldset');
+  const recommendationStatus = $('#recommendation-status');
+  const details = $('#recommendations');
+  const list = $('#recommendation-list');
+  const listStatus = $('#list-status');
+  const suggestionMessages = {
+    added: 'Đề xuất của bạn đã được ghi nhận.',
+    exists: 'Game này đã được đề xuất trước đó.',
+    limit: 'Bạn đã gửi 5 đề xuất trong 24 giờ qua. Hãy quay lại sau.'
+  };
+
+  recommendationFields.disabled = !voter;
+  if (!voter) recommendationStatus.textContent = storageMessage;
 
   let listRequest = 0;
   async function loadRecommendations() {
@@ -117,9 +227,9 @@
     recommendationFields.disabled = true;
     recommendationStatus.textContent = 'Đang gửi đề xuất…';
     try {
-      await request('haniho_add_recommendation', { voter, title });
-      recommendation.reset();
-      recommendationStatus.textContent = 'Đề xuất của bạn đã được ghi nhận.';
+      const result = await request('haniho_suggest_game', { voter, title });
+      if (result !== 'limit') recommendation.reset();
+      recommendationStatus.textContent = suggestionMessages[result] ?? suggestionMessages.added;
       if (details.open) loadRecommendations();
     } catch {
       recommendationStatus.textContent = 'Chưa thể xác nhận đề xuất. Vui lòng thử lại.';
