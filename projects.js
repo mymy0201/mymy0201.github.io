@@ -18,6 +18,10 @@ window.HAKO_PROJECTS = [
     ],
     "page": "vestaria-saga-i-plus.html",
     "publishedAt": "2026-11-03T16:57:02+07:00",
+    "updatedAt": "2026-11-20T12:02:00+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows", "steamdeck"],
+    "needsOriginal": false,
     "banner": "img/vestaria-saga-i-plus/cover/banner.jpg",
     "bannerAlt": "Ảnh chụp gameplay Vestaria Saga I+",
     "gridImage": "img/vestaria-saga-i-plus/cover/poster.jpg",
@@ -32,10 +36,10 @@ window.HAKO_PROJECTS = [
     "platform": "Windows, Steam Deck (Wine)",
     "engine": "SRPG Studio",
     "scriptLength": "60.433 dòng, 61.949 từ (39.263 mục trong 107 tệp JSON)",
-    "releaseFormat": "Gói Việt hóa cho PC (.RAR)",
+    "releaseFormat": "Gói game Việt hóa chạy trực tiếp trên PC (.RAR)",
     "age": "",
     "description": "Một cuộc phiêu lưu chiến thuật trong thế giới fantasy của Vestaria. Dẫn dắt các đơn vị qua những bản đồ theo lượt, cân nhắc từng bước đi và khám phá câu chuyện giữa những vương quốc.",
-    "note": "I+ là bản làm lại của Vestaria Saga I. Hãy kiểm tra đúng phiên bản gốc mà bản vá yêu cầu.",
+    "note": "I+ là bản làm lại của Vestaria Saga I. Gói tải về chạy trực tiếp, không cần cài game gốc.",
     "version": "1.0",
     "releaseNotes": "Vestaria Saga I Remake (I+) Việt hóa — phiên bản 1.0.",
     "sourceLabel": "Vestaria Project",
@@ -48,25 +52,9 @@ window.HAKO_PROJECTS = [
     ],
     "changelog": [
       {
-        "title": "Hotfix",
+        "title": "12:02 · 20/11/2026",
         "items": [
-          "Sửa một số đoạn xưng hô, biên tập kỹ từ chương 1–5."
-        ]
-      },
-      {
-        "title": "09:00 · 21/10/2026",
-        "items": [
-          "Biên tập kỹ đến chương 10.",
-          "Hiệu đính các chương ẩn/chương phụ chỉ có trong bản I+."
-        ]
-      },
-      {
-        "title": "14:51 · 21/10/2026 — Phiên bản 1.0",
-        "items": [
-          "Biên tập kỹ toàn bộ script các chương còn lại, bao gồm các đoạn tương tác và hồi tưởng.",
-          "Sửa lỗi hiển thị sai thành mô tả cũ dù đã được chỉnh sửa.",
-          "Sửa tên gọi unit và kỹ năng.",
-          "Dự án chính thức đạt phiên bản 1.0."
+          "Hỗ trợ Steam Deck và Bannerhub/Gamehub bằng cách nhúng wsh57 vào tệp EXE. Sửa lỗi font khi chạy qua Wine trên Steam Deck."
         ]
       },
       {
@@ -88,9 +76,25 @@ window.HAKO_PROJECTS = [
         ]
       },
       {
-        "title": "12:02 · 20/11/2026",
+        "title": "14:51 · 21/10/2026 — Phiên bản 1.0",
         "items": [
-          "Hỗ trợ Steam Deck và Bannerhub/Gamehub bằng cách nhúng wsh57 vào tệp EXE. Sửa lỗi font khi chạy qua Wine trên Steam Deck."
+          "Biên tập kỹ toàn bộ script các chương còn lại, bao gồm các đoạn tương tác và hồi tưởng.",
+          "Sửa lỗi hiển thị sai thành mô tả cũ dù đã được chỉnh sửa.",
+          "Sửa tên gọi unit và kỹ năng.",
+          "Dự án chính thức đạt phiên bản 1.0."
+        ]
+      },
+      {
+        "title": "09:00 · 21/10/2026",
+        "items": [
+          "Biên tập kỹ đến chương 10.",
+          "Hiệu đính các chương ẩn/chương phụ chỉ có trong bản I+."
+        ]
+      },
+      {
+        "title": "Hotfix",
+        "items": [
+          "Sửa một số đoạn xưng hô, biên tập kỹ từ chương 1–5."
         ]
       }
     ],
@@ -195,6 +199,9 @@ window.HAKO_PROJECTS = [
     ],
     "page": "kichikuou-rance.html",
     "publishedAt": "2026-11-03T16:57:02+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows", "android"],
+    "needsOriginal": false,
     "banner": "img/kichikuou-rance/cover/banner.jpg",
     "bannerAlt": "Bìa gốc Kichikuou Rance của AliceSoft",
     "gridImage": "img/kichikuou-rance/cover/poster.jpg",
@@ -275,6 +282,9 @@ window.HAKO_PROJECTS = [
     ],
     "page": "renalith-saga.html",
     "publishedAt": "2026-11-03T16:57:02+07:00",
+    "genre": "rpg",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/renalith-saga/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Renalith Saga của CHERIS SOFT",
     "gridImage": "img/renalith-saga/cover/poster.jpg",
@@ -338,6 +348,10 @@ window.HAKO_PROJECTS = [
     ],
     "page": "vestaria-saga-ii-remake.html",
     "publishedAt": "2026-11-24T18:48:17+07:00",
+    "updatedAt": "2026-11-25T00:00:00+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows", "steamdeck"],
+    "needsOriginal": false,
     "banner": "img/vestaria-saga-ii-remake/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Vestaria Saga II Remake",
     "gridImage": "img/vestaria-saga-ii-remake/cover/poster.jpg",
@@ -368,16 +382,16 @@ window.HAKO_PROJECTS = [
     ],
     "changelog": [
       {
+        "title": "25/11/2026",
+        "items": [
+          "Dịch 629 trường văn bản trong chương ẩn 6x và 276 trường tiếng Nhật còn lại trong script."
+        ]
+      },
+      {
         "title": "20/11/2026",
         "items": [
           "Hỗ trợ Steam Deck và Bannerhub/Gamehub bằng cách nhúng wsh57 vào tệp EXE. Sửa lỗi font khi chạy qua Wine trên Steam Deck.",
           "Thêm cơ chế ngắt dòng theo từ. Sửa cách xưng hô giữa Sheela và Zayid cho đồng nhất với bản I+ vừa cập nhật."
-        ]
-      },
-      {
-        "title": "25/11/2026",
-        "items": [
-          "Dịch 629 trường văn bản trong chương ẩn 6x và 276 trường tiếng Nhật còn lại trong script."
         ]
       }
     ],
@@ -411,6 +425,10 @@ window.HAKO_PROJECTS = [
     ],
     "page": "blades-of-jianghu.html",
     "publishedAt": "2026-11-24T18:48:17+07:00",
+    "vietnameseTitle": "Kiếm Hiệp: Phong Trần Luyến Khúc",
+    "genre": "wuxia",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/blades-of-jianghu/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Blades of Jianghu",
     "gridImage": "img/blades-of-jianghu/cover/poster.jpg",
@@ -422,7 +440,7 @@ window.HAKO_PROJECTS = [
     "symbol": "🗡",
     "theme": "rose",
     "developer": "Eternal Alice Studio",
-    "platform": "Windows, macOS",
+    "platform": "Windows",
     "engine": "Unity",
     "scriptLength": "6.358 mục văn bản trong 160 kịch bản Naninovel",
     "releaseFormat": "Bản vá BepInEx IL2CPP cho Windows x64, cần game gốc v1.18",
@@ -473,6 +491,9 @@ window.HAKO_PROJECTS = [
     ],
     "page": "rance-x.html",
     "publishedAt": "2026-11-24T18:48:17+07:00",
+    "genre": "rpg",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/rance-x/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Rance X của AliceSoft",
     "gridImage": "img/rance-x/cover/poster.jpg",
@@ -577,6 +598,9 @@ window.HAKO_PROJECTS = [
     ],
     "page": "gloria-union.html",
     "publishedAt": "2026-11-24T19:39:25+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["android"],
+    "needsOriginal": true,
     "banner": "img/gloria-union/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Gloria Union: Twin Fates in Blue Ocean",
     "gridImage": "img/gloria-union/cover/poster.jpg",
@@ -588,7 +612,7 @@ window.HAKO_PROJECTS = [
     "symbol": "⚓",
     "theme": "ocean",
     "developer": "Sting Entertainment",
-    "platform": "PSP, Nintendo Switch, iOS, Android",
+    "platform": "Android",
     "engine": null,
     "scriptLength": "15.923 mục kịch bản và chiến đấu",
     "releaseFormat": "Bản vá .xdelta cho APK gốc Android (gói .RAR)",
@@ -617,6 +641,10 @@ window.HAKO_PROJECTS = [
     "id": "amayui",
     "page": "amayui-castle-meister.html",
     "publishedAt": "2026-12-02T12:35:48+07:00",
+    "updatedAt": "2026-12-06T18:10:22+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/amayui-castle-meister/cover/banner.jpg",
     "gridImage": "img/amayui-castle-meister/cover/poster.jpg",
     "logoImage": null,
@@ -692,6 +720,10 @@ window.HAKO_PROJECTS = [
     "id": "sengoku-rance",
     "page": "sengoku-rance.html",
     "publishedAt": "2026-12-04T21:48:22+07:00",
+    "updatedAt": "2026-12-18T17:22:08+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/sengoku-rance/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Sengoku Rance của AliceSoft",
     "gridImage": "img/sengoku-rance/cover/poster.jpg",
@@ -749,6 +781,9 @@ window.HAKO_PROJECTS = [
     "id": "baldr-heart",
     "page": "baldr-heart.html",
     "publishedAt": "2026-12-16T15:28:08+07:00",
+    "genre": "action",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/baldr-heart/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa BALDR HEART của Team Baldrhead",
     "gridImage": "img/baldr-heart/cover/poster.jpg",
@@ -848,6 +883,10 @@ window.HAKO_PROJECTS = [
     "id": "rance-03",
     "page": "rance-03.html",
     "publishedAt": "2026-12-10T06:10:07+07:00",
+    "updatedAt": "2026-12-13T21:02:14+07:00",
+    "genre": "rpg",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/rance-03/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Rance 03 của AliceSoft",
     "gridImage": "img/rance-03/cover/poster.jpg",
@@ -920,6 +959,10 @@ window.HAKO_PROJECTS = [
     "id": "the-hungry-lamb",
     "page": "the-hungry-lamb.html",
     "publishedAt": "2026-12-17T14:25:00+07:00",
+    "vietnameseTitle": "Ngạ Biểu: Minh Mạt Thiên Lý Hành",
+    "genre": "vn",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/the-hungry-lamb/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm The Hungry Lamb",
     "gridImage": "img/the-hungry-lamb/cover/poster.jpg",
@@ -994,6 +1037,11 @@ window.HAKO_PROJECTS = [
     "id": "legend-of-mortal",
     "page": "legend-of-mortal.html",
     "publishedAt": "2026-12-20T14:48:29+07:00",
+    "updatedAt": "2026-12-23T06:51:35+07:00",
+    "vietnameseTitle": "Hoạt Hiệp Truyện",
+    "genre": "wuxia",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/legend-of-mortal/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa chính thức Hoạt Hiệp Truyện",
     "gridImage": "img/legend-of-mortal/cover/poster.jpg",
@@ -1097,6 +1145,9 @@ window.HAKO_PROJECTS = [
     "id": "ef-the-first-tale",
     "page": "ef-the-first-tale.html",
     "publishedAt": "2026-12-22T18:39:21+07:00",
+    "genre": "vn",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/ef-the-first-tale/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa chính thức ef - the first tale.",
     "gridImage": "img/ef-the-first-tale/cover/poster.jpg",
@@ -1129,6 +1180,7 @@ window.HAKO_PROJECTS = [
     "engine": "Musica",
     "scriptLength": "15.339 mục kịch bản (70 cảnh theo thống kê dự án)",
     "releaseFormat": "Bản vá Việt hóa cho Windows",
+    "age": "18+",
     "description": "Phần đầu của visual novel ef kể những câu chuyện tình cảm đan xen giữa Hiro, Miyako, Kei và những người xung quanh. Qua lời kể của các nhân vật, người chơi khám phá những cuộc gặp gỡ, ký ức và lựa chọn làm thay đổi các mối quan hệ của họ.",
     "note": "Bản Việt hóa yêu cầu bản tiếng Anh All Ages của MangaGamer trên Steam (build 16786924) đã cài add-on R18+ chính thức của MangaGamer. Tên nhân vật hiển thị bằng romaji và một số nhãn, cửa sổ thông tin cùng tệp trợ giúp vẫn giữ nguyên.",
     "releaseNotes": "Bản Việt hóa bao gồm lời thoại, lời dẫn truyện, lựa chọn, menu, thiết lập, giao diện lưu/tải, hồi ức, thẻ chương, danh đề và phụ đề phim kết. Bổ sung phông chữ đầy đủ dấu tiếng Việt, sửa hiển thị dấu thanh và hỗ trợ ngắt dòng theo từ.",
@@ -1171,6 +1223,10 @@ window.HAKO_PROJECTS = [
     "id": "the-weeping-swan",
     "page": "the-weeping-swan.html",
     "publishedAt": "2026-12-23T21:29:00+07:00",
+    "vietnameseTitle": "Ai Hồng: Thành Phá Thập Nhật Ký",
+    "genre": "vn",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
     "banner": "img/the-weeping-swan/cover/banner.jpg",
     "bannerAlt": "Màn hình tiêu đề The Weeping Swan",
     "gridImage": "img/the-weeping-swan/cover/poster.jpg",

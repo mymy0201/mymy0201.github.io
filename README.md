@@ -1,6 +1,6 @@
 # Haniho — static project site
 
-The homepage lists game projects and lets visitors filter them by series. Each project has its own page, following the supplied theme: charcoal navigation, yellow accents and download section, white content, and a gray information sidebar.
+The homepage is a searchable catalog of game projects with filters for genre, platform, release type and series. Filters are kept in the URL (for example `?genre=vn`), so a filtered list can be shared. Each project has its own page, following the supplied theme: charcoal navigation, yellow accents and download section, white content, and a gray information sidebar.
 
 ## Files
 
@@ -31,6 +31,19 @@ downloads: [
   { label: "Hướng dẫn cài đặt", url: "https://your-host.example/guide" }
 ]
 ```
+
+When a release changes, also set `updatedAt`. It drives the default "Mới cập nhật" sort and the "Cập nhật" badge, which shows for 14 days. Projects without `updatedAt` show "Mới" for 14 days after `publishedAt`. List changelog entries newest first.
+
+Every project needs these catalog fields:
+
+| Field | Values |
+| --- | --- |
+| `genre` | `tactics`, `rpg`, `wuxia`, `vn` or `action` |
+| `patchPlatforms` | Platforms the Vietnamese release runs on: `windows`, `android`, `steamdeck` |
+| `needsOriginal` | `true` if players need the original game, `false` if the download runs on its own |
+| `vietnameseTitle` | Optional; shown on the card and searchable |
+
+A series gets its own filter once it has at least two projects.
 
 No project-specific version, progress, release date or patch size has been invented.
 

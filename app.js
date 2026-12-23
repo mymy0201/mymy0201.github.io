@@ -25,11 +25,26 @@
     ? window.matchMedia('(prefers-reduced-motion: no-preference)')
     : { matches: true, addEventListener: () => {} };
 
+  /* ── Catalog vocabulary: keys are used in projects.js and in shareable URLs ── */
+  const GENRES = { tactics: 'Chiến thuật', rpg: 'Nhập vai', wuxia: 'Kiếm hiệp', vn: 'Visual novel', action: 'Hành động' };
+  const PLATFORMS = { windows: 'Windows', android: 'Android', steamdeck: 'Steam Deck' };
+  const TYPES = { ready: 'Chơi ngay', patch: 'Cần game gốc' };
+  const SORTS = { updated: 'Mới cập nhật', newest: 'Ngày đăng: Mới nhất', oldest: 'Ngày đăng: Cũ nhất', title: 'Tên A–Z' };
+  const BADGE_DAYS = 14;
+  const typeOf = project => project.needsOriginal ? 'patch' : 'ready';
+  const lastChange = project => Date.parse(project.updatedAt || project.publishedAt);
+  // Ignore case, Vietnamese accents and full-width variants when searching.
+  const searchable = text => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+  const statusBadge = project => {
+    if (Date.now() - lastChange(project) > BADGE_DAYS * 864e5) return null;
+    if (!project.updatedAt) return el('span', 'banner-status is-new', 'Mới');
+    const numbered = /^\d+(\.\d+)+$/.test(project.version || '') && project.version !== '1.0';
+    return el('span', 'banner-status', numbered ? `Cập nhật v${project.version}` : 'Cập nhật');
+  };
+
   const gallery = document.querySelector('#banners');
   if (gallery) {
-    const cards = [];
-    const newestFirst = [...projects].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
-    newestFirst.forEach((project, index) => {
+    const cards = projects.map(project => {
       const banner = el('a', 'project-banner banner-' + project.id);
       banner.href = project.page;
 
@@ -37,70 +52,51 @@
       const image = safeImage(project.banner);
       if (image) {
         const img = el('img', 'banner-image');
-        img.src = image;
-        img.alt = project.bannerAlt || project.title;
-        img.loading = index === 0 ? 'eager' : 'lazy';
+        img.loading = 'lazy';
         img.decoding = 'async';
+        img.alt = project.bannerAlt || project.title;
+        img.src = image;
         banner.append(img);
       }
 
-      // SteamGridDB Grid vertical poster (for Grid Logo view)
+      // Vertical poster for grid mode
       const gridImage = safeImage(project.gridImage);
       if (gridImage) {
         const gridImg = el('img', 'grid-poster-image');
-        gridImg.src = gridImage;
-        gridImg.alt = project.title + ' Poster';
         gridImg.loading = 'lazy';
         gridImg.decoding = 'async';
+        gridImg.alt = '';
+        gridImg.src = gridImage;
         banner.append(gridImg);
       }
 
       const content = el('div', 'banner-content');
-      content.append(el('span', 'banner-category', project.category), el('h2', '', project.title), el('span', 'banner-japanese', project.japanese));
+      content.append(el('span', 'banner-category', project.category));
       if (project.age) content.append(el('span', 'banner-age', project.age));
+      const badge = statusBadge(project);
+      if (badge) content.append(badge);
+      content.append(el('h2', '', project.title));
+      const subtitle = project.vietnameseTitle || project.japanese;
+      if (subtitle !== project.title) content.append(el('span', 'banner-japanese', subtitle));
+      const platforms = project.patchPlatforms.map(key => PLATFORMS[key]).join(' · ');
+      const meta = el('span', 'banner-meta');
+      meta.append(el('span', '', platforms), el('span', 'banner-type type-' + typeOf(project), TYPES[typeOf(project)]));
+      content.append(meta);
       if (!hasPatch(project)) content.append(comingSoon());
       banner.append(content, el('span', 'banner-open', 'Xem dự án →'));
-      gallery.append(banner);
-      cards.push({ banner, series: project.series });
+      return {
+        project,
+        banner,
+        text: searchable([project.title, project.japanese, project.vietnameseTitle, project.developer, project.series, project.category, GENRES[project.genre]].filter(Boolean).join(' '))
+      };
     });
 
-    const filter = document.querySelector('#series-filter');
-    if (filter) {
-      const label = el('label', '', 'Dòng game');
-      label.htmlFor = 'project-series';
-      const select = el('select');
-      select.id = 'project-series';
-      select.setAttribute('aria-controls', 'banners');
-      const all = el('option', '', 'Tất cả');
-      all.value = '';
-      select.append(all);
-      const groups = [...new Set(cards.map(card => card.series))];
-      groups.sort((a, b) => a.localeCompare(b, 'vi')).forEach(series => {
-        const option = el('option', '', series);
-        option.value = series;
-        select.append(option);
-      });
-      select.addEventListener('change', () => {
-        cards.forEach(({ banner, series }) => {
-          banner.hidden = Boolean(select.value && select.value !== series);
-        });
-      });
-      const dateSort = el('button', '', 'Ngày đăng: Mới nhất');
-      dateSort.type = 'button';
-      dateSort.setAttribute('aria-controls', 'banners');
-      let descending = true;
-      dateSort.addEventListener('click', () => {
-        descending = !descending;
-        dateSort.textContent = descending ? 'Ngày đăng: Mới nhất' : 'Ngày đăng: Cũ nhất';
-        const banners = cards.map(({ banner }) => banner);
-        gallery.replaceChildren(...(descending ? banners : banners.reverse()));
-      });
-      filter.append(label, select, dateSort);
-    }
+    const controls = document.querySelector('#catalog-controls');
+    if (controls) initCatalog(controls, gallery, cards);
+    else gallery.append(...cards.map(card => card.banner));
 
     /* ── Interactive features for homepage ── */
     initViewSwitcher();
-    initScrollAnimations();
     initScrollProgress();
     initNavScroll();
     initCursorGlow();
@@ -146,6 +142,15 @@
     dateValue.append(published);
     dateFact.append(el('dt', '', 'Ngày đăng'), dateValue);
     meta.append(dateFact);
+    if (project.updatedAt) {
+      const updated = el('time', '', new Intl.DateTimeFormat('vi-VN', { dateStyle: 'short', timeZone: 'Asia/Bangkok' }).format(new Date(project.updatedAt)));
+      updated.dateTime = project.updatedAt;
+      const updatedFact = el('div');
+      const updatedValue = el('dd');
+      updatedValue.append(updated);
+      updatedFact.append(el('dt', '', 'Cập nhật'), updatedValue);
+      meta.append(updatedFact);
+    }
     panel.append(meta); sidebar.append(panel);
     const source = safeUrl(project.sourceUrl);
     if (source) {
@@ -293,7 +298,6 @@
   function initScrollAnimations() {
     if (typeof document.querySelectorAll !== 'function') return;
     const selectors = [
-      '.project-banner',
       '.article',
       '.screenshot-card',
       '.download-card',
@@ -309,13 +313,6 @@
     targets.forEach(node => {
       if (typeof node.setAttribute === 'function') node.setAttribute('data-animate', '');
     });
-
-    const banners = document.querySelectorAll('.project-banner');
-    if (banners && banners.forEach) {
-      banners.forEach((banner, i) => {
-        if (banner.classList) banner.classList.add(`stagger-${i + 1}`);
-      });
-    }
 
     if (typeof IntersectionObserver !== 'function') {
       targets.forEach(node => {
@@ -557,6 +554,148 @@
   }
 
   /**
+   * Homepage catalog — search, filter chips, sorting and shareable URLs.
+   */
+  function initCatalog(controls, gallery, cards) {
+    const seriesCounts = {};
+    projects.forEach(({ series }) => { seriesCounts[series] = (seriesCounts[series] || 0) + 1; });
+    // A series is only worth filtering by once it has several projects.
+    const seriesOptions = Object.fromEntries(Object.keys(seriesCounts)
+      .filter(series => seriesCounts[series] > 1)
+      .sort((a, b) => a.localeCompare(b, 'vi'))
+      .map(series => [series, series]));
+    const used = (options, keysOf) => Object.fromEntries(Object.entries(options)
+      .filter(([key]) => projects.some(project => keysOf(project).includes(key))));
+    const groups = [
+      { name: 'genre', label: 'Thể loại', keysOf: project => [project.genre], options: GENRES },
+      { name: 'platform', label: 'Nền tảng', keysOf: project => project.patchPlatforms, options: PLATFORMS },
+      { name: 'type', label: 'Loại', keysOf: project => [typeOf(project)], options: TYPES },
+      { name: 'series', label: 'Dòng game', keysOf: project => [project.series], options: seriesOptions }
+    ].map(group => ({ ...group, options: used(group.options, group.keysOf) }));
+
+    /* ── State, restored from the address bar ── */
+    const params = new URLSearchParams(typeof location === 'undefined' ? '' : location.search);
+    const state = { q: params.get('q') || '', sort: Object.hasOwn(SORTS, params.get('sort') || '') ? params.get('sort') : 'updated' };
+    groups.forEach(({ name, options }) => {
+      const value = params.get(name) || '';
+      state[name] = Object.hasOwn(options, value) ? value : '';
+    });
+
+    /* ── Controls ── */
+    const search = el('input', 'catalog-search');
+    search.type = 'search';
+    search.placeholder = 'Tìm theo tên game, nhà phát triển…';
+    search.setAttribute('aria-label', 'Tìm dự án');
+    search.setAttribute('aria-controls', 'banners');
+    search.value = state.q;
+
+    const sort = el('select', 'catalog-sort');
+    sort.setAttribute('aria-label', 'Sắp xếp');
+    sort.setAttribute('aria-controls', 'banners');
+    Object.entries(SORTS).forEach(([value, label]) => {
+      const option = el('option', '', label);
+      option.value = value;
+      sort.append(option);
+    });
+    sort.value = state.sort;
+
+    const toggle = el('button', 'catalog-toggle', 'Bộ lọc');
+    toggle.type = 'button';
+    toggle.setAttribute('aria-controls', 'catalog-filters');
+
+    const panel = el('div', 'catalog-filters');
+    panel.id = 'catalog-filters';
+    const chips = [];
+    groups.forEach(({ name, label, options }) => {
+      if (!Object.keys(options).length) return;
+      const group = el('div', 'chip-group');
+      group.setAttribute('role', 'group');
+      group.setAttribute('aria-label', label);
+      group.append(el('span', 'chip-label', label));
+      Object.entries(options).forEach(([value, text]) => {
+        const chip = el('button', 'chip', text);
+        chip.type = 'button';
+        chip.addEventListener('click', () => {
+          state[name] = state[name] === value ? '' : value;
+          update();
+        });
+        chips.push({ chip, name, value });
+        group.append(chip);
+      });
+      panel.append(group);
+    });
+
+    const count = el('p', 'catalog-count');
+    count.setAttribute('role', 'status');
+    const reset = el('button', 'catalog-reset', 'Xóa bộ lọc');
+    reset.type = 'button';
+    const bar = el('div', 'catalog-bar');
+    bar.append(search, sort, toggle);
+    const summary = el('div', 'catalog-summary');
+    summary.append(count, reset);
+    controls.append(bar, panel, summary);
+
+    /* ── Rendering ── */
+    const compare = {
+      updated: (a, b) => lastChange(b.project) - lastChange(a.project),
+      newest: (a, b) => Date.parse(b.project.publishedAt) - Date.parse(a.project.publishedAt),
+      oldest: (a, b) => Date.parse(a.project.publishedAt) - Date.parse(b.project.publishedAt),
+      title: (a, b) => a.project.title.localeCompare(b.project.title, 'vi', { numeric: true })
+    };
+    const applySort = () => gallery.replaceChildren(...[...cards].sort(compare[state.sort]).map(card => card.banner));
+
+    const saveUrl = () => {
+      if (typeof history === 'undefined' || typeof location === 'undefined') return;
+      const next = new URLSearchParams();
+      if (state.q.trim()) next.set('q', state.q.trim());
+      groups.forEach(({ name }) => { if (state[name]) next.set(name, state[name]); });
+      if (state.sort !== 'updated') next.set('sort', state.sort);
+      const query = next.toString();
+      try { history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash); } catch {}
+    };
+
+    const render = () => {
+      const words = searchable(state.q).split(/\s+/).filter(Boolean);
+      let shown = 0;
+      cards.forEach(({ project, banner, text }) => {
+        const visible = words.every(word => text.includes(word)) &&
+          groups.every(({ name, keysOf }) => !state[name] || keysOf(project).includes(state[name]));
+        banner.hidden = !visible;
+        if (visible) shown += 1;
+      });
+      chips.forEach(({ chip, name, value }) => chip.setAttribute('aria-pressed', String(state[name] === value)));
+      const active = groups.filter(({ name }) => state[name]).length;
+      toggle.textContent = active ? `Bộ lọc (${active})` : 'Bộ lọc';
+      reset.hidden = !active && !words.length;
+      count.textContent = shown === cards.length ? `${shown} dự án`
+        : shown ? `${shown} / ${cards.length} dự án`
+        : 'Không tìm thấy dự án phù hợp. Hãy thử từ khóa khác hoặc xóa bộ lọc.';
+    };
+    const update = () => { render(); saveUrl(); };
+
+    /* ── Events ── */
+    // On phones the chips are collapsed behind this button; wider screens always show them.
+    const setOpen = open => {
+      panel.className = open ? 'catalog-filters is-open' : 'catalog-filters';
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+    let open = false;
+    setOpen(open);
+    toggle.addEventListener('click', () => { open = !open; setOpen(open); });
+    search.addEventListener('input', () => { state.q = search.value; update(); });
+    sort.addEventListener('change', () => { state.sort = sort.value; applySort(); saveUrl(); });
+    reset.addEventListener('click', () => {
+      state.q = search.value = '';
+      groups.forEach(({ name }) => { state[name] = ''; });
+      update();
+      if (typeof search.focus === 'function') search.focus();
+    });
+
+    applySort();
+    render();
+  }
+
+  /**
    * Feature 9 — View switcher (Banner vs SteamGridDB Grid Logo view)
    */
   function initViewSwitcher() {
@@ -577,24 +716,26 @@
         btnGrid.classList.toggle('active', isGrid);
         btnGrid.setAttribute('aria-pressed', isGrid.toString());
       }
+    };
+    const chooseMode = mode => {
+      setMode(mode);
       try {
-        if (typeof localStorage !== 'undefined') {
-          localStorage.setItem('hako_view_mode', mode);
-        }
+        if (typeof localStorage !== 'undefined') localStorage.setItem('hako_view_mode', mode);
       } catch {}
     };
 
     if (typeof btnBanner.addEventListener === 'function') {
-      btnBanner.addEventListener('click', () => setMode('banner'));
+      btnBanner.addEventListener('click', () => chooseMode('banner'));
     }
     if (typeof btnGrid.addEventListener === 'function') {
-      btnGrid.addEventListener('click', () => setMode('grid'));
+      btnGrid.addEventListener('click', () => chooseMode('grid'));
     }
 
     try {
       if (typeof localStorage !== 'undefined') {
         const saved = localStorage.getItem('hako_view_mode');
-        if (saved === 'grid') setMode('grid');
+        // Grid is the default set in index.html.
+        if (saved === 'banner') setMode('banner');
       }
     } catch {}
   }
