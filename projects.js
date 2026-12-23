@@ -297,6 +297,7 @@ window.HAKO_PROJECTS = [
     ],
     "page": "renalith-saga.html",
     "publishedAt": "2026-11-03T16:57:02+07:00",
+    "updatedAt": "2026-12-24T05:34:02+07:00",
     "genre": "rpg",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
@@ -332,6 +333,17 @@ window.HAKO_PROJECTS = [
         "label": "Hướng dẫn cài đặt",
         "kind": "guide",
         "url": "https://github.com/mymy0201/Renalith-Saga-Vietnamese#h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "24/12/2026",
+        "items": [
+          "Đối chiếu bản tiếng Nhật và sửa xưng hô trong hơn 500 dòng thoại.",
+          "Thống nhất cách xưng hô giữa Renalith với bạn bè trong làng Iris, sơ Misa, sư phụ và các bạn đồng hành.",
+          "Sửa những chỗ gọi sai giới tính của Yogiri và Horn.",
+          "Thống nhất địa danh Sông Đỏ (Red River) và cách viết tên Yogiri."
+        ]
       }
     ],
     "installation": [
@@ -1352,5 +1364,146 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "The Weeping Swan"
+  },
+  {
+    "id": "kuon-no-kanata",
+    "page": "kuon-no-kanata.html",
+    "publishedAt": "2026-12-24T05:01:04+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": false,
+    "requires": "Không cần game gốc",
+    "banner": "img/kuon-no-kanata/cover/banner.jpg",
+    "bannerAlt": "Hình nền màn hình tiêu đề Kuon no Kanata",
+    "gridImage": "img/kuon-no-kanata/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/kuon-no-kanata/screenshots/01.jpg",
+        "caption": "Giao diện căn cứ"
+      },
+      {
+        "src": "img/kuon-no-kanata/screenshots/02.jpg",
+        "caption": "Thông tin nhân vật Kanata"
+      },
+      {
+        "src": "img/kuon-no-kanata/screenshots/03.jpg",
+        "caption": "Shuna giao chiến với Orc"
+      },
+      {
+        "src": "img/kuon-no-kanata/screenshots/04.jpg",
+        "caption": "Kuon và Kanata thuở nhỏ trong đoạn mở đầu"
+      }
+    ],
+    "artworkSource": "https://www.freem.ne.jp/win/game/32355",
+    "artworkCredit": "ふりーむ！ · 久遠の彼方",
+    "title": "Kuon no Kanata",
+    "japanese": "久遠の彼方",
+    "category": "TACTICAL RPG",
+    "theme": "ocean",
+    "developer": "Ｔ・Ｓ (信じた馬鹿が俺だった)",
+    "platform": "Windows",
+    "engine": "SRPG Studio 1.305",
+    "scriptLength": "62.653 mục văn bản (khoảng 48.700 câu thoại trong 236 bản đồ)",
+    "releaseFormat": "Gói game Việt hóa chạy trực tiếp trên PC (.RAR)",
+    "age": "15+",
+    "description": "Một nghìn năm sau khi Dũng giả đánh bại Ma vương và loài người làm chủ lục địa, xã hội quý tộc nơi phép thuật quyết định mọi giá trị dần lộ ra những vết rạn. Theo chân cặp song sinh hoàng tộc Kuon và Kanata của nước Touga trong một SRPG dài 30 chương, khoảng 40 giờ chơi. Nhân vật không mất vĩnh viễn; nếu thua trận, người chơi được giữ kinh nghiệm và tiền để đánh lại.",
+    "note": "Game miễn phí, được tác giả xếp hạng 15+ trên Freem. Bản Việt hóa làm trên phiên bản game 1.21, dịch từ tiếng Nhật và chưa được chơi thử toàn bộ. Tên riêng cùng cách xưng hô có thể còn được chỉnh sửa. Logo trên màn hình tiêu đề giữ nguyên tiếng Nhật.",
+    "version": "1.0",
+    "releaseNotes": "Kuon no Kanata Việt hóa v1.0, làm trên phiên bản game 1.21. Việt hóa toàn bộ cốt truyện cùng giao diện, vật phẩm, kỹ năng, từ điển thuật ngữ và các hình có chữ.",
+    "sourceLabel": "Freem · 久遠の彼方",
+    "sourceUrl": "https://www.freem.ne.jp/win/game/32355",
+    "downloads": [
+      {
+        "label": "Tải Kuon no Kanata Việt hóa v1.0 · PC",
+        "size": "633 MB",
+        "url": "https://drive.google.com/file/d/1rAtCQsTdm6YUwp9g9DIa8Rk9xVJhLABm/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "24/12/2026 — Phiên bản 1.0",
+        "items": [
+          "Việt hóa toàn bộ lời thoại của 30 chương, gồm cả hội thoại phụ tại căn cứ.",
+          "Việt hóa giao diện, tên và mô tả vật phẩm, vũ khí, kỹ năng, trạng thái, lớp nhân vật cùng 62 trang thuật ngữ.",
+          "Vẽ lại thẻ tiêu đề chương, nền căn cứ, màn hình hướng dẫn và các hình trong truyện có chữ tiếng Nhật.",
+          "Thêm font hỗ trợ tiếng Việt và cơ chế tự động ngắt dòng theo từ."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Chơi trên PC",
+        "text": "Giải nén toàn bộ gói RAR vào một thư mục riêng rồi chạy game.exe. Không cần cài game gốc."
+      },
+      {
+        "title": "Nếu game chạy chậm",
+        "text": "Mở game.ini và đổi HighPerf=0 thành HighPerf=1 để chạy ở 30 FPS."
+      }
+    ],
+    "controlsTitle": "Điều khiển mặc định",
+    "controlsCaption": "Bàn phím và chuột theo game.ini đi kèm",
+    "controls": [
+      [
+        "LEFT / UP / RIGHT / DOWN",
+        "Di chuyển",
+        "← ↑ → ↓"
+      ],
+      [
+        "SELECT",
+        "Chọn / xác nhận",
+        "Z, Enter"
+      ],
+      [
+        "CANCEL",
+        "Hủy / quay lại",
+        "X, Ctrl"
+      ],
+      [
+        "OPTION",
+        "Xem thông tin nhân vật / tùy chọn",
+        "C"
+      ],
+      [
+        "OPTION2",
+        "Tùy chọn 2",
+        "Shift"
+      ],
+      [
+        "L_SWITCH",
+        "Chuyển trái",
+        "A"
+      ],
+      [
+        "R_SWITCH",
+        "Chuyển phải",
+        "S"
+      ],
+      [
+        "SYSTEM",
+        "Hệ thống",
+        "X, chuột phải"
+      ],
+      [
+        "SKIP",
+        "Bỏ qua",
+        "Space"
+      ],
+      [
+        "FULLSCREEN",
+        "Toàn màn hình",
+        "F4"
+      ],
+      [
+        "RESET",
+        "Khởi động lại",
+        "F12"
+      ],
+      [
+        "EXIT",
+        "Thoát",
+        "Esc"
+      ]
+    ],
+    "series": "Kuon no Kanata"
   }
 ];
