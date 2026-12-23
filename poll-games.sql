@@ -11,16 +11,24 @@ create table if not exists haniho_poll.games (
 insert into haniho_poll.games (id) values
   ('rance-ix'),
   ('rance-01'),
+  ('rance-quest'),
   ('daiteikoku'),
   ('daibanchou'),
   ('daiakuji'),
   ('baldr-sky-zero-2'),
   ('baldr-sky-zero'),
+  ('baldr-sky'),
   ('amayui-labyrinth-meister'),
   ('kamidori-alchemy-meister'),
+  ('himegari-dungeon-meister'),
   ('ef-the-latter-tale'),
+  ('tenshi-no-nichiyoubi'),
   ('yggdra-union'),
-  ('path-of-wuxia')
+  ('riviera'),
+  ('knights-in-the-nightmare'),
+  ('path-of-wuxia'),
+  ('tale-of-wuxia'),
+  ('tale-of-wuxia-pre-sequel')
 on conflict do nothing;
 
 create table if not exists haniho_poll.game_votes (
