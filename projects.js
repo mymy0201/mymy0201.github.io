@@ -1166,5 +1166,82 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "ef"
+  },
+  {
+    "id": "the-weeping-swan",
+    "page": "the-weeping-swan.html",
+    "publishedAt": "2026-12-23T21:29:00+07:00",
+    "banner": "img/the-weeping-swan/cover/banner.jpg",
+    "bannerAlt": "Màn hình tiêu đề The Weeping Swan",
+    "gridImage": "img/the-weeping-swan/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/the-weeping-swan/screenshots/01.jpg",
+        "caption": "Xách đèn đi trong đêm"
+      },
+      {
+        "src": "img/the-weeping-swan/screenshots/02.jpg",
+        "caption": "Trò chuyện cùng Tô Liên Yên"
+      },
+      {
+        "src": "img/the-weeping-swan/screenshots/03.jpg",
+        "caption": "Lão bộc nhà họ Phương nơi khách điếm"
+      },
+      {
+        "src": "img/the-weeping-swan/screenshots/04.jpg",
+        "caption": "Trước cổng thành"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/3220060/",
+    "artworkCredit": "Steam · The Weeping Swan",
+    "title": "The Weeping Swan",
+    "japanese": "哀鸿：城破十日记",
+    "category": "VISUAL NOVEL",
+    "theme": "rose",
+    "developer": "ZerocreationGame (零创游戏)",
+    "platform": "Windows (Steam)",
+    "engine": "Unity 2022.3.62f2 (Mono)",
+    "scriptLength": "21.265 dòng kịch bản (51 chương/nhánh)",
+    "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP, có trình cài đặt)",
+    "description": "Ai Hồng: Thành Phá Thập Nhật Ký là visual novel lấy bối cảnh thành Dương Châu cuối triều Minh, cùng nhà phát triển với The Hungry Lamb. Người chơi vào vai thư sinh Phương Tri Hựu, kẻ mắc chứng “thú thị” nhìn người hóa yêu, tìm đường sống qua mười ngày thành vỡ, lần giở ký ức đã mất và đưa ra các lựa chọn dẫn đến nhiều kết cục khác nhau.",
+    "note": "Trò chơi có cảnh thảm sát, bạo lực và cái chết. Bản Việt hóa làm trên phiên bản game 3.3 và chưa được chơi thử toàn bộ các nhánh. Logo cùng tên người trong danh đề giữ nguyên như bản gốc.",
+    "version": "1.0",
+    "releaseNotes": "Việt hóa toàn bộ 21.265 dòng kịch bản từ tiếng Trung giản thể theo văn phong cổ điển, cùng giao diện, sơ đồ truyện, thẻ chương, các hình có chữ và danh đề cuối truyện.",
+    "sourceLabel": "Steam · The Weeping Swan",
+    "sourceUrl": "https://store.steampowered.com/app/3220060/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa v1.0 (Google Drive)",
+        "url": "https://drive.google.com/file/d/1NzBzJXiNztAfUjhIbWd5lY-KI1wV5CPJ/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "23/12/2026 — Phiên bản 1.0",
+        "items": [
+          "Việt hóa toàn bộ lời thoại, lời dẫn truyện, lựa chọn và giao diện; thêm tùy chọn Tiếng Việt trong phần cài đặt.",
+          "Vẽ lại nút bấm, tiêu đề trang, nhãn sơ đồ truyện, thẻ chương và danh đề cuối truyện bằng tiếng Việt.",
+          "Bổ sung thẻ tiêu đề và hình nền cho 13 cảnh chết vốn bị trống trong game.",
+          "Sửa ngắt dòng chữ có dấu ở màn hình lưu/tải và lịch sử thoại.",
+          "Dùng logo tiếng Trung nguyên bản trên màn hình tiêu đề.",
+          "Kèm trình cài đặt và gỡ cài đặt."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần sở hữu bản game Windows. Bản vá được làm và thử trên phiên bản 3.3. Tắt game trước khi cài và mở thư mục cài đặt trên Steam bằng Manage > Browse local files."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Giải nén toàn bộ gói ZIP vào thư mục game (nơi có TheLamentingGeese.exe), rồi chạy “Cai dat.bat”. Nếu giải nén ở nơi khác, dán đường dẫn thư mục game khi được hỏi. Mở game, vào Cài đặt (biểu tượng bánh răng) và chọn Tiếng Việt."
+      },
+      {
+        "title": "Bản lưu, cập nhật và gỡ cài đặt",
+        "text": "Bản lưu cũ vẫn dùng được. Nếu game cập nhật làm mất tiếng Việt, chạy lại “Cai dat.bat”; những câu bị thay đổi sẽ hiện tiếng Anh. Để gỡ bản vá, tắt game rồi chạy “Go cai dat.bat”. Xem “DOC TRUOC.txt” trong gói ZIP để biết thêm thông tin."
+      }
+    ],
+    "series": "The Weeping Swan"
   }
 ];
