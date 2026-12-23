@@ -1,6 +1,11 @@
 const fs = require('fs');
 const vm = require('vm');
 const assert = require('assert/strict');
+const { renderAll } = require('./build.cjs');
+// Pages must match what build.cjs generates from projects.js.
+for (const [file, html] of renderAll()) {
+  assert(fs.existsSync(file) && fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n') === html, file + ' is out of date. Run: node build.cjs');
+}
 class Element {
   constructor(tag) { this.tag = tag; this.children = []; }
   append(...nodes) { this.children.push(...nodes); }
@@ -147,7 +152,9 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   assert(html.includes(`src="${project.banner}"`));
   assert(!html.includes('img/ava.png'));
   assert(!html.includes('header-img-background.jpg'));
-  assert(html.includes(project.artworkSource));
+  for (const { url } of [{ url: project.artworkSource }, ...(project.extraArtwork || [])]) assert(html.includes(url));
+  const slug = project.page.replace('.html', '');
+  assert(html.includes(`data-page-views="${slug}"`));
 }
 console.log('PASS: local JPEG assets, detail-page images and artwork credits, no unrelated template art, matching deployed images.');
 

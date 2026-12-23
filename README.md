@@ -4,13 +4,12 @@ The homepage is a searchable catalog of game projects with filters for genre, pl
 
 ## Files
 
-- index.html — banner gallery
-- vestaria-saga-i-plus.html — Vestaria Saga I+ detail page
-- kichikuou-rance.html — Kichikuou Rance detail page
-- renalith-saga.html — Renalith Saga detail page
-- vestaria-saga-ii-remake.html — Vestaria Saga II Remake detail page
-- blades-of-jianghu.html — Blades of Jianghu detail page
-- rance-x.html — Rance X detail page
+- index.html — homepage catalog (hand-written, except the link preview tags and no-JavaScript links)
+- vote.html — poll page (hand-written, except the link preview tags)
+- <game>.html — one page per game, generated; do not edit by hand
+- build.cjs — generates the game pages and refreshes dist/
+- optimize-images.py — shrinks oversized covers and screenshots
+- verify.cjs — checks
 - projects.js — shared project descriptions, links, versions, banner paths and credits
 - style.css — responsive styles (600px and 850px breakpoints)
 - app.js — gallery and project rendering
@@ -19,7 +18,7 @@ The homepage is a searchable catalog of game projects with filters for genre, pl
 - dist/ — deployable files
 - template-original/ — preserved original template HTML and styles
 
-No framework, packages, build step, remote fonts or CDN dependencies are required. Open index.html directly to view the site. All paths work on GitHub Pages repository subpaths.
+No framework, packages, remote fonts or CDN dependencies are required. The generated pages are committed, so the site also works without running the build. Open index.html directly to view the site. All paths work on GitHub Pages repository subpaths.
 
 ## Update project releases
 
@@ -48,7 +47,9 @@ Add `size` (for example `"155 MB"`) to a download entry to show its file size.
 
 The homepage "Sắp tới" section comes from `HAKO_UPCOMING` at the top of `projects.js`. Use `"status": "progress"` for a game being translated and `"poll"` for a series open for votes. Keep poll entries in step with `vote.html`.
 
-After adding a project or changing a title, description or banner, run `node refresh-meta.cjs`. It rewrites the description, link preview and favicon tags in every page. Update `SITE` in that file if the domain changes.
+After any change to `projects.js`, `app.js`, `style.css` or an image, run `node build.cjs`, then `node verify.cjs`. Update `SITE` in `build.cjs` if the domain changes.
+
+Optional page fields: `fullTitle` (longer page heading), `downloadNote` (text under the download buttons), `guideNote` (replaces the common questions) and `extraArtwork` (more image credits).
 
 A series gets its own filter once it has at least two projects.
 
@@ -87,17 +88,28 @@ Replace `banner.jpg` for the landscape cover shown on the homepage and detail pa
 
 Drop screenshots into the game's `screenshots/` folder, then run `node refresh-screenshots.cjs` from the repo. Use names such as `03-battle.png` with no spaces. The command sorts by filename, keeps captions for files with unchanged names, and updates `projects.js`. Edit captions in `projects.js` if desired. Open `index.html` directly to preview offline.
 
-To add another project, add its configuration in `projects.js`, including its series, duplicate a detail page, and create the matching image folders.
+## Add a project
+
+1. Create `img/<game-page-slug>/cover/` with `banner.jpg` and `poster.jpg`, and add screenshots to `img/<game-page-slug>/screenshots/`.
+2. Add the project to `projects.js`. Copying a similar entry is easiest; set `screenshots` to `[]`.
+3. Run these commands:
+
+```powershell
+node refresh-screenshots.cjs
+python optimize-images.py
+node build.cjs
+node verify.cjs
+```
+
+4. For page view counts, register the page slug in Supabase (see "Enable page view counts").
 
 ## Refresh deployment files
 
-Run in PowerShell from this folder:
+`node build.cjs` also copies the site to `dist/`.
 
-```powershell
-New-Item -ItemType Directory -Force dist | Out-Null
-Copy-Item *.html,style.css,app.js,projects.js,vote.js,page-views.js,.nojekyll -Destination dist -Force
-Copy-Item img -Destination dist -Recurse -Force
-```
+## Optimize images
+
+Run `python optimize-images.py` (needs [Pillow](https://pypi.org/project/pillow/)), or add `--check` to preview. It resizes and recompresses only covers and screenshots that are over their size budget, keeping filenames and formats. It overwrites files, so keep originals elsewhere if you need them.
 
 ## Enable shared project voting
 
@@ -116,7 +128,7 @@ order by votes desc, choice;
 
 ## Enable page view counts
 
-Run `page-views.sql` in the Supabase SQL Editor. Each page footer shows its total after the first counted visit. Supabase stores one aggregate row per page without individual visit records, and the browser reuses its last total for 30 minutes in the same tab. The numbers measure page views and can include repeat visitors. When adding a page, register its slug in the SQL allowlist and give it the matching `data-page-views` footer and `page-views.js` script.
+Run `page-views.sql` in the Supabase SQL Editor. Each page footer shows its total after the first counted visit. Supabase stores one aggregate row per page without individual visit records, and the browser reuses its last total for 30 minutes in the same tab. The numbers measure page views and can include repeat visitors. When adding a page, register its slug in the SQL allowlist; `build.cjs` adds the counter to the page.
 
 ## Free hosting
 
