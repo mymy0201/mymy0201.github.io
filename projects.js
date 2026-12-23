@@ -1,4 +1,12 @@
 /* Edit project information, downloads, changelog, instructions and screenshots here. */
+/* "Sắp tới" on the homepage. status: "progress" (being translated) or "poll" (open for votes; keep in step with vote.html). */
+window.HAKO_UPCOMING = [
+  { "title": "Rance series", "detail": "Rance IX · Rance 01", "image": "img/poll/rance-x.webp", "status": "poll" },
+  { "title": "Dai series", "detail": "Daiteikoku · Daibanchou · Daiakuji", "image": "img/poll/daiteikoku.webp", "status": "poll" },
+  { "title": "Baldr series", "detail": "Baldr Sky Zero 2 · Baldr Sky Zero", "image": "img/poll/baldr-heart.webp", "status": "poll" },
+  { "title": "Meister series", "detail": "Amayui Labyrinth Meister · Kamidori Alchemy Meister", "image": "img/poll/amayui-labyrinth-meister.webp", "status": "poll" }
+];
+
 window.HAKO_PROJECTS = [
   {
     "id": "vestaria",
@@ -22,6 +30,7 @@ window.HAKO_PROJECTS = [
     "genre": "tactics",
     "patchPlatforms": ["windows", "steamdeck"],
     "needsOriginal": false,
+    "requires": "Không cần game gốc",
     "banner": "img/vestaria-saga-i-plus/cover/banner.jpg",
     "bannerAlt": "Ảnh chụp gameplay Vestaria Saga I+",
     "gridImage": "img/vestaria-saga-i-plus/cover/poster.jpg",
@@ -47,6 +56,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải Vestaria Saga I+ Việt hóa v1.0 · PC",
+        "size": "921 MB",
         "url": "https://drive.google.com/file/d/1FccgbILy9kiOHPJW_T_xcpESbPp9FjqF/view"
       }
     ],
@@ -202,6 +212,7 @@ window.HAKO_PROJECTS = [
     "genre": "tactics",
     "patchPlatforms": ["windows", "android"],
     "needsOriginal": false,
+    "requires": "Không cần game gốc",
     "banner": "img/kichikuou-rance/cover/banner.jpg",
     "bannerAlt": "Bìa gốc Kichikuou Rance của AliceSoft",
     "gridImage": "img/kichikuou-rance/cover/poster.jpg",
@@ -227,6 +238,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải Kichikuou Rance Việt hóa v1.0 · PC",
+        "size": "154 MB",
         "url": "https://drive.google.com/file/d/1285iwtbB69V6vDdtPhjKLOb_lHCdZnmo/view?usp=sharing"
       }
     ],
@@ -285,6 +297,7 @@ window.HAKO_PROJECTS = [
     "genre": "rpg",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Game gốc tiếng Nhật v1.02",
     "banner": "img/renalith-saga/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Renalith Saga của CHERIS SOFT",
     "gridImage": "img/renalith-saga/cover/poster.jpg",
@@ -352,6 +365,7 @@ window.HAKO_PROJECTS = [
     "genre": "tactics",
     "patchPlatforms": ["windows", "steamdeck"],
     "needsOriginal": false,
+    "requires": "Không cần game gốc",
     "banner": "img/vestaria-saga-ii-remake/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Vestaria Saga II Remake",
     "gridImage": "img/vestaria-saga-ii-remake/cover/poster.jpg",
@@ -377,6 +391,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải Vestaria Saga II Remake Việt hóa (Google Drive)",
+        "size": "630 MB",
         "url": "https://drive.google.com/file/d/1BSgaoqxs7BPeRHh2K-YTBjZYR9qHSsGw/view"
       }
     ],
@@ -429,6 +444,7 @@ window.HAKO_PROJECTS = [
     "genre": "wuxia",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Game v1.18 (DLsite, Windows x64), BepInEx 6 và XUnity.AutoTranslator",
     "banner": "img/blades-of-jianghu/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Blades of Jianghu",
     "gridImage": "img/blades-of-jianghu/cover/poster.jpg",
@@ -454,6 +470,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản vá v1.0.1 (Google Drive)",
+        "size": "30 MB",
         "url": "https://drive.google.com/file/d/1JkwBYY41kRtrURvVnubxEG9qevzlKFug/view?usp=sharing"
       }
     ],
@@ -494,6 +511,7 @@ window.HAKO_PROJECTS = [
     "genre": "rpg",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Game gốc tiếng Nhật v1.0.4",
     "banner": "img/rance-x/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Rance X của AliceSoft",
     "gridImage": "img/rance-x/cover/poster.jpg",
@@ -563,6 +581,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải Rance X Việt hóa (Google Drive)",
+        "size": "1,5 GB",
         "url": "https://drive.google.com/file/d/1QN2yn5ItCSdI-kIQJ6_6sZVA7Pr1gExg/view?usp=drive_link"
       }
     ],
@@ -601,6 +620,7 @@ window.HAKO_PROJECTS = [
     "genre": "tactics",
     "patchPlatforms": ["android"],
     "needsOriginal": true,
+    "requires": "APK Android gốc của Gloria Union FHD Edition",
     "banner": "img/gloria-union/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm Gloria Union: Twin Fates in Blue Ocean",
     "gridImage": "img/gloria-union/cover/poster.jpg",
@@ -626,6 +646,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản vá Android (Google Drive)",
+        "size": "167 MB",
         "url": "https://drive.google.com/file/d/1We6AiQna051Vwtr5QuTYOQE0ow-MlyuX/view"
       }
     ],
@@ -645,6 +666,7 @@ window.HAKO_PROJECTS = [
     "genre": "tactics",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Bản Nhật đầy đủ, đã cài Append 1–5",
     "banner": "img/amayui-castle-meister/cover/banner.jpg",
     "gridImage": "img/amayui-castle-meister/cover/poster.jpg",
     "logoImage": null,
@@ -697,6 +719,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản vá tiếng Việt v1.0 (Google Drive)",
+        "size": "24 MB",
         "url": "https://drive.google.com/file/d/1t4u-94zsLL4djORdPFnl8pXA6jNV-bDf/view?usp=sharing"
       }
     ],
@@ -724,6 +747,7 @@ window.HAKO_PROJECTS = [
     "genre": "tactics",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Bản tiếng Anh trên Steam, đã cài bản vá Kagura Games",
     "banner": "img/sengoku-rance/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Sengoku Rance của AliceSoft",
     "gridImage": "img/sengoku-rance/cover/poster.jpg",
@@ -760,6 +784,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản vá tiếng Việt v.1_Steam_Kagura (Google Drive)",
+        "size": "304 MB",
         "url": "https://drive.google.com/file/d/1lXLoCqABucm4x2FC9Nm3U4_d-TALGq3q/view?usp=sharing"
       }
     ],
@@ -784,6 +809,7 @@ window.HAKO_PROJECTS = [
     "genre": "action",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "BALDR HEART v1.01",
     "banner": "img/baldr-heart/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa BALDR HEART của Team Baldrhead",
     "gridImage": "img/baldr-heart/cover/poster.jpg",
@@ -838,10 +864,12 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản Việt hóa 1.0 (Google Drive, 155 MB)",
+        "size": "155 MB",
         "url": "https://drive.google.com/file/d/115AbYe_ByBDb9kf8Ht4SM9Hu6EvU-O8h/view?usp=sharing"
       },
       {
         "label": "Phim kết thúc có phụ đề — tùy chọn (Google Drive, 453 MB)",
+        "size": "453 MB",
         "url": "https://drive.google.com/file/d/1eCrkAolYXxVWQYh_VXllSuto_SPsmSuQ/view?usp=sharing"
       }
     ],
@@ -887,6 +915,7 @@ window.HAKO_PROJECTS = [
     "genre": "rpg",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Bản tiếng Anh của MangaGamer, chưa chỉnh sửa",
     "banner": "img/rance-03/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Rance 03 của AliceSoft",
     "gridImage": "img/rance-03/cover/poster.jpg",
@@ -928,6 +957,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản Việt hóa 1.0 (Google Drive)",
+        "size": "23 MB",
         "url": "https://drive.google.com/file/d/1oGQcr4Ockt6CZ1fIpx9iPxcj_sfDWYu3/view?usp=sharing"
       }
     ],
@@ -963,6 +993,7 @@ window.HAKO_PROJECTS = [
     "genre": "vn",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Bản Windows dùng Unity 2021.3.18f1c1",
     "banner": "img/the-hungry-lamb/cover/banner.jpg",
     "bannerAlt": "Ảnh sản phẩm The Hungry Lamb",
     "gridImage": "img/the-hungry-lamb/cover/poster.jpg",
@@ -1004,6 +1035,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản Việt hóa v1.0 (Google Drive)",
+        "size": "113 MB",
         "url": "https://drive.google.com/file/d/14zgAiwlKQWo4hYIDJmiSCsM9ddPhatuh/view?usp=sharing"
       }
     ],
@@ -1042,6 +1074,7 @@ window.HAKO_PROJECTS = [
     "genre": "wuxia",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Steam build 27412509",
     "banner": "img/legend-of-mortal/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa chính thức Hoạt Hiệp Truyện",
     "gridImage": "img/legend-of-mortal/cover/poster.jpg",
@@ -1083,6 +1116,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải Legend of Mortal Việt hóa v1.2 (Google Drive)",
+        "size": "220 MB",
         "url": "https://drive.google.com/file/d/1NGFi_QN8IUVBPLef9yMKqFhvXFxYU-GE/view?usp=sharing"
       }
     ],
@@ -1148,6 +1182,7 @@ window.HAKO_PROJECTS = [
     "genre": "vn",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Bản All Ages trên Steam (build 16786924), đã cài add-on R18+ của MangaGamer",
     "banner": "img/ef-the-first-tale/cover/banner.jpg",
     "bannerAlt": "Ảnh bìa chính thức ef - the first tale.",
     "gridImage": "img/ef-the-first-tale/cover/poster.jpg",
@@ -1183,6 +1218,7 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Phần đầu của visual novel ef kể những câu chuyện tình cảm đan xen giữa Hiro, Miyako, Kei và những người xung quanh. Qua lời kể của các nhân vật, người chơi khám phá những cuộc gặp gỡ, ký ức và lựa chọn làm thay đổi các mối quan hệ của họ.",
     "note": "Bản Việt hóa yêu cầu bản tiếng Anh All Ages của MangaGamer trên Steam (build 16786924) đã cài add-on R18+ chính thức của MangaGamer. Tên nhân vật hiển thị bằng romaji và một số nhãn, cửa sổ thông tin cùng tệp trợ giúp vẫn giữ nguyên.",
+    "version": "1.0",
     "releaseNotes": "Bản Việt hóa bao gồm lời thoại, lời dẫn truyện, lựa chọn, menu, thiết lập, giao diện lưu/tải, hồi ức, thẻ chương, danh đề và phụ đề phim kết. Bổ sung phông chữ đầy đủ dấu tiếng Việt, sửa hiển thị dấu thanh và hỗ trợ ngắt dòng theo từ.",
     "releaseCredit": "Bản Việt hóa được yêu cầu bởi Đức Trần",
     "sourceLabel": "Steam · ef - the first tale.",
@@ -1190,6 +1226,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản Việt hóa ef - the first tale. (Google Drive)",
+        "size": "127 MB",
         "url": "https://drive.google.com/file/d/1SToDyFNf4XU2aV0JdIxhdlcUUQAs04ge/view?usp=sharing"
       }
     ],
@@ -1227,6 +1264,7 @@ window.HAKO_PROJECTS = [
     "genre": "vn",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
+    "requires": "Bản Windows v3.3",
     "banner": "img/the-weeping-swan/cover/banner.jpg",
     "bannerAlt": "Màn hình tiêu đề The Weeping Swan",
     "gridImage": "img/the-weeping-swan/cover/poster.jpg",
@@ -1268,6 +1306,7 @@ window.HAKO_PROJECTS = [
     "downloads": [
       {
         "label": "Tải bản Việt hóa v1.0 (Google Drive)",
+        "size": "8 MB",
         "url": "https://drive.google.com/file/d/1NzBzJXiNztAfUjhIbWd5lY-KI1wV5CPJ/view?usp=sharing"
       }
     ],

@@ -42,8 +42,26 @@
     return el('span', 'banner-status', numbered ? `Cập nhật v${project.version}` : 'Cập nhật');
   };
 
+  const shortDate = value => new Intl.DateTimeFormat('vi-VN', { dateStyle: 'short', timeZone: 'Asia/Bangkok' }).format(new Date(value));
+  const timeElement = value => {
+    const node = el('time', '', shortDate(value));
+    node.dateTime = value;
+    return node;
+  };
+  const thumbnail = src => {
+    const img = el('img');
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.alt = '';
+    img.src = src;
+    return img;
+  };
+  const newestChanges = [...projects].sort((a, b) => lastChange(b) - lastChange(a));
+
   const gallery = document.querySelector('#banners');
   if (gallery) {
+    renderLatestUpdates();
+    renderUpcoming();
     const cards = projects.map(project => {
       const banner = el('a', 'project-banner banner-' + project.id);
       banner.href = project.page;
@@ -143,8 +161,7 @@
     dateFact.append(el('dt', '', 'Ngày đăng'), dateValue);
     meta.append(dateFact);
     if (project.updatedAt) {
-      const updated = el('time', '', new Intl.DateTimeFormat('vi-VN', { dateStyle: 'short', timeZone: 'Asia/Bangkok' }).format(new Date(project.updatedAt)));
-      updated.dateTime = project.updatedAt;
+      const updated = timeElement(project.updatedAt);
       const updatedFact = el('div');
       const updatedValue = el('dd');
       updatedValue.append(updated);
@@ -229,7 +246,6 @@
     });
     const notes = el('div', 'patch-info-content');
     notes.append(el('h4', '', 'Thông tin bản phát hành'));
-    if (project.version) notes.append(el('p', '', `Phiên bản: ${project.version}`));
     if (project.releaseNotes) notes.append(el('p', '', project.releaseNotes));
     if (project.releaseCredit) notes.append(el('p', '', project.releaseCredit));
     (project.changelog || []).forEach(entry => {
@@ -274,10 +290,12 @@
         table.append(caption, head, body); wrapper.append(table); guide.append(wrapper);
       }
     }
+    card.append(releaseSummary(project));
     if (project.downloads.length) card.append(links);
     card.append(notes);
     const dList = document.querySelector('#download-list');
     if (dList) dList.append(card);
+    renderRelated(project);
   });
 
   /* ── Detail-page interactive features ── */
@@ -553,6 +571,94 @@
     }
   }
 
+  /** Homepage strip: the newest releases and what changed in them. */
+  function renderLatestUpdates() {
+    const section = document.querySelector('#latest-updates');
+    if (!section) return;
+    const list = el('div', 'updates-list');
+    newestChanges.filter(hasPatch).slice(0, 4).forEach(project => {
+      const link = el('a', 'update-item');
+      link.href = project.page;
+      const change = project.changelog?.[0]?.items[0];
+      const text = el('span', 'update-text');
+      const line = el('span', 'update-line');
+      line.append(el('span', project.updatedAt ? 'banner-status' : 'banner-status is-new', project.updatedAt ? 'Cập nhật' : 'Mới'), timeElement(project.updatedAt || project.publishedAt));
+      text.append(line, el('strong', '', project.title), el('span', 'update-note', (typeof change === 'string' ? change : change?.text) || project.releaseNotes));
+      link.append(thumbnail(project.gridImage), text);
+      list.append(link);
+    });
+    section.append(list);
+    section.hidden = false;
+  }
+
+  /** Homepage section: work in progress first, then the series open for votes. */
+  function renderUpcoming() {
+    const section = document.querySelector('#upcoming');
+    const upcoming = window.HAKO_UPCOMING || [];
+    if (!section || !upcoming.length) return;
+    const list = el('div', 'upcoming-list');
+    [...upcoming].sort((a, b) => (b.status === 'progress') - (a.status === 'progress')).forEach(item => {
+      const inProgress = item.status === 'progress';
+      const card = el(inProgress ? 'div' : 'a', 'upcoming-item');
+      if (!inProgress) card.href = 'vote.html';
+      const image = safeImage(item.image);
+      if (image) card.append(thumbnail(image));
+      const text = el('span', 'upcoming-text');
+      text.append(el('strong', '', item.title), el('span', 'upcoming-detail', item.detail), el('span', inProgress ? 'upcoming-status is-progress' : 'upcoming-status', inProgress ? 'Đang thực hiện' : 'Đang bình chọn'));
+      card.append(text);
+      list.append(card);
+    });
+    section.append(list);
+    section.hidden = false;
+  }
+
+  /** Key facts shown right above the download buttons. */
+  function releaseSummary(project) {
+    const list = el('dl', 'release-summary');
+    const add = (label, value) => {
+      if (!value) return;
+      const pair = el('div');
+      const detail = el('dd');
+      detail.append(typeof value === 'string' ? el('span', '', value) : value);
+      pair.append(el('dt', '', label), detail);
+      list.append(pair);
+    };
+    add('Phiên bản', project.version);
+    add('Dung lượng', project.downloads.find(item => item.size)?.size);
+    add('Yêu cầu', project.requires);
+    add('Cập nhật', timeElement(project.updatedAt || project.publishedAt));
+    return list;
+  }
+
+  /** Four suggestions: same series, then developer, then genre, then newest. */
+  function renderRelated(project) {
+    const main = document.querySelector('main');
+    if (!main) return;
+    const reasons = [
+      ['Cùng dòng game', other => other.series === project.series],
+      ['Cùng nhà phát triển', other => other.developer === project.developer],
+      ['Cùng thể loại', other => other.genre === project.genre],
+      ['Mới cập nhật', () => true]
+    ];
+    const related = newestChanges.filter(other => other !== project)
+      .map(other => ({ other, rank: reasons.findIndex(([, matches]) => matches(other)) }))
+      .sort((a, b) => a.rank - b.rank)
+      .slice(0, 4);
+    const section = el('section', 'article container related');
+    section.id = 'related';
+    const list = el('div', 'related-list');
+    related.forEach(({ other, rank }) => {
+      const link = el('a', 'related-item');
+      link.href = other.page;
+      const text = el('span', 'related-text');
+      text.append(el('span', 'related-reason', reasons[rank][0]), el('strong', '', other.title), el('span', 'related-meta', [GENRES[other.genre], other.age].filter(Boolean).join(' · ')));
+      link.append(thumbnail(other.gridImage), text);
+      list.append(link);
+    });
+    section.append(el('h2', 'article-title', 'Có thể bạn quan tâm'), list);
+    main.append(section);
+  }
+
   /**
    * Homepage catalog — search, filter chips, sorting and shareable URLs.
    */
@@ -636,6 +742,7 @@
     controls.append(bar, panel, summary);
 
     /* ── Rendering ── */
+    const latest = document.querySelector('#latest-updates');
     const compare = {
       updated: (a, b) => lastChange(b.project) - lastChange(a.project),
       newest: (a, b) => Date.parse(b.project.publishedAt) - Date.parse(a.project.publishedAt),
@@ -667,6 +774,8 @@
       const active = groups.filter(({ name }) => state[name]).length;
       toggle.textContent = active ? `Bộ lọc (${active})` : 'Bộ lọc';
       reset.hidden = !active && !words.length;
+      // Keep results at the top of the page while filtering.
+      if (latest) latest.hidden = !reset.hidden;
       count.textContent = shown === cards.length ? `${shown} dự án`
         : shown ? `${shown} / ${cards.length} dự án`
         : 'Không tìm thấy dự án phù hợp. Hãy thử từ khóa khác hoặc xóa bộ lọc.';

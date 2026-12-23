@@ -12,7 +12,7 @@ class Element {
 }
 const flatten = node => [node, ...node.children.flatMap(flatten)];
 function render(id, search = '') {
-  const roots = id ? { '#project-list': new Element('div'), '#download-list': new Element('div'), '#project-guide-content': new Element('div'), '#screenshot-list': new Element('div'), '#image-viewer': new Element('dialog'), '#viewer-image': new Element('img'), '#viewer-caption': new Element('p'), '#viewer-count': new Element('span'), '#viewer-close': new Element('button'), '#viewer-prev': new Element('button'), '#viewer-next': new Element('button') } : { '#banners': new Element('main'), '#catalog-controls': new Element('section') };
+  const roots = id ? { 'main': new Element('main'), '#project-list': new Element('div'), '#download-list': new Element('div'), '#project-guide-content': new Element('div'), '#screenshot-list': new Element('div'), '#image-viewer': new Element('dialog'), '#viewer-image': new Element('img'), '#viewer-caption': new Element('p'), '#viewer-count': new Element('span'), '#viewer-close': new Element('button'), '#viewer-prev': new Element('button'), '#viewer-next': new Element('button') } : { '#banners': new Element('main'), '#catalog-controls': new Element('section'), '#latest-updates': new Element('section'), '#upcoming': new Element('section') };
   const location = { search, pathname: '/', hash: '' };
   const context = { window: {}, URL, URLSearchParams, location, history: { replaceState(state, title, url) { location.search = url.slice(1); } }, document: { body: { dataset: { project: id } }, createElement: tag => new Element(tag), querySelector: selector => roots[selector] || null } };
   vm.createContext(context);
@@ -39,10 +39,20 @@ for (const project of all) {
   if (project.updatedAt) assert(Date.parse(project.updatedAt) >= Date.parse(project.publishedAt), project.id);
 }
 
+// Latest updates, upcoming projects
+const latest = home.roots['#latest-updates'];
+assert.deepEqual(flatten(latest).filter(node => node.tag === 'a').map(node => node.href), pages(byUpdate).slice(0, 4));
+const upcomingItems = home.context.window.HAKO_UPCOMING;
+assert(upcomingItems.every(item => ['progress', 'poll'].includes(item.status) && fs.existsSync(item.image)));
+assert.equal(flatten(home.roots['#upcoming']).filter(node => node.className === 'upcoming-item').length, upcomingItems.length);
+const voteHtml = fs.readFileSync('vote.html', 'utf8');
+for (const item of upcomingItems.filter(item => item.status === 'poll')) assert(voteHtml.includes('<small>' + item.detail + '</small>'), item.title);
+
 // Chips toggle, combine, and are saved in the URL.
 chip(home, 'Visual novel').events.click();
 assert.deepEqual(shownIn(home), pages(byUpdate.filter(project => project.genre === 'vn')));
 assert.equal(home.context.location.search, '?genre=vn');
+assert.equal(latest.hidden, true);
 chip(home, 'Visual novel').events.click();
 assert.equal(home.context.location.search, '');
 chip(home, 'Chiến thuật').events.click();
@@ -103,7 +113,18 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   const posted = info.find(node => node.tag === 'time');
   assert.equal(posted.dateTime, project.publishedAt);
   assert(posted.textContent && Number.isFinite(Date.parse(posted.dateTime)));
+  const summary = flatten(roots['#download-list']).find(node => node.className === 'release-summary');
+  const summaryText = flatten(summary).map(node => node.textContent);
+  assert(project.requires && summaryText.includes(project.requires), project.id);
+  assert.equal(project.requires === 'Không cần game gốc', !project.needsOriginal, project.id);
+  if (project.version) assert(summaryText.includes(project.version));
+  const related = flatten(roots.main).filter(node => node.className === 'related-item').map(node => node.href);
+  assert.equal(new Set(related).size, 4); assert(!related.includes(project.page));
+  const siblings = all.filter(other => other !== project && other.series === project.series).map(other => other.page);
+  assert(siblings.slice(0, 4).every(page => related.includes(page)), project.id);
   const html=fs.readFileSync(project.page,'utf8');
+  assert(html.includes(`property="og:image" content="https://mymy0201.github.io/${project.banner}"`));
+  assert(html.includes(`rel="canonical" href="https://mymy0201.github.io/${project.page}"`));
   assert(html.includes(`data-project="${project.id}"`));
   assert(html.includes(`<title>${project.title} — Haniho</title>`));
   const ids = new Set([...html.matchAll(/id="([^"]+)"/g)].map(match=>match[1]));
@@ -113,6 +134,8 @@ for (const project of home.context.window.HAKO_PROJECTS) {
   assert(html.includes('href="index.html"'));
 }
 for(const file of ['index.html', 'vote.html', ...home.context.window.HAKO_PROJECTS.map(project => project.page), 'style.css', 'app.js', 'projects.js']) assert(fs.readFileSync(file).equals(fs.readFileSync('dist/'+file)));
+for (const file of ['favicon.svg', 'favicon-32.png', 'favicon-180.png', 'og-image.jpg']) assert(fs.readFileSync('img/' + file).equals(fs.readFileSync('dist/img/' + file)));
+for (const file of ['index.html', 'vote.html']) assert(fs.readFileSync(file, 'utf8').includes('img/og-image.jpg'));
 console.log('PASS: banners-only homepage, separate project URLs, isolated content and downloads, page titles, return links, anchors and deployment copies.');
 for (const project of home.context.window.HAKO_PROJECTS) {
   assert(project.banner.startsWith('img/'));

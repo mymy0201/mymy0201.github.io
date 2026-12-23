@@ -719,6 +719,71 @@ body[data-project="gloria"] .hero-artwork::before {
   gap: 8px;
 }
 
+.release-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px 24px;
+  margin: 0 0 18px;
+  padding: 16px 20px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+}
+
+.release-summary dt {
+  color: #475569;
+  font-size: 12px;
+}
+
+.release-summary dd {
+  margin: 2px 0 0;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.related-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.related-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.related-item:hover {
+  border-color: #999;
+  box-shadow: var(--card-shadow-hover);
+  text-decoration: none;
+}
+
+.related-item img {
+  flex: none;
+  width: 60px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.related-reason,
+.related-meta {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.related-text strong {
+  font-size: 15px;
+  line-height: 1.3;
+}
+
 .download-links {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1000,6 +1065,159 @@ footer a:hover {
   position: sticky;
   top: 0;
   z-index: 90;
+}
+
+/* Latest updates and upcoming projects */
+.latest-updates,
+.upcoming {
+  width: min(100% - 36px, 1180px);
+  margin: 0 auto;
+  color: #eee;
+}
+
+.latest-updates { padding-top: 20px; }
+.upcoming { padding-bottom: 56px; }
+
+.latest-updates[hidden],
+.upcoming[hidden] {
+  display: none;
+}
+
+.home-heading {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.upcoming-intro {
+  margin: 0 0 14px;
+  color: #c4c5cf;
+  font-size: 14px;
+}
+
+.upcoming-intro a { color: #ffeb82; }
+
+.updates-list,
+.upcoming-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.update-item,
+.upcoming-item {
+  display: flex;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px;
+  color: #eee;
+  background: #232429;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+
+a.update-item:hover,
+a.upcoming-item:hover {
+  border-color: var(--yellow);
+  text-decoration: none;
+}
+
+a.update-item:focus-visible,
+a.upcoming-item:focus-visible,
+.related-item:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.update-item img {
+  flex: none;
+  width: 60px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.upcoming-item img {
+  flex: none;
+  width: 88px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.update-text,
+.upcoming-text,
+.related-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.update-text strong,
+.upcoming-text strong {
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.update-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c4c5cf;
+  font-size: 12px;
+}
+
+.update-line .banner-status {
+  margin: 0;
+  padding: 1px 6px;
+}
+
+.update-note {
+  display: -webkit-box;
+  overflow: hidden;
+  color: #c4c5cf;
+  font-size: 12px;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.upcoming-detail {
+  color: #c4c5cf;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.upcoming-status {
+  color: #ffeb82;
+  font-size: 12px;
+}
+
+.upcoming-status.is-progress { color: #7ee2a8; }
+
+@media (max-width: 990px) {
+  .updates-list,
+  .upcoming-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  /* One swipeable row, so the catalog stays near the top */
+  .updates-list {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 82%;
+    margin-inline: -18px;
+    padding-inline: 18px;
+    overflow-x: auto;
+    scroll-padding-inline: 18px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .update-item { scroll-snap-align: start; }
+  .upcoming-list { grid-template-columns: 1fr; }
 }
 
 /* Catalog search, filters and sorting */

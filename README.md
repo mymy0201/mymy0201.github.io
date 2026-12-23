@@ -41,7 +41,14 @@ Every project needs these catalog fields:
 | `genre` | `tactics`, `rpg`, `wuxia`, `vn` or `action` |
 | `patchPlatforms` | Platforms the Vietnamese release runs on: `windows`, `android`, `steamdeck` |
 | `needsOriginal` | `true` if players need the original game, `false` if the download runs on its own |
+| `requires` | Short requirement shown above the download buttons; use `Không cần game gốc` when `needsOriginal` is `false` |
 | `vietnameseTitle` | Optional; shown on the card and searchable |
+
+Add `size` (for example `"155 MB"`) to a download entry to show its file size.
+
+The homepage "Sắp tới" section comes from `HAKO_UPCOMING` at the top of `projects.js`. Use `"status": "progress"` for a game being translated and `"poll"` for a series open for votes. Keep poll entries in step with `vote.html`.
+
+After adding a project or changing a title, description or banner, run `node refresh-meta.cjs`. It rewrites the description, link preview and favicon tags in every page. Update `SITE` in that file if the domain changes.
 
 A series gets its own filter once it has at least two projects.
 
