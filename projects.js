@@ -1551,6 +1551,7 @@ window.HAKO_PROJECTS = [
     "note": "Đây là phần sau của câu chuyện, nên chơi ef - the first tale. trước. Bản vá hỗ trợ bản tiếng Anh của MangaGamer trên Steam và add-on R18+ chính thức nếu đã cài. Bản Việt hóa chưa được chơi thử toàn bộ. Tên nhân vật hiển thị bằng romaji.",
     "version": "1.0",
     "releaseNotes": "Việt hóa toàn bộ 25.529 dòng kịch bản, giao diện, 141 ảnh có chữ và 3 đoạn phim. Bổ sung phông chữ đầy đủ dấu tiếng Việt và hỗ trợ ngắt dòng theo từ.",
+    "releaseCredit": "Bản Việt hóa được yêu cầu bởi Đức Trần",
     "sourceLabel": "Steam · ef - the latter tale.",
     "sourceUrl": "https://store.steampowered.com/app/1145030/",
     "downloads": [
