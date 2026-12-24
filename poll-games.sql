@@ -21,7 +21,6 @@ insert into haniho_poll.games (id) values
   ('amayui-labyrinth-meister'),
   ('kamidori-alchemy-meister'),
   ('himegari-dungeon-meister'),
-  ('ef-the-latter-tale'),
   ('tenshi-no-nichiyoubi'),
   ('yggdra-union'),
   ('riviera'),

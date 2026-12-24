@@ -5,7 +5,7 @@ window.HAKO_UPCOMING = [
   { "title": "Dai series", "detail": "Daiteikoku · Daibanchou · Daiakuji", "image": "img/poll/daiteikoku.webp", "status": "poll" },
   { "title": "Baldr series", "detail": "Baldr Sky Zero 2 · Baldr Sky Zero · Baldr Sky", "image": "img/poll/baldr-heart.webp", "status": "poll" },
   { "title": "Meister series", "detail": "Amayui Labyrinth Meister · Kamidori Alchemy Meister · Himegari Dungeon Meister", "image": "img/poll/amayui-labyrinth-meister.webp", "status": "poll" },
-  { "title": "ef series", "detail": "ef - the latter tale. · Tenshi no Nichiyoubi", "image": "img/poll/ef.webp", "status": "poll" },
+  { "title": "ef series", "detail": "Tenshi no Nichiyoubi", "image": "img/poll/ef.webp", "status": "poll" },
   { "title": "Dept. Heaven series", "detail": "Yggdra Union · Riviera: The Promised Land · Knights in the Nightmare", "image": "img/poll/gloria-union.webp", "status": "poll" },
   { "title": "Kiếm hiệp", "detail": "Path of Wuxia · Tale of Wuxia · Tale of Wuxia: The Pre-Sequel", "status": "poll" }
 ];
