@@ -1,7 +1,7 @@
 /* Edit project information, downloads, changelog, instructions and screenshots here. */
 /* "Sắp tới" on the homepage. status: "progress" (being translated) or "poll" (open for votes; keep in step with vote.html). */
 window.HAKO_UPCOMING = [
-  { "title": "Rance series", "detail": "Rance IX · Rance 01 · Rance Quest", "image": "img/poll/rance-x.webp", "status": "poll" },
+  { "title": "Rance series", "detail": "Rance IX · Rance 01", "image": "img/poll/rance-x.webp", "status": "poll" },
   { "title": "Dai series", "detail": "Daiteikoku · Daibanchou · Daiakuji", "image": "img/poll/daiteikoku.webp", "status": "poll" },
   { "title": "Baldr series", "detail": "Baldr Sky Zero 2 · Baldr Sky Zero · Baldr Sky", "image": "img/poll/baldr-heart.webp", "status": "poll" },
   { "title": "Meister series", "detail": "Amayui Labyrinth Meister · Kamidori Alchemy Meister · Himegari Dungeon Meister", "image": "img/poll/amayui-labyrinth-meister.webp", "status": "poll" },
@@ -1604,7 +1604,7 @@ window.HAKO_PROJECTS = [
     "downloadNote": "Tệp tải xuống chỉ chứa bản vá. Bạn cần có bản game Rance Quest Magnum tiếng Anh hợp lệ để cài đặt.",
     "guideNote": "Đọc thêm tệp DOC_TRUOC.txt đi kèm bản vá.",
     "banner": "img/rance-quest-magnum/cover/banner.jpg",
-    "bannerAlt": "Màn hình tiêu đề Rance Quest Magnum bản Việt hóa",
+    "bannerAlt": "Ảnh bìa Rance Quest Magnum",
     "gridImage": "img/rance-quest-magnum/cover/poster.jpg",
     "screenshots": [
       {
@@ -1624,8 +1624,8 @@ window.HAKO_PROJECTS = [
         "caption": "Lựa chọn khi chạm trán một nhóm lạ mặt"
       }
     ],
-    "artworkSource": "https://vndb.org/v6985",
-    "artworkCredit": "AliceSoft · Rance Quest Magnum",
+    "artworkSource": "https://www.steamgriddb.com/game/5270150",
+    "artworkCredit": "SteamGridDB · Ảnh bìa của nbook",
     "title": "Rance Quest Magnum",
     "japanese": "ランス・クエスト マグナム",
     "category": "DUNGEON RPG",

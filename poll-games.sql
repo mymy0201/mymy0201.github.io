@@ -11,7 +11,6 @@ create table if not exists haniho_poll.games (
 insert into haniho_poll.games (id) values
   ('rance-ix'),
   ('rance-01'),
-  ('rance-quest'),
   ('daiteikoku'),
   ('daibanchou'),
   ('daiakuji'),
