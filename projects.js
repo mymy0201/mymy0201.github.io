@@ -1505,5 +1505,89 @@ window.HAKO_PROJECTS = [
       ]
     ],
     "series": "Kuon no Kanata"
+  },
+  {
+    "id": "ef-the-latter-tale",
+    "page": "ef-the-latter-tale.html",
+    "publishedAt": "2026-12-24T09:54:28+07:00",
+    "genre": "vn",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
+    "requires": "Bản tiếng Anh trên Steam (build 27558671); hỗ trợ thêm add-on R18+ nếu đã cài",
+    "banner": "img/ef-the-latter-tale/cover/banner.jpg",
+    "bannerAlt": "Ảnh bìa chính thức ef - the latter tale.",
+    "gridImage": "img/ef-the-latter-tale/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/ef-the-latter-tale/screenshots/01.jpg",
+        "caption": "Yuuko trong nhà thờ đêm Giáng Sinh"
+      },
+      {
+        "src": "img/ef-the-latter-tale/screenshots/02.jpg",
+        "caption": "Renji trò chuyện qua điện thoại"
+      },
+      {
+        "src": "img/ef-the-latter-tale/screenshots/03.jpg",
+        "caption": "Cô em họ Hayama Mizuki"
+      },
+      {
+        "src": "img/ef-the-latter-tale/screenshots/04.jpg",
+        "caption": "Màn hình cài đặt tiếng Việt"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/1145030/",
+    "artworkCredit": "Steam · ef - the latter tale.",
+    "title": "ef - the latter tale.",
+    "japanese": "ef - the latter tale.",
+    "category": "VISUAL NOVEL",
+    "theme": "sage",
+    "developer": "minori",
+    "platform": "Windows (Steam)",
+    "engine": "Musica",
+    "scriptLength": "25.529 dòng kịch bản (82 cảnh)",
+    "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP, có trình cài đặt)",
+    "age": "18+",
+    "description": "Phần tiếp theo trực tiếp và cũng là phần sau của ef - the first tale. Yuu kể cho Yuuko nghe về Shindou Chihiro, cô gái mất một bên mắt sau tai nạn nhưng có lẽ còn đánh mất nhiều hơn thế, cùng cuộc gặp gỡ giữa cô và Renji ở nhà ga cũ. Từ đó, câu chuyện quá khứ của chính Yuu và Yuuko dần được hé lộ.",
+    "note": "Đây là phần sau của câu chuyện, nên chơi ef - the first tale. trước. Bản vá hỗ trợ bản tiếng Anh của MangaGamer trên Steam và add-on R18+ chính thức nếu đã cài. Bản Việt hóa chưa được chơi thử toàn bộ. Tên nhân vật hiển thị bằng romaji.",
+    "version": "1.0",
+    "releaseNotes": "Việt hóa toàn bộ 25.529 dòng kịch bản, giao diện, 141 ảnh có chữ và 3 đoạn phim. Bổ sung phông chữ đầy đủ dấu tiếng Việt và hỗ trợ ngắt dòng theo từ.",
+    "sourceLabel": "Steam · ef - the latter tale.",
+    "sourceUrl": "https://store.steampowered.com/app/1145030/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa ef - the latter tale. (Google Drive)",
+        "size": "402 MB",
+        "url": "https://drive.google.com/file/d/1sqNdLDTKXnlctbBpDd1bdF0z37NNwN-g/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "24/12/2026 — Phát hành bản Việt hóa v1.0",
+        "items": [
+          "Việt hóa toàn bộ 25.529 dòng kịch bản và các lựa chọn, gồm cả phần của add-on R18+.",
+          "Việt hóa menu, cài đặt, lưu/tải, hồi ức, thẻ chương, chữ trong CG và 3 đoạn phim.",
+          "Hỗ trợ phông chữ và cách xuống dòng tiếng Việt."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cài bản tiếng Anh ef - the latter tale. từ Steam. Nếu muốn dùng add-on R18+ chính thức của MangaGamer, cài add-on trước khi áp dụng bản vá. Tắt game trước khi cài."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Giải nén toàn bộ gói tải xuống rồi chạy Install-VN.bat. Nếu được hỏi, nhập đường dẫn thư mục game có ef_latter_AA.exe (mở nhanh qua Manage > Browse local files trên Steam). Đợi đến khi có thông báo “Vietnamese patch v1.0 installed and verified” rồi mở game từ Steam như bình thường."
+      },
+      {
+        "title": "Nếu game đã có bản vá khác",
+        "text": "Trình cài đặt kiểm tra tệp gốc trước khi vá. Hãy khôi phục tệp gốc bằng Properties > Installed Files > Verify integrity of game files trên Steam rồi chạy lại Install-VN.bat."
+      },
+      {
+        "title": "Gỡ cài đặt",
+        "text": "Dùng Verify integrity of game files trên Steam để khôi phục game gốc. Với add-on R18+, cài lại từ bộ cài gốc hoặc dùng bản sao lưu trong thư mục VN_1.0_backup_* mà trình cài đặt đã tạo."
+      }
+    ],
+    "series": "ef"
   }
 ];
