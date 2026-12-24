@@ -1590,5 +1590,343 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "ef"
+  },
+  {
+    "id": "rance-quest-magnum",
+    "page": "rance-quest-magnum.html",
+    "publishedAt": "2026-12-24T22:02:34+07:00",
+    "genre": "rpg",
+    "patchPlatforms": [
+      "windows"
+    ],
+    "needsOriginal": true,
+    "requires": "Bản tiếng Anh, chưa chỉnh sửa",
+    "downloadNote": "Tệp tải xuống chỉ chứa bản vá. Bạn cần có bản game Rance Quest Magnum tiếng Anh hợp lệ để cài đặt.",
+    "guideNote": "Đọc thêm tệp DOC_TRUOC.txt đi kèm bản vá.",
+    "banner": "img/rance-quest-magnum/cover/banner.jpg",
+    "bannerAlt": "Màn hình tiêu đề Rance Quest Magnum bản Việt hóa",
+    "gridImage": "img/rance-quest-magnum/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/rance-quest-magnum/screenshots/01.jpg",
+        "caption": "Màn hình lập đội"
+      },
+      {
+        "src": "img/rance-quest-magnum/screenshots/02.jpg",
+        "caption": "Giao chiến trong hầm ngục Malgrid"
+      },
+      {
+        "src": "img/rance-quest-magnum/screenshots/03.jpg",
+        "caption": "Buổi ngắm hoa anh đào"
+      },
+      {
+        "src": "img/rance-quest-magnum/screenshots/04.jpg",
+        "caption": "Lựa chọn khi chạm trán một nhóm lạ mặt"
+      }
+    ],
+    "artworkSource": "https://vndb.org/v6985",
+    "artworkCredit": "AliceSoft · Rance Quest Magnum",
+    "title": "Rance Quest Magnum",
+    "japanese": "ランス・クエスト マグナム",
+    "category": "DUNGEON RPG",
+    "theme": "rose",
+    "developer": "AliceSoft",
+    "platform": "Windows",
+    "engine": "System 4",
+    "scriptLength": "89.575 mục lời thoại và dẫn truyện, 9.368 chuỗi giao diện",
+    "releaseFormat": "Bản vá tiếng Việt cho Windows, cần game bản tiếng Anh (gói ZIP)",
+    "age": "18+",
+    "description": "Phần thứ tám của dòng game Rance, tiếp nối Sengoku Rance. Trong lúc tìm cách giải băng cho Sill, Rance đi săn Kalar và bị Nữ hoàng Pastel ếm lời nguyền Morurun. Để tìm cách thoát khỏi lời nguyền, anh lại lên đường khắp lục địa. Người chơi nhận hàng trăm nhiệm vụ, chiêu mộ hàng chục nhân vật, lập đội năm người, khám phá hầm ngục 3D và chiến đấu theo lượt.",
+    "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên. Logo và một vài hình vẫn hiển thị tiếng Anh.",
+    "version": "1.0",
+    "releaseNotes": "Việt hóa toàn bộ 89.575 mục lời thoại và dẫn truyện, gồm cả 66 cảnh bổ sung, cùng tên nhân vật, menu, tên kỹ năng, vật phẩm, nhiệm vụ và thông báo. Vẽ lại chữ trên 277 hình như nút bấm, màn cài đặt, giao diện trận đấu, bản đồ và thẻ mẹo vặt. Bổ sung phông chữ có đủ dấu tiếng Việt và ngắt dòng theo từ.",
+    "sourceLabel": "VNDB · Rance Quest",
+    "sourceUrl": "https://vndb.org/v6985",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa 1.0 (Google Drive)",
+        "size": "49 MB",
+        "url": "https://drive.google.com/file/d/1KshBLcwWDvR7df-jc7MXYei-ZiVAIq_Z/view?usp=sharing"
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần Rance Quest Magnum bản tiếng Anh chưa chỉnh sửa, Windows 10 hoặc 11 và khoảng 1,5 GB dung lượng trống để sao lưu. Trình cài đặt kiểm tra mã SHA-256 của các tệp game và dừng nếu có tệp không khớp."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Tắt game, rồi giải nén cả thư mục bản vá vào thư mục chứa RanceQuest.exe. Chạy Cai_dat.bat và đợi thông báo “Hoàn tất!”. Nếu giải nén ở nơi khác, trình cài đặt sẽ hỏi vị trí thư mục game. Các tệp gốc được sao lưu vào VietHoa_backup. Nếu Windows SmartScreen cảnh báo, chọn More info > Run anyway."
+      },
+      {
+        "title": "Gỡ cài đặt và cập nhật",
+        "text": "Chạy Go_cai_dat.bat để khôi phục các tệp tiếng Anh từ VietHoa_backup. Khi cập nhật, gỡ bản vá cũ trước khi cài bản mới. Bản lưu cũ vẫn dùng được."
+      }
+    ],
+    "controlsTitle": "Phím tắt trong game",
+    "controlsCaption": "Nhấn H ở phần lớn màn hình để hiện phím tắt ngay trên các nút",
+    "controls": [
+      [
+        "Chung",
+        "Hiện / ẩn phím tắt trên màn hình. Trên bản đồ, nhấn Space để chuyển sang chọn nút trước.",
+        "H"
+      ],
+      [
+        "Chung",
+        "Di chuyển con trỏ giữa các nút",
+        "← ↑ → ↓"
+      ],
+      [
+        "Chung",
+        "Chọn / xác nhận",
+        "Enter, chuột trái"
+      ],
+      [
+        "Chung",
+        "Hủy / quay lại",
+        "Space, chuột phải"
+      ],
+      [
+        "Chung",
+        "Mở menu Hệ thống (lưu, tải, xem CG, nghe nhạc, cài đặt…)",
+        "Z"
+      ],
+      [
+        "Chung",
+        "Mở Kho đồ",
+        "X"
+      ],
+      [
+        "Chung",
+        "Mở Mẹo vặt",
+        "C"
+      ],
+      [
+        "Danh sách có thanh cuộn",
+        "Cuộn lên / xuống",
+        "Page Up / Page Down"
+      ],
+      [
+        "Danh sách có thanh cuộn",
+        "Về đầu / cuối danh sách",
+        "Home / End"
+      ],
+      [
+        "Cửa sổ game",
+        "Lưu ảnh chụp màn hình",
+        "Alt + S"
+      ],
+      [
+        "Cửa sổ game",
+        "Khởi động lại game",
+        "Alt + R"
+      ],
+      [
+        "Cửa sổ game",
+        "Thoát game",
+        "Alt + F4"
+      ],
+      [
+        "Hội thoại",
+        "Sang câu tiếp theo",
+        "Enter, chuột trái, cuộn chuột xuống"
+      ],
+      [
+        "Hội thoại",
+        "Bật / tắt chế độ tự động",
+        "A"
+      ],
+      [
+        "Hội thoại",
+        "Bỏ qua phần đã đọc",
+        "S, chuột giữa"
+      ],
+      [
+        "Hội thoại",
+        "Tua nhanh, kể cả phần chưa đọc",
+        "Giữ Ctrl"
+      ],
+      [
+        "Hội thoại",
+        "Ẩn / hiện khung thoại",
+        "Space, Z, chuột phải"
+      ],
+      [
+        "Hội thoại",
+        "Mở nhật ký thoại. Có thể đổi cuộn chuột lên thành Tua lại trong phần cài đặt.",
+        "Page Up, cuộn chuột lên"
+      ],
+      [
+        "Hội thoại",
+        "Tua lại câu trước",
+        "Home"
+      ],
+      [
+        "Hội thoại",
+        "Nghe lại giọng nói",
+        "Backspace"
+      ],
+      [
+        "Hội thoại",
+        "Mở cài đặt",
+        "Esc"
+      ],
+      [
+        "Trung tâm",
+        "Lâu đài Rance / Frostbuy / Đội / Nhiệm vụ",
+        "F1 / F2 / F3 / F4"
+      ],
+      [
+        "Màn hình Đội",
+        "Hoàn tác thay đổi gần nhất",
+        "R"
+      ],
+      [
+        "Màn hình Đội",
+        "Xóa đội hình hiện tại",
+        "O"
+      ],
+      [
+        "Màn hình Đội, thanh nhân vật",
+        "Mở trạng thái của nhân vật đang chọn",
+        "S"
+      ],
+      [
+        "Trạng thái nhân vật",
+        "Mở Bảng kỹ năng",
+        "S"
+      ],
+      [
+        "Trạng thái nhân vật",
+        "Lưu bộ kỹ năng",
+        "E"
+      ],
+      [
+        "Trạng thái nhân vật",
+        "Tải bộ kỹ năng đã lưu",
+        "Backspace"
+      ],
+      [
+        "Trạng thái nhân vật",
+        "Xóa bộ kỹ năng đã lưu",
+        "Delete"
+      ],
+      [
+        "Trạng thái nhân vật",
+        "Tháo trang bị đang chọn",
+        "D"
+      ],
+      [
+        "Bản đồ nhiệm vụ",
+        "Đi lại",
+        "W A S D"
+      ],
+      [
+        "Bản đồ nhiệm vụ",
+        "Chuyển giữa đi lại và chọn nút bằng bàn phím",
+        "Space"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chọn nút",
+        "Bật / tắt hiện khu vực",
+        "M"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chọn nút",
+        "Chỉnh khoảng cách nhìn gần / xa",
+        "Page Up / Page Down"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chọn nút",
+        "Bật / tắt đi nhanh",
+        "W"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chọn nút",
+        "Mở Kho nhiệm vụ",
+        "Q"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chọn nút",
+        "Đổi thành viên trong đội",
+        "P"
+      ],
+      [
+        "Bản đồ nhiệm vụ, khi chọn nút",
+        "Từ bỏ nhiệm vụ",
+        "Delete"
+      ],
+      [
+        "Chiến đấu",
+        "Bật / tắt đánh tự động",
+        "A"
+      ],
+      [
+        "Chiến đấu",
+        "Bật / tắt hiện mọi hành động",
+        "Q"
+      ],
+      [
+        "Chiến đấu",
+        "Đổi người",
+        "P"
+      ],
+      [
+        "Chiến đấu",
+        "Xem nhật ký trận",
+        "Page Up"
+      ],
+      [
+        "Chiến đấu",
+        "Bỏ cuộc (tính là thua)",
+        "Delete"
+      ],
+      [
+        "Nhận đồ sau nhiệm vụ",
+        "Giám định vật phẩm đang chọn",
+        "J"
+      ],
+      [
+        "Nhận đồ sau nhiệm vụ",
+        "Quyên góp / hủy quyên góp vật phẩm đang chọn",
+        "D"
+      ],
+      [
+        "Kho đồ",
+        "Bán vật phẩm đang chọn (khi được phép bán)",
+        "S"
+      ],
+      [
+        "Kho đồ",
+        "Quyên góp vật phẩm đang chọn (khi được phép quyên góp)",
+        "D"
+      ],
+      [
+        "Kho đồ",
+        "Khóa / mở khóa vật phẩm đang chọn",
+        "L"
+      ],
+      [
+        "Kho nhiệm vụ",
+        "Vứt vật phẩm đang chọn",
+        "Delete"
+      ],
+      [
+        "Xem CG",
+        "Xem lại cảnh của CG đang chọn",
+        "R"
+      ],
+      [
+        "Cài đặt",
+        "Chuyển thẻ Chữ / Âm thanh / Cửa sổ / 3D / Xác nhận / Khác 1 / Khác 2",
+        "F1 – F7"
+      ],
+      [
+        "Cài đặt",
+        "Về game / Về tiêu đề / Thoát game",
+        "R / T / X"
+      ]
+    ],
+    "series": "Rance"
   }
 ];
