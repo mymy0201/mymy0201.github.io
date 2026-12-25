@@ -1663,18 +1663,13 @@ window.HAKO_PROJECTS = [
         "text": "Chạy Go_cai_dat.bat để khôi phục các tệp tiếng Anh từ VietHoa_backup. Khi cập nhật, gỡ bản vá cũ trước khi cài bản mới. Bản lưu cũ vẫn dùng được."
       }
     ],
-    "controlsTitle": "Phím tắt trong game",
+    "controlsTitle": "Phím tắt chính trong game",
     "controlsCaption": "Nhấn H ở phần lớn màn hình để hiện phím tắt ngay trên các nút",
     "controls": [
       [
         "Chung",
         "Hiện / ẩn phím tắt trên màn hình. Trên bản đồ, nhấn Space để chuyển sang chọn nút trước.",
         "H"
-      ],
-      [
-        "Chung",
-        "Di chuyển con trỏ giữa các nút",
-        "← ↑ → ↓"
       ],
       [
         "Chung",
@@ -1688,48 +1683,13 @@ window.HAKO_PROJECTS = [
       ],
       [
         "Chung",
-        "Mở menu Hệ thống (lưu, tải, xem CG, nghe nhạc, cài đặt…)",
+        "Mở menu Hệ thống (lưu, tải, cài đặt…)",
         "Z"
       ],
       [
         "Chung",
         "Mở Kho đồ",
         "X"
-      ],
-      [
-        "Chung",
-        "Mở Mẹo vặt",
-        "C"
-      ],
-      [
-        "Danh sách có thanh cuộn",
-        "Cuộn lên / xuống",
-        "Page Up / Page Down"
-      ],
-      [
-        "Danh sách có thanh cuộn",
-        "Về đầu / cuối danh sách",
-        "Home / End"
-      ],
-      [
-        "Cửa sổ game",
-        "Lưu ảnh chụp màn hình",
-        "Alt + S"
-      ],
-      [
-        "Cửa sổ game",
-        "Khởi động lại game",
-        "Alt + R"
-      ],
-      [
-        "Cửa sổ game",
-        "Thoát game",
-        "Alt + F4"
-      ],
-      [
-        "Hội thoại",
-        "Sang câu tiếp theo",
-        "Enter, chuột trái, cuộn chuột xuống"
       ],
       [
         "Hội thoại",
@@ -1743,78 +1703,13 @@ window.HAKO_PROJECTS = [
       ],
       [
         "Hội thoại",
-        "Tua nhanh, kể cả phần chưa đọc",
-        "Giữ Ctrl"
-      ],
-      [
-        "Hội thoại",
-        "Ẩn / hiện khung thoại",
-        "Space, Z, chuột phải"
-      ],
-      [
-        "Hội thoại",
-        "Mở nhật ký thoại. Có thể đổi cuộn chuột lên thành Tua lại trong phần cài đặt.",
+        "Mở nhật ký thoại",
         "Page Up, cuộn chuột lên"
-      ],
-      [
-        "Hội thoại",
-        "Tua lại câu trước",
-        "Home"
-      ],
-      [
-        "Hội thoại",
-        "Nghe lại giọng nói",
-        "Backspace"
-      ],
-      [
-        "Hội thoại",
-        "Mở cài đặt",
-        "Esc"
       ],
       [
         "Trung tâm",
         "Lâu đài Rance / Frostbuy / Đội / Nhiệm vụ",
         "F1 / F2 / F3 / F4"
-      ],
-      [
-        "Màn hình Đội",
-        "Hoàn tác thay đổi gần nhất",
-        "R"
-      ],
-      [
-        "Màn hình Đội",
-        "Xóa đội hình hiện tại",
-        "O"
-      ],
-      [
-        "Màn hình Đội, thanh nhân vật",
-        "Mở trạng thái của nhân vật đang chọn",
-        "S"
-      ],
-      [
-        "Trạng thái nhân vật",
-        "Mở Bảng kỹ năng",
-        "S"
-      ],
-      [
-        "Trạng thái nhân vật",
-        "Lưu bộ kỹ năng",
-        "E"
-      ],
-      [
-        "Trạng thái nhân vật",
-        "Tải bộ kỹ năng đã lưu",
-        "Backspace"
-      ],
-      [
-        "Trạng thái nhân vật",
-        "Xóa bộ kỹ năng đã lưu",
-        "Delete"
-      ],
-      [
-        "Trạng thái nhân vật",
-        "Tháo trang bị đang chọn",
-        "D"
       ],
       [
         "Bản đồ nhiệm vụ",
@@ -1828,33 +1723,8 @@ window.HAKO_PROJECTS = [
       ],
       [
         "Bản đồ nhiệm vụ, khi chọn nút",
-        "Bật / tắt hiện khu vực",
-        "M"
-      ],
-      [
-        "Bản đồ nhiệm vụ, khi chọn nút",
-        "Chỉnh khoảng cách nhìn gần / xa",
-        "Page Up / Page Down"
-      ],
-      [
-        "Bản đồ nhiệm vụ, khi chọn nút",
-        "Bật / tắt đi nhanh",
-        "W"
-      ],
-      [
-        "Bản đồ nhiệm vụ, khi chọn nút",
         "Mở Kho nhiệm vụ",
         "Q"
-      ],
-      [
-        "Bản đồ nhiệm vụ, khi chọn nút",
-        "Đổi thành viên trong đội",
-        "P"
-      ],
-      [
-        "Bản đồ nhiệm vụ, khi chọn nút",
-        "Từ bỏ nhiệm vụ",
-        "Delete"
       ],
       [
         "Chiến đấu",
@@ -1863,68 +1733,13 @@ window.HAKO_PROJECTS = [
       ],
       [
         "Chiến đấu",
-        "Bật / tắt hiện mọi hành động",
-        "Q"
-      ],
-      [
-        "Chiến đấu",
         "Đổi người",
         "P"
       ],
       [
         "Chiến đấu",
-        "Xem nhật ký trận",
-        "Page Up"
-      ],
-      [
-        "Chiến đấu",
         "Bỏ cuộc (tính là thua)",
         "Delete"
-      ],
-      [
-        "Nhận đồ sau nhiệm vụ",
-        "Giám định vật phẩm đang chọn",
-        "J"
-      ],
-      [
-        "Nhận đồ sau nhiệm vụ",
-        "Quyên góp / hủy quyên góp vật phẩm đang chọn",
-        "D"
-      ],
-      [
-        "Kho đồ",
-        "Bán vật phẩm đang chọn (khi được phép bán)",
-        "S"
-      ],
-      [
-        "Kho đồ",
-        "Quyên góp vật phẩm đang chọn (khi được phép quyên góp)",
-        "D"
-      ],
-      [
-        "Kho đồ",
-        "Khóa / mở khóa vật phẩm đang chọn",
-        "L"
-      ],
-      [
-        "Kho nhiệm vụ",
-        "Vứt vật phẩm đang chọn",
-        "Delete"
-      ],
-      [
-        "Xem CG",
-        "Xem lại cảnh của CG đang chọn",
-        "R"
-      ],
-      [
-        "Cài đặt",
-        "Chuyển thẻ Chữ / Âm thanh / Cửa sổ / 3D / Xác nhận / Khác 1 / Khác 2",
-        "F1 – F7"
-      ],
-      [
-        "Cài đặt",
-        "Về game / Về tiêu đề / Thoát game",
-        "R / T / X"
       ]
     ],
     "series": "Rance"

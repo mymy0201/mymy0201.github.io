@@ -348,7 +348,8 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      // Keep threshold 0: a section many screens tall never reaches a percentage threshold on mobile.
+      { threshold: 0, rootMargin: '0px 0px -40px 0px' }
     );
 
     targets.forEach(node => observer.observe(node));
