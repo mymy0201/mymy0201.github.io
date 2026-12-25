@@ -63,7 +63,7 @@
     renderLatestUpdates();
     renderUpcoming();
     const cards = projects.map(project => {
-      const banner = el('a', 'project-banner banner-' + project.id);
+      const banner = el('a', `project-banner banner-${project.id} theme-${project.theme}`);
       banner.href = project.page;
 
       // Banner mode artwork

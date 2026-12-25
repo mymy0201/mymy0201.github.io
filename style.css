@@ -1890,9 +1890,9 @@ a.upcoming-item:focus-visible,
   background: linear-gradient(
     90deg,
     transparent,
-    var(--yellow-glow),
-    var(--yellow),
-    var(--yellow-glow),
+    var(--grid-hover-glow, var(--yellow-glow)),
+    var(--grid-hover-accent, var(--yellow)),
+    var(--grid-hover-glow, var(--yellow-glow)),
     transparent
   );
   opacity: 0;
@@ -2244,9 +2244,17 @@ a.upcoming-item:focus-visible,
 }
 
 /* Hover effects in Grid Mode */
+/* Every project has a theme, so new cards get an accent border and glow without their own rule. */
+#banners.view-mode-grid .theme-rose { --grid-hover-accent: #e11d48; --grid-hover-glow: rgba(225, 29, 72, 0.25); }
+#banners.view-mode-grid .theme-sage { --grid-hover-accent: #84a98c; --grid-hover-glow: rgba(132, 169, 140, 0.25); }
+#banners.view-mode-grid .theme-ocean { --grid-hover-accent: #0ea5e9; --grid-hover-glow: rgba(14, 165, 233, 0.25); }
+#banners.view-mode-grid .theme-lavender { --grid-hover-accent: #a855f7; --grid-hover-glow: rgba(168, 85, 247, 0.25); }
+#banners.view-mode-grid .theme-gold { --grid-hover-accent: #d4af37; --grid-hover-glow: rgba(212, 175, 55, 0.25); }
+
 #banners.view-mode-grid .project-banner:hover {
   transform: translateY(-5px);
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7);
+  border-color: var(--grid-hover-accent, var(--yellow));
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px var(--grid-hover-glow, var(--yellow-glow));
 }
 
 #banners.view-mode-grid .project-banner:hover .grid-poster-image {
