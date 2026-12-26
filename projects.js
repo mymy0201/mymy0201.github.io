@@ -1743,5 +1743,89 @@ window.HAKO_PROJECTS = [
       ]
     ],
     "series": "Rance"
+  },
+  {
+    "id": "aoishiro-hd-remaster",
+    "page": "aoishiro-hd-remaster.html",
+    "publishedAt": "2026-12-26T17:37:40+07:00",
+    "genre": "vn",
+    "patchPlatforms": [
+      "windows"
+    ],
+    "needsOriginal": true,
+    "requires": "AOISHIRO HD REMASTER bản Steam cho Windows",
+    "downloadNote": "Tệp tải xuống chỉ chứa bản Việt hóa. Bạn cần có AOISHIRO HD REMASTER trên Steam để cài đặt.",
+    "guideNote": "Hướng dẫn cài đặt và gỡ bỏ cũng có trong tệp HUONG_DAN_BAN_VIET.txt đi kèm.",
+    "banner": "img/aoishiro-hd-remaster/cover/banner.jpg",
+    "bannerAlt": "Ảnh bìa chính thức AOISHIRO HD REMASTER trên Steam",
+    "gridImage": "img/aoishiro-hd-remaster/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/aoishiro-hd-remaster/screenshots/01.jpg",
+        "caption": "Cô bé say ngủ dưới ánh trăng"
+      },
+      {
+        "src": "img/aoishiro-hd-remaster/screenshots/02.jpg",
+        "caption": "Màn hình tiêu đề tiếng Việt"
+      },
+      {
+        "src": "img/aoishiro-hd-remaster/screenshots/03.jpg",
+        "caption": "Syouko và các thành viên câu lạc bộ trên xe buýt"
+      },
+      {
+        "src": "img/aoishiro-hd-remaster/screenshots/04.jpg",
+        "caption": "Từ điển trong game đã Việt hóa"
+      }
+    ],
+    "artworkSource": "https://www.steamgriddb.com/game/5397457",
+    "artworkCredit": "Steam (qua SteamGridDB) · AOISHIRO HD REMASTER",
+    "title": "AOISHIRO HD REMASTER",
+    "japanese": "アオイシロ",
+    "category": "VISUAL NOVEL",
+    "theme": "ocean",
+    "developer": "SUCCESS",
+    "platform": "Windows (Steam)",
+    "engine": "Unity",
+    "scriptLength": "32.294 ô thoại (903 tệp kịch bản), 407 mục từ điển",
+    "releaseFormat": "Bản Việt hóa cho Windows, giải nén vào thư mục game (.ZIP)",
+    "age": "",
+    "description": "Nghỉ hè, Osanai Syouko, trưởng câu lạc bộ kiếm đạo trường nữ sinh Seijou, cùng cả nhóm tới chùa Sakimori ở vùng biển Unasaka để tập huấn. Nơi đây còn lưu truyền câu chuyện về Đảo Quỷ, thần Rồng và nàng công chúa đã đánh đổi cả sinh mệnh. Rồi một đêm trăng, Syouko gặp một cô bé say ngủ, đẹp đến mức chẳng giống con người. Câu chuyện rẽ thành nhiều tuyến với 56 kết cục.",
+    "note": "Tiếng Việt và tiếng Anh dùng chung file lưu. Bản dịch chưa qua vòng rà soát cuối. Trong các đoạn phim, tên nhân viên và diễn viên lồng tiếng giữ nguyên chữ Nhật; một vài khung hình còn vết mờ ở chỗ chữ cũ.",
+    "version": "1.0",
+    "releaseNotes": "Việt hóa toàn bộ 32.294 ô thoại của các tuyến truyện và truyện phụ, 407 mục từ điển, 110 ảnh giao diện và 9 đoạn phim. Chữ hiển thị đủ dấu tiếng Việt và ngắt dòng theo từ.",
+    "sourceLabel": "Steam · AOISHIRO HD REMASTER",
+    "sourceUrl": "https://store.steampowered.com/app/2097750/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa 1.0 (Google Drive)",
+        "size": "746 MB",
+        "url": "https://drive.google.com/file/d/1sFXL8vo0wTMzCpITXN3rGEEb8KL-QfU2/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "26/12/2026 — Phát hành bản Việt hóa v1.0",
+        "items": [
+          "Việt hóa toàn bộ kịch bản, gồm các tuyến truyện và truyện phụ.",
+          "Việt hóa từ điển, menu, cài đặt, album, sơ đồ nhánh, tên kết cục và hướng dẫn mini game.",
+          "Việt hóa phim mở đầu, 6 phim kết thúc và 2 phim giới thiệu."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cài AOISHIRO HD REMASTER từ Steam và chừa khoảng 1,6 GB dung lượng trống. Tắt game trước khi cài. Không cần cài thêm phần mềm nào khác."
+      },
+      {
+        "title": "Cài bản Việt hóa",
+        "text": "Mở thư mục game bằng Manage > Browse local files trên Steam. Giải nén toàn bộ tệp ZIP vào thư mục có AOISHIRO_HD_REMASTER.exe, đồng ý ghi đè khi được hỏi, rồi mở game như bình thường. Ngôn ngữ có thể đổi ở màn hình tiêu đề."
+      },
+      {
+        "title": "Gỡ cài đặt",
+        "text": "Tắt game, chép hai tệp .json trong thư mục BAN_VIET_file_goc vào AOISHIRO_HD_REMASTER_Data và đồng ý ghi đè. Cũng có thể dùng Properties > Installed Files > Verify integrity of game files trên Steam."
+      }
+    ],
+    "series": "Aoishiro"
   }
 ];
