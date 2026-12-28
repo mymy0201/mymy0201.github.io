@@ -1827,5 +1827,97 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Aoishiro"
+  },
+  {
+    "id": "muv-luv-alternative",
+    "page": "muv-luv-alternative.html",
+    "publishedAt": "2026-12-28T11:03:43+07:00",
+    "genre": "vn",
+    "patchPlatforms": [
+      "windows"
+    ],
+    "needsOriginal": true,
+    "requires": "Muv-Luv Alternative bản Steam cho Windows",
+    "downloadNote": "Tệp tải xuống chỉ chứa bản Việt hóa. Bạn cần có Muv-Luv Alternative trên Steam để cài đặt.",
+    "guideNote": "Hướng dẫn cài đặt và gỡ bỏ cũng có trong tệp HUONG_DAN.txt đi kèm.",
+    "banner": "img/muv-luv-alternative/cover/banner.jpg",
+    "bannerAlt": "Ảnh bìa chính thức Muv-Luv Alternative trên Steam",
+    "gridImage": "img/muv-luv-alternative/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/muv-luv-alternative/screenshots/01.jpg",
+        "caption": "Tiểu đội 207B sau kỳ diễn tập trên đảo"
+      },
+      {
+        "src": "img/muv-luv-alternative/screenshots/02.jpg",
+        "caption": "Trận giao chiến của các Chiến Thuật Cơ trong đêm"
+      },
+      {
+        "src": "img/muv-luv-alternative/screenshots/03.jpg",
+        "caption": "Cô Yuuko nói về cuộc diễn tập XM3"
+      },
+      {
+        "src": "img/muv-luv-alternative/screenshots/04.jpg",
+        "caption": "Sơ đồ tổ BETA đã Việt hóa trong buổi giảng của Đại úy Isumi"
+      }
+    ],
+    "artworkSource": "https://store.steampowered.com/app/802890/",
+    "artworkCredit": "Steam · Muv-Luv Alternative",
+    "title": "Muv-Luv Alternative",
+    "japanese": "マブラヴ オルタネイティヴ",
+    "category": "VISUAL NOVEL",
+    "theme": "ocean",
+    "developer": "âge / aNCHOR Inc.",
+    "platform": "Windows (Steam)",
+    "engine": "rUGP (AGES 7.0)",
+    "scriptLength": "53.637 dòng kịch bản",
+    "releaseFormat": "Bản Việt hóa cho Windows, có trình cài đặt (.ZIP)",
+    "age": "",
+    "description": "Phần kết của bộ ba Muv-Luv, tiếp nối Muv-Luv Unlimited. Shirogane Takeru tỉnh dậy và nhận ra mình lại ở ngày 22/10/2001, trong thế giới mà nhân loại đang bị BETA, giống loài ngoài hành tinh, dồn tới bờ diệt vong. Lần này cậu vẫn còn ký ức của lần trước. Quyết không để kết cục cũ lặp lại, Takeru trở về tiểu đội huấn luyện 207 và cùng cô Yuuko tìm cách hoàn thành kế hoạch Alternative IV.",
+    "note": "Đây là phần cuối của câu chuyện, nên chơi Muv-Luv (gồm Extra và Unlimited) trước. Trò chơi có cảnh bạo lực và nội dung dành cho người trưởng thành. Chữ trong 3 phim mở màn, một số ít hình nền và hình trong Album vẫn là tiếng Anh. Bản Việt hóa cũng hỗ trợ Director's Cut 2.15 (18+, không bắt buộc); gói tải xuống không chứa Director's Cut.",
+    "version": "1.0.1",
+    "releaseNotes": "Việt hóa toàn bộ 53.637 dòng kịch bản và vẽ lại chữ trên 1.599 hình như menu, thẻ chương, bản đồ, màn hình buồng lái và sơ đồ. Chữ hiển thị đủ dấu tiếng Việt và ngắt dòng theo từ.",
+    "sourceLabel": "Steam · Muv-Luv Alternative",
+    "sourceUrl": "https://store.steampowered.com/app/802890/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa 1.0.1 (Google Drive)",
+        "size": "217 MB",
+        "url": "https://drive.google.com/file/d/1089p_GunQXcH2mQjB3CNNe_wFv5I5AcD/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "28/12/2026 — Phát hành bản Việt hóa v1.0.1",
+        "items": [
+          "Việt hóa toàn bộ kịch bản, các lựa chọn, tên chương và danh sách cuối phim.",
+          "Việt hóa menu, cài đặt, lưu/tải cùng chữ trên bản đồ, sơ đồ và màn hình trong game.",
+          "Hỗ trợ cả bản Steam và Director's Cut 2.15."
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần Muv-Luv Alternative bản Steam đã cài trên máy, Windows 10 hoặc 11 và khoảng 400 MB dung lượng trống. Tắt game trước khi cài. Không cần cài thêm phần mềm nào khác."
+      },
+      {
+        "title": "Cài bản Việt hóa",
+        "text": "Giải nén toàn bộ tệp ZIP ra một thư mục bất kỳ rồi mở CaiDat.bat. Chọn 1 (bản Steam) hoặc 2 (Director's Cut) và đợi thông báo “ĐÃ CÀI XONG”. Nếu Windows hiện cảnh báo, chọn More info > Run anyway."
+      },
+      {
+        "title": "Mở game bằng tiếng Việt",
+        "text": "Mở Steam và đăng nhập, rồi chạy Muv-Luv_Alternative16_VN.exe trong thư mục game. Nút Play của Steam vẫn mở bản tiếng Anh. Trong phần cài đặt của game, chọn Tiếng Việt cho cả ngôn ngữ chữ và ngôn ngữ hình ảnh. Hai bản dùng chung dữ liệu lưu và thành tựu Steam."
+      },
+      {
+        "title": "Director's Cut (18+, không bắt buộc)",
+        "text": "Bạn cần có sẵn MuvLuvAlternative_DirectorsCut.exe (bản 2.15) và đặt tệp này trong thư mục game hoặc Downloads trước khi chọn 2. Nếu game đã cài Director's Cut thì không cần tệp này. Muốn đổi bản, chạy lại CaiDat.bat."
+      },
+      {
+        "title": "Gỡ cài đặt",
+        "text": "Mở lại CaiDat.bat và chọn 3. Trình cài đặt không sửa tệp gốc của game."
+      }
+    ],
+    "series": "Muv-Luv"
   }
 ];
