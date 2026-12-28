@@ -678,7 +678,7 @@ window.HAKO_PROJECTS = [
     "id": "amayui",
     "page": "amayui-castle-meister.html",
     "publishedAt": "2026-12-02T12:35:48+07:00",
-    "updatedAt": "2026-12-06T18:10:22+07:00",
+    "updatedAt": "2026-12-29T03:50:06+07:00",
     "genre": "tactics",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
@@ -722,9 +722,16 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Theo chân Avaro Lucrel, một thợ kiến tạo bán tiên (Technomancer) lang thang tìm kiếm cơ hội mở xưởng riêng. Trong một lần khảo sát di tích cổ, cậu đánh thức Fia — cô gái mất trí nhớ tự nhận mình là Nữ thần có khả năng di chuyển cả pháo đài cổ Guarakuna. Cả hai lập giao ước cùng du hành về thánh địa phương Bắc, kết hợp xây dựng pháo đài di động, khám phá hầm ngục, chế tác trang bị và chiến đấu chiến thuật theo lượt.",
     "note": "Bản vá phát hành miễn phí. Trò chơi có nội dung 18+.",
-    "version": "1.0",
-    "releaseNotes": "Bản phát hành v1.0 Việt hóa kịch bản và hình ảnh giao diện, kèm cẩm nang công lược theo sơ đồ (PDF).",
+    "version": "1.01",
+    "releaseNotes": "Bản v1.01 cập nhật bản dịch kịch bản và khôi phục các hình ảnh giao diện đã được vẽ lại nhưng bị thiếu trong bản vá trước. Gói tải xuống có kèm cẩm nang công lược theo sơ đồ (PDF).",
     "changelog": [
+      {
+        "title": "Bản vá v1.01",
+        "items": [
+          "Cập nhật bản dịch tiếng Việt của kịch bản.",
+          "Khôi phục các hình ảnh giao diện đã vẽ lại bị thiếu trong bản vá trước."
+        ]
+      },
       {
         "title": "Hotfix 06/12/2026",
         "items": [
@@ -736,8 +743,8 @@ window.HAKO_PROJECTS = [
     "sourceUrl": "https://vndb.org/v20418",
     "downloads": [
       {
-        "label": "Tải bản vá tiếng Việt v1.0 (Google Drive)",
-        "size": "24 MB",
+        "label": "Tải bản vá tiếng Việt v1.01 (Google Drive)",
+        "size": "25,5 MB",
         "url": "https://drive.google.com/file/d/1t4u-94zsLL4djORdPFnl8pXA6jNV-bDf/view?usp=sharing"
       }
     ],
