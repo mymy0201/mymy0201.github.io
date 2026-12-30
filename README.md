@@ -1,6 +1,6 @@
 # Haniho — static project site
 
-The homepage is a searchable catalog of game projects with filters for genre, platform, release type and series. Filters are kept in the URL (for example `?genre=vn`), so a filtered list can be shared. Each project has its own page, following the supplied theme: charcoal navigation, yellow accents and download section, white content, and a gray information sidebar.
+The homepage is a searchable catalog of game projects with filters for genre, platform, release type and series. Filters are kept in the URL (for example `?genre=vn`), so a filtered list can be shared. The catalog shows 20 projects per page (`PAGE_SIZE` in `app.js`); later pages use `?page=2`. Each project has its own page, following the supplied theme: charcoal navigation, yellow accents and download section, white content, and a gray information sidebar.
 
 ## Files
 

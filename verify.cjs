@@ -17,7 +17,7 @@ class Element {
 }
 const flatten = node => [node, ...node.children.flatMap(flatten)];
 function render(id, search = '') {
-  const roots = id ? { 'main': new Element('main'), '#project-list': new Element('div'), '#download-list': new Element('div'), '#project-guide-content': new Element('div'), '#screenshot-list': new Element('div'), '#image-viewer': new Element('dialog'), '#viewer-image': new Element('img'), '#viewer-caption': new Element('p'), '#viewer-count': new Element('span'), '#viewer-close': new Element('button'), '#viewer-prev': new Element('button'), '#viewer-next': new Element('button') } : { '#banners': new Element('main'), '#catalog-controls': new Element('section'), '#latest-updates': new Element('section'), '#upcoming': new Element('section') };
+  const roots = id ? { 'main': new Element('main'), '#project-list': new Element('div'), '#download-list': new Element('div'), '#project-guide-content': new Element('div'), '#screenshot-list': new Element('div'), '#image-viewer': new Element('dialog'), '#viewer-image': new Element('img'), '#viewer-caption': new Element('p'), '#viewer-count': new Element('span'), '#viewer-close': new Element('button'), '#viewer-prev': new Element('button'), '#viewer-next': new Element('button') } : { '#banners': new Element('main'), '#catalog-controls': new Element('section'), '#latest-updates': new Element('section'), '#catalog-pages': new Element('nav'), '#upcoming': new Element('section') };
   const location = { search, pathname: '/', hash: '' };
   const context = { window: {}, URL, URLSearchParams, location, history: { replaceState(state, title, url) { location.search = url.slice(1); } }, document: { body: { dataset: { project: id } }, createElement: tag => new Element(tag), querySelector: selector => roots[selector] || null } };
   vm.createContext(context);
@@ -35,7 +35,9 @@ const byUpdate = [...all].sort((a, b) => changed(b) - changed(a));
 const shownIn = page => page.roots['#banners'].children.filter(card => !card.hidden).map(card => card.href);
 const control = (page, test) => flatten(page.roots['#catalog-controls']).find(test);
 const chip = (page, label) => control(page, node => node.className === 'chip' && node.textContent === label);
-assert.deepEqual(shownIn(home), pages(byUpdate));
+const PAGE_SIZE = 20;
+const firstPage = list => list.slice(0, PAGE_SIZE);
+assert.deepEqual(shownIn(home), firstPage(pages(byUpdate)));
 
 for (const project of all) {
   assert(['tactics', 'rpg', 'wuxia', 'vn', 'action'].includes(project.genre), project.id);
@@ -72,7 +74,7 @@ assert.deepEqual(shownIn(home), pages(byUpdate.filter(project => project.genre =
 const resetButton = control(home, node => node.className === 'catalog-reset');
 assert.equal(resetButton.hidden, false);
 resetButton.events.click();
-assert.equal(shownIn(home).length, all.length);
+assert.equal(shownIn(home).length, Math.min(all.length, PAGE_SIZE));
 assert.equal(resetButton.hidden, true);
 
 // Only series with several projects get a chip.
@@ -95,10 +97,33 @@ find('');
 const sortBox = control(home, node => node.className === 'catalog-sort');
 const oldest = pages([...all].sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt)));
 sortBox.value = 'oldest'; sortBox.events.change();
-assert.deepEqual(shownIn(home), oldest);
+assert.deepEqual(shownIn(home), firstPage(oldest));
 const shared = render(undefined, '?series=Rance&type=patch&sort=oldest');
 assert.deepEqual(shownIn(shared), oldest.filter(page => all.some(project => project.page === page && project.series === 'Rance' && project.needsOriginal)));
-assert.equal(shownIn(render(undefined, '?genre=unknown&sort=toString')).length, all.length);
+assert.equal(shownIn(render(undefined, '?genre=unknown&sort=toString')).length, Math.min(all.length, PAGE_SIZE));
+
+// Pagination: every project appears exactly once, and the page is kept in the URL.
+const pageCount = Math.ceil(all.length / PAGE_SIZE);
+const pagesOf = page => page.roots['#catalog-pages'];
+const pageButton = (page, label) => pagesOf(page).children.find(node => node.textContent === label);
+const paged = render();
+assert.equal(pagesOf(paged).hidden, pageCount < 2);
+const seen = [];
+for (let number = 1; number <= pageCount; number += 1) {
+  assert.deepEqual(shownIn(paged), pages(byUpdate).slice((number - 1) * PAGE_SIZE, number * PAGE_SIZE));
+  assert.deepEqual(shownIn(render(undefined, `?page=${number}`)), shownIn(paged));
+  assert.equal(pageButton(paged, String(number))['aria-current'], 'page');
+  assert.equal(pageButton(paged, '← Trước').disabled, number === 1);
+  assert.equal(pageButton(paged, 'Tiếp →').disabled, number === pageCount);
+  seen.push(...shownIn(paged));
+  if (number < pageCount) { pageButton(paged, 'Tiếp →').events.click(); assert.equal(paged.context.location.search, `?page=${number + 1}`); }
+}
+assert.equal(new Set(seen).size, all.length);
+chip(paged, 'Visual novel').events.click();
+assert.equal(paged.context.location.search, '?genre=vn');
+assert.equal(pagesOf(paged).hidden, true);
+assert.deepEqual(shownIn(render(undefined, '?page=999')), pages(byUpdate).slice((pageCount - 1) * PAGE_SIZE));
+for (const bad of ['0', '-1', 'x', '1.5']) assert.deepEqual(shownIn(render(undefined, `?page=${bad}`)), firstPage(pages(byUpdate)));
 console.log('PASS: catalog data, search, filter chips, sorting and shareable URLs.');
 const homepage = fs.readFileSync('index.html','utf8');
 assert(!homepage.includes('id="downloads"'));

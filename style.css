@@ -1377,6 +1377,53 @@ a.upcoming-item:focus-visible,
   }
 }
 
+/* Page buttons below the gallery */
+.catalog-pages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: min(100% - 36px, 1180px);
+  margin: 0 auto;
+  padding-block: 8px 28px;
+}
+
+.catalog-pages[hidden] { display: none; }
+
+.page-button {
+  min-width: 42px;
+  min-height: 42px;
+  padding: 8px 14px;
+  color: #eee;
+  background: #252629;
+  border: 1px solid #777;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.page-button:hover:not(:disabled) { border-color: var(--yellow); }
+
+.page-button:focus-visible {
+  outline: 2px solid #ffeb82;
+  outline-offset: 2px;
+}
+
+.page-button[aria-current="page"] {
+  color: #1a1a1a;
+  background: var(--yellow);
+  border-color: var(--yellow);
+  font-weight: 600;
+}
+
+.page-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.catalog-count:focus { outline: none; }
+
 /* Card status and compatibility */
 .banner-status {
   display: inline-block;

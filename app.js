@@ -31,6 +31,7 @@
   const TYPES = { ready: 'Chơi ngay', patch: 'Cần game gốc' };
   const SORTS = { updated: 'Mới cập nhật', newest: 'Ngày đăng: Mới nhất', oldest: 'Ngày đăng: Cũ nhất', title: 'Tên A–Z' };
   const BADGE_DAYS = 14;
+  const PAGE_SIZE = 20;
   const typeOf = project => project.needsOriginal ? 'patch' : 'ready';
   const lastChange = project => Date.parse(project.updatedAt || project.publishedAt);
   // Ignore case, Vietnamese accents and full-width variants when searching.
@@ -687,6 +688,8 @@
       const value = params.get(name) || '';
       state[name] = Object.hasOwn(options, value) ? value : '';
     });
+    // Pages past the end are clamped when rendering.
+    state.page = /^[1-9]\d{0,3}$/.test(params.get('page') || '') ? Number(params.get('page')) : 1;
 
     /* ── Controls ── */
     const search = el('input', 'catalog-search');
@@ -734,6 +737,7 @@
 
     const count = el('p', 'catalog-count');
     count.setAttribute('role', 'status');
+    count.setAttribute('tabindex', '-1');
     const reset = el('button', 'catalog-reset', 'Xóa bộ lọc');
     reset.type = 'button';
     const bar = el('div', 'catalog-bar');
@@ -750,7 +754,11 @@
       oldest: (a, b) => Date.parse(a.project.publishedAt) - Date.parse(b.project.publishedAt),
       title: (a, b) => a.project.title.localeCompare(b.project.title, 'vi', { numeric: true })
     };
-    const applySort = () => gallery.replaceChildren(...[...cards].sort(compare[state.sort]).map(card => card.banner));
+    let ordered = cards;
+    const applySort = () => {
+      ordered = [...cards].sort(compare[state.sort]);
+      gallery.replaceChildren(...ordered.map(card => card.banner));
+    };
 
     const saveUrl = () => {
       if (typeof history === 'undefined' || typeof location === 'undefined') return;
@@ -758,30 +766,62 @@
       if (state.q.trim()) next.set('q', state.q.trim());
       groups.forEach(({ name }) => { if (state[name]) next.set(name, state[name]); });
       if (state.sort !== 'updated') next.set('sort', state.sort);
+      if (state.page > 1) next.set('page', state.page);
       const query = next.toString();
       try { history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash); } catch {}
     };
 
+    /* ── Page buttons below the gallery ── */
+    const pager = document.querySelector('#catalog-pages');
+    const goTo = page => {
+      state.page = page;
+      render();
+      saveUrl();
+      if (typeof controls.scrollIntoView === 'function') controls.scrollIntoView({ block: 'start' });
+      if (typeof count.focus === 'function') count.focus({ preventScroll: true });
+    };
+    const renderPages = pageCount => {
+      if (!pager) return;
+      pager.hidden = pageCount < 2;
+      const pageButton = (text, page, label) => {
+        const button = el('button', 'page-button', text);
+        button.type = 'button';
+        button.setAttribute('aria-label', label);
+        button.disabled = page < 1 || page > pageCount;
+        button.addEventListener('click', () => goTo(page));
+        return button;
+      };
+      const numbers = Array.from({ length: pageCount }, (_, index) => {
+        const button = pageButton(String(index + 1), index + 1, `Trang ${index + 1}`);
+        if (index + 1 === state.page) button.setAttribute('aria-current', 'page');
+        return button;
+      });
+      pager.replaceChildren(pageButton('← Trước', state.page - 1, 'Trang trước'), ...numbers, pageButton('Tiếp →', state.page + 1, 'Trang tiếp theo'));
+    };
+
     const render = () => {
       const words = searchable(state.q).split(/\s+/).filter(Boolean);
-      let shown = 0;
-      cards.forEach(({ project, banner, text }) => {
-        const visible = words.every(word => text.includes(word)) &&
-          groups.every(({ name, keysOf }) => !state[name] || keysOf(project).includes(state[name]));
-        banner.hidden = !visible;
-        if (visible) shown += 1;
-      });
+      const matches = ordered.filter(({ project, text }) => words.every(word => text.includes(word)) &&
+        groups.every(({ name, keysOf }) => !state[name] || keysOf(project).includes(state[name])));
+      const shown = matches.length;
+      const pageCount = Math.max(1, Math.ceil(shown / PAGE_SIZE));
+      state.page = Math.min(state.page, pageCount);
+      const onPage = new Set(matches.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE));
+      cards.forEach(card => { card.banner.hidden = !onPage.has(card); });
+      renderPages(pageCount);
       chips.forEach(({ chip, name, value }) => chip.setAttribute('aria-pressed', String(state[name] === value)));
       const active = groups.filter(({ name }) => state[name]).length;
       toggle.textContent = active ? `Bộ lọc (${active})` : 'Bộ lọc';
       reset.hidden = !active && !words.length;
-      // Keep results at the top of the page while filtering.
-      if (latest) latest.hidden = !reset.hidden;
-      count.textContent = shown === cards.length ? `${shown} dự án`
-        : shown ? `${shown} / ${cards.length} dự án`
+      // Keep results at the top of the page while filtering or on later pages.
+      if (latest) latest.hidden = !reset.hidden || state.page > 1;
+      const pageNote = pageCount > 1 ? ` · Trang ${state.page}/${pageCount}` : '';
+      count.textContent = shown === cards.length ? `${shown} dự án${pageNote}`
+        : shown ? `${shown} / ${cards.length} dự án${pageNote}`
         : 'Không tìm thấy dự án phù hợp. Hãy thử từ khóa khác hoặc xóa bộ lọc.';
     };
-    const update = () => { render(); saveUrl(); };
+    // A new search, filter or sort order starts again from the first page.
+    const update = () => { state.page = 1; render(); saveUrl(); };
 
     /* ── Events ── */
     // On phones the chips are collapsed behind this button; wider screens always show them.
@@ -793,7 +833,7 @@
     setOpen(open);
     toggle.addEventListener('click', () => { open = !open; setOpen(open); });
     search.addEventListener('input', () => { state.q = search.value; update(); });
-    sort.addEventListener('change', () => { state.sort = sort.value; applySort(); saveUrl(); });
+    sort.addEventListener('change', () => { state.sort = sort.value; applySort(); update(); });
     reset.addEventListener('click', () => {
       state.q = search.value = '';
       groups.forEach(({ name }) => { state[name] = ''; });

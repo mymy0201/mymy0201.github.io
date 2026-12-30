@@ -1926,5 +1926,84 @@ window.HAKO_PROJECTS = [
       }
     ],
     "series": "Muv-Luv"
+  },
+  {
+    "id": "daiteikoku",
+    "page": "daiteikoku.html",
+    "publishedAt": "2026-12-30T07:50:42+07:00",
+    "genre": "tactics",
+    "patchPlatforms": ["windows"],
+    "needsOriginal": true,
+    "requires": "Game gốc tiếng Nhật v1.00",
+    "downloadNote": "Tệp tải xuống chỉ chứa bản vá. Bạn cần có bản game Daiteikoku tiếng Nhật hợp lệ để cài đặt.",
+    "guideNote": "Đọc thêm tệp DOC_TRUOC.txt đi kèm bản vá.",
+    "banner": "img/daiteikoku/cover/banner.jpg",
+    "bannerAlt": "Ảnh màn hình tựa Daiteikoku của AliceSoft",
+    "gridImage": "img/daiteikoku/cover/poster.jpg",
+    "screenshots": [
+      {
+        "src": "img/daiteikoku/screenshots/01.jpg",
+        "caption": "Màn hình tựa game"
+      },
+      {
+        "src": "img/daiteikoku/screenshots/02.jpg",
+        "caption": "Bản đồ tinh vực"
+      },
+      {
+        "src": "img/daiteikoku/screenshots/03.jpg",
+        "caption": "Đối thoại với Sara Britain"
+      },
+      {
+        "src": "img/daiteikoku/screenshots/04.jpg",
+        "caption": "Chọn đô đốc tham chiến"
+      }
+    ],
+    "artworkSource": "https://www.alicesoft.com/daiteikoku/",
+    "artworkCredit": "AliceSoft · Daiteikoku",
+    "title": "Daiteikoku",
+    "japanese": "大帝国",
+    "category": "STRATEGY",
+    "theme": "rose",
+    "developer": "AliceSoft",
+    "platform": "Windows",
+    "engine": "System 4",
+    "scriptLength": "135.309 dòng thoại và dẫn truyện",
+    "releaseFormat": "Bản vá tiếng Việt cho Windows, cần game gốc tiếng Nhật v1.00 (gói ZIP)",
+    "age": "18+",
+    "description": "Game chiến thuật lấy bối cảnh đại chiến giữa các cường quốc trong vũ trụ. Trong vai Tư lệnh Hải quân Togo Takeshi của Nhật Bản, người chơi chiêu mộ đô đốc, đóng tàu, phát triển kỹ thuật và chỉ huy hạm đội tranh giành từng tinh vực. Cốt truyện rẽ nhánh theo các quốc gia, đồng minh và lựa chọn của bạn.",
+    "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên. Bản vá không đọc được save của bản tiếng Nhật, nên bạn cần bắt đầu game mới. Chữ tiếng Anh có sẵn trong hình gốc được giữ nguyên; phim mở đầu và một vài chi tiết trang trí vẫn là tiếng Nhật.",
+    "version": "1.0",
+    "releaseNotes": "Việt hóa toàn bộ 135.309 dòng thoại và dẫn truyện, cùng tên nhân vật, tàu, kỹ năng, công trình, tinh vực, menu và thông báo. Vẽ lại chữ trên giao diện, bản đồ sao, danh sách nhạc, danh sách ê-kíp cuối game và phụ đề phim kết. Phông chữ có đủ dấu tiếng Việt nằm sẵn trong bản vá; câu dài tự xuống dòng hoặc sang trang.",
+    "releaseCredit": "Bản dịch bởi Luna-sama, phụ trách kỹ thuật: Nguyen Pham",
+    "sourceLabel": "AliceSoft · Trang chính thức (18+)",
+    "sourceUrl": "https://www.alicesoft.com/daiteikoku/",
+    "downloads": [
+      {
+        "label": "Tải bản Việt hóa 1.0 (Google Drive)",
+        "size": "408 MB",
+        "url": "https://drive.google.com/file/d/1ka1opWcXIJjpzJfQ_3IlArUhATwHG0AH/view?usp=sharing"
+      }
+    ],
+    "installation": [
+      {
+        "title": "Yêu cầu cài đặt",
+        "text": "Cần Daiteikoku bản tiếng Nhật v1.00, Windows 10 hoặc 11 và khoảng 3,5 GB dung lượng trống để sao lưu và ghi tệp tạm. Trình cài đặt kiểm tra tệp game; nếu tệp cần vá không phải bản gốc thì dừng lại và không thay đổi gì."
+      },
+      {
+        "title": "Cài bản vá",
+        "text": "Tắt game, rồi giải nén cả thư mục bản vá vào thư mục chứa Daiteikoku.exe. Chạy Cai_dat.bat và đợi thông báo “Hoàn tất!”. Nếu giải nén ở nơi khác, trình cài đặt sẽ hỏi vị trí thư mục game. Các tệp gốc được sao lưu vào VietHoa_backup. Nếu Windows SmartScreen cảnh báo, chọn More info > Run anyway."
+      },
+      {
+        "title": "Mở game bằng locale tiếng Nhật",
+        "text": "Giống như bản gốc, game cần locale tiếng Nhật: chạy bằng Locale Emulator (Run in Japanese) hoặc đặt system locale của Windows là Japanese. Nếu không, game sẽ báo lỗi không đọc được tệp 大帝国.ain.",
+        "url": "https://github.com/xupefei/Locale-Emulator/releases",
+        "linkLabel": "Tải Locale Emulator ↗"
+      },
+      {
+        "title": "Gỡ cài đặt",
+        "text": "Chạy Go_cai_dat.bat để khôi phục các tệp gốc từ VietHoa_backup. Save tiếng Nhật tìm thấy khi cài được chép sẵn vào VietHoa_backup\\SaveData."
+      }
+    ],
+    "series": "Dai"
   }
 ];
