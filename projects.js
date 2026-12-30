@@ -1970,7 +1970,7 @@ window.HAKO_PROJECTS = [
     "scriptLength": "135.309 dòng thoại và dẫn truyện",
     "releaseFormat": "Bản vá tiếng Việt cho Windows, cần game gốc tiếng Nhật v1.00 (gói ZIP)",
     "age": "18+",
-    "description": "Game chiến thuật lấy bối cảnh đại chiến giữa các cường quốc trong vũ trụ. Trong vai Tư lệnh Hải quân Togo Takeshi của Nhật Bản, người chơi chiêu mộ đô đốc, đóng tàu, phát triển kỹ thuật và chỉ huy hạm đội tranh giành từng tinh vực. Cốt truyện rẽ nhánh theo các quốc gia, đồng minh và lựa chọn của bạn.",
+    "description": "Game chiến thuật lấy bối cảnh đại chiến giữa các cường quốc trong vũ trụ. Trong vai Tư lệnh Hải quân Togo Tsuyoshi của Nhật Bản, người chơi chiêu mộ đô đốc, đóng tàu, phát triển kỹ thuật và chỉ huy hạm đội tranh giành từng tinh vực. Cốt truyện rẽ nhánh theo các quốc gia, đồng minh và lựa chọn của bạn.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên. Bản vá không đọc được save của bản tiếng Nhật, nên bạn cần bắt đầu game mới. Chữ tiếng Anh có sẵn trong hình gốc được giữ nguyên; phim mở đầu và một vài chi tiết trang trí vẫn là tiếng Nhật.",
     "version": "1.0",
     "releaseNotes": "Việt hóa toàn bộ 135.309 dòng thoại và dẫn truyện, cùng tên nhân vật, tàu, kỹ năng, công trình, tinh vực, menu và thông báo. Vẽ lại chữ trên giao diện, bản đồ sao, danh sách nhạc, danh sách ê-kíp cuối game và phụ đề phim kết. Phông chữ có đủ dấu tiếng Việt nằm sẵn trong bản vá; câu dài tự xuống dòng hoặc sang trang.",
