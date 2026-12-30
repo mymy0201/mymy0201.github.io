@@ -2,7 +2,7 @@
 /* "Sắp tới" on the homepage. status: "progress" (being translated) or "poll" (open for votes; keep in step with vote.html). */
 window.HAKO_UPCOMING = [
   { "title": "Rance series", "detail": "Rance IX · Rance 01", "image": "img/poll/rance-x.webp", "status": "poll" },
-  { "title": "Dai series", "detail": "Daiteikoku · Daibanchou · Daiakuji", "image": "img/poll/daiteikoku.webp", "status": "poll" },
+  { "title": "Dai series", "detail": "Daibanchou · Daiakuji", "image": "img/poll/daiteikoku.webp", "status": "poll" },
   { "title": "Baldr series", "detail": "Baldr Sky Zero 2 · Baldr Sky Zero · Baldr Sky", "image": "img/poll/baldr-heart.webp", "status": "poll" },
   { "title": "Meister series", "detail": "Amayui Labyrinth Meister · Kamidori Alchemy Meister · Himegari Dungeon Meister", "image": "img/poll/amayui-labyrinth-meister.webp", "status": "poll" },
   { "title": "ef series", "detail": "Tenshi no Nichiyoubi", "image": "img/poll/ef.webp", "status": "poll" },
