@@ -376,7 +376,7 @@ window.HAKO_PROJECTS = [
     ],
     "page": "vestaria-saga-ii-remake.html",
     "publishedAt": "2026-11-24T18:48:17+07:00",
-    "updatedAt": "2026-11-25T00:00:00+07:00",
+    "updatedAt": "2026-12-31T11:41:51+07:00",
     "genre": "tactics",
     "patchPlatforms": ["windows", "steamdeck"],
     "needsOriginal": false,
@@ -411,6 +411,18 @@ window.HAKO_PROJECTS = [
       }
     ],
     "changelog": [
+      {
+        "title": "31/12/2026",
+        "items": [
+          "Sửa lỗi crash \"Type mismatch\" khi trao đổi vật phẩm sang ô trống.",
+          "Khung chi tiết vật phẩm, vũ khí: nhãn và giá trị không còn đè lên nhau hay tràn khỏi khung.",
+          "Sửa chữ bị đè hoặc bị cắt ở túi đồ, cửa hàng, màn hình lưu/tải, mục tiêu, thiết lập, khung nhân vật, khung địa hình và màn hình chiến đấu. Tên quá dài được rút gọn khi không đủ khoảng trống.",
+          "Dịch chữ tiếng Nhật trên 32 hình: phụ đề ở màn hình tựa game (Thánh kiếm Silvanister), màn hình Game Over, danh đề cuối game, bản đồ các chương và biểu tượng trạng thái.",
+          "Dịch ba tên mục còn tiếng Nhật trong từ điển thuật ngữ.",
+          "Tên nhân vật còn tiếng Nhật trong tệp lưu từ bản cũ nay hiển thị bằng tiếng Việt.",
+          "Nếu đang chơi bản cũ, hãy tải lại bản mới và giữ nguyên thư mục Save. Tệp lưu cũ vẫn dùng được."
+        ]
+      },
       {
         "title": "25/11/2026",
         "items": [
