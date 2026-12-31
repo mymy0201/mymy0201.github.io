@@ -1113,7 +1113,7 @@ window.HAKO_PROJECTS = [
     "id": "legend-of-mortal",
     "page": "legend-of-mortal.html",
     "publishedAt": "2026-12-20T14:48:29+07:00",
-    "updatedAt": "2026-12-23T06:51:35+07:00",
+    "updatedAt": "2027-01-01T05:58:17+07:00",
     "vietnameseTitle": "Hoạt Hiệp Truyện",
     "genre": "wuxia",
     "patchPlatforms": ["windows"],
@@ -1129,15 +1129,23 @@ window.HAKO_PROJECTS = [
       },
       {
         "src": "img/legend-of-mortal/screenshots/02.jpg",
-        "caption": "Giao diện quyết đấu với Đường Thăng"
+        "caption": "Trận hỗn chiến trong chế độ Chiến dịch"
       },
       {
         "src": "img/legend-of-mortal/screenshots/03.jpg",
-        "caption": "Hành nang và sách võ công"
+        "caption": "Đối thoại cốt truyện tại Đường Môn"
       },
       {
         "src": "img/legend-of-mortal/screenshots/04.jpg",
-        "caption": "Đối thoại với Dư công tử"
+        "caption": "Bản đồ và lịch sinh hoạt ở Không Động"
+      },
+      {
+        "src": "img/legend-of-mortal/screenshots/05.jpg",
+        "caption": "Phong Vân Sử trong Giảng Kinh Đường"
+      },
+      {
+        "src": "img/legend-of-mortal/screenshots/06.jpg",
+        "caption": "Màn hình chính với logo tiếng Việt"
       }
     ],
     "artworkSource": "https://www.steamgriddb.com/game/5313217",
@@ -1153,18 +1161,29 @@ window.HAKO_PROJECTS = [
     "releaseFormat": "Bản vá Việt hóa cho Windows (.ZIP)",
     "description": "Hoạt Hiệp Truyện là game nhập vai kiếm hiệp theo chân Triệu Hoạt, một đệ tử ngoại môn của Đường Môn. Người chơi rèn luyện võ công, kết giao với các nhân vật trong giang hồ, tham gia những trận quyết đấu theo lượt và đưa ra các lựa chọn ảnh hưởng đến số phận của Triệu Hoạt cùng môn phái.",
     "note": "Bản vá yêu cầu đúng Steam build 27412509. Khi game cập nhật, hãy chờ bản Việt hóa tương thích.",
-    "version": "1.2",
-    "releaseNotes": "Bản Việt hóa 1.2 bổ sung logo và bản đồ núi Không Động bằng tiếng Việt, sửa nhiều chỗ chữ bị che, bị cắt hoặc đè lên nhau, và chuyển dấu câu trong thoại sang kiểu Việt. Bản vá dịch toàn bộ cốt truyện, lời thoại, liệt truyện, sự kiện, vật phẩm, kỹ năng, giao diện và danh đề cuối game. Bổ sung phông chữ tiếng Việt, căn chỉnh giao diện và chuyển nhiều nhãn chữ dọc sang chữ ngang. Chữ vẽ sẵn trong các hình còn lại như ấn triện, băng rôn trận đấu và huy hiệu vẫn giữ nguyên.",
+    "version": "1.3",
+    "releaseNotes": "Bản Việt hóa 1.3 biên tập lại toàn bộ cốt truyện và giao diện: sửa lời khoảng 19.800 câu truyện và 360 mục giao diện cho tự nhiên hơn, chỉnh xưng hô theo từng cảnh và đổi nhiều nhãn, tên kỹ năng khó hiểu sang tiếng Việt dễ đọc. Bản vá dịch toàn bộ cốt truyện, lời thoại, liệt truyện, sự kiện, vật phẩm, kỹ năng, giao diện và danh đề cuối game. Bổ sung phông chữ tiếng Việt, căn chỉnh giao diện và chuyển nhiều nhãn chữ dọc sang chữ ngang. Chữ vẽ sẵn trong các hình còn lại như ấn triện, băng rôn trận đấu và huy hiệu vẫn giữ nguyên.",
     "sourceLabel": "Steam · Legend of Mortal",
     "sourceUrl": "https://store.steampowered.com/app/1859910/",
     "downloads": [
       {
-        "label": "Tải Legend of Mortal Việt hóa v1.2 (Google Drive)",
-        "size": "220 MB",
-        "url": "https://drive.google.com/file/d/1NGFi_QN8IUVBPLef9yMKqFhvXFxYU-GE/view?usp=sharing"
+        "label": "Tải Legend of Mortal Việt hóa v1.3 (Google Drive)",
+        "size": "215 MB",
+        "url": "https://drive.google.com/file/d/16Kfz6B-RYDPUvUcX9UJbI5Umindo5inO/view?usp=sharing"
       }
     ],
     "changelog": [
+      {
+        "title": "01/01/2027 — Phiên bản 1.3",
+        "items": [
+          "Biên tập lại toàn bộ cốt truyện: khoảng 19.800 câu được sửa lời cho tự nhiên hơn, chỉnh xưng hô theo từng cảnh và sửa các chỗ dịch sai.",
+          "Rà lại toàn bộ chữ giao diện, sửa lời khoảng 360 mục: nhãn, mô tả vật phẩm, bí kíp, kỹ năng, kết cục, liệt truyện và lời thoại khi giao đấu.",
+          "Đổi nhãn Hán-Việt khó hiểu sang tiếng Việt dễ đọc: Khai phát → Chế tạo, Hành nang → Hành trang, Tạp vật → Đồ vặt, Hướng tâm → Đoàn kết, Độ cống hiến → Cống hiến.",
+          "Đổi tên một số kỹ năng: Bối thủy nhất chiến → Tử chiến đến cùng, Ám tiễn thương nhân → Bắn lén hại người, Thịnh khí lăng nhân → Cậy thế lấn người.",
+          "Phần truyện kể Hoạt Hiệp Truyện trong Giảng Kinh Đường giữ nguyên như bản 1.2.",
+          "Tiếp tục hỗ trợ Steam build 27412509."
+        ]
+      },
       {
         "title": "23/12/2026 — Phiên bản 1.2",
         "items": [
@@ -1202,11 +1221,11 @@ window.HAKO_PROJECTS = [
       },
       {
         "title": "Cài bản vá",
-        "text": "Giải nén gói HoatHiepTruyen_VietHoa_v1.2.zip, chép thư mục Mortal_Data vào thư mục chứa Mortal.exe và chấp nhận ghi đè. Mở game, vào Cài đặt > Ngôn ngữ và chọn Tiếng Việt. Game tự chọn Tiếng Việt nếu Windows đang dùng ngôn ngữ này."
+        "text": "Giải nén gói HoatHiepTruyen_VietHoa_v1.3.zip, chép thư mục Mortal_Data vào thư mục chứa Mortal.exe và chấp nhận ghi đè. Mở game, vào Cài đặt > Ngôn ngữ và chọn Tiếng Việt. Game tự chọn Tiếng Việt nếu Windows đang dùng ngôn ngữ này."
       },
       {
-        "title": "Cập nhật từ bản 1.0 hoặc 1.1",
-        "text": "Chép đè thư mục Mortal_Data của gói 1.2 lên thư mục game như lần cài đầu. Không cần gỡ bản cũ trước."
+        "title": "Cập nhật từ bản cũ",
+        "text": "Đang dùng bản 1.0, 1.1 hoặc 1.2: chép đè thư mục Mortal_Data của gói 1.3 lên thư mục game như lần cài đầu. Không cần gỡ bản cũ trước."
       },
       {
         "title": "Hướng dẫn lộ trình",
