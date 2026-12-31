@@ -1107,7 +1107,7 @@ window.HAKO_PROJECTS = [
         "text": "Bản lưu cũ vẫn dùng được, nhưng phần xem trước có thể hiển thị tiếng Anh cho đến khi lưu lại. Để gỡ bản vá, thoát game rồi khôi phục năm tệp đã sao lưu hoặc dùng Verify integrity of game files trên Steam. Xem README_VI.txt trong gói ZIP để biết thêm thông tin tương thích."
       }
     ],
-    "series": "The Hungry Lamb"
+    "series": "Zerocreation Games"
   },
   {
     "id": "legend-of-mortal",
@@ -1382,7 +1382,7 @@ window.HAKO_PROJECTS = [
         "text": "Bản lưu cũ vẫn dùng được. Nếu game cập nhật làm mất tiếng Việt, chạy lại “Cai dat.bat”; những câu bị thay đổi sẽ hiện tiếng Anh. Để gỡ bản vá, tắt game rồi chạy “Go cai dat.bat”. Xem “DOC TRUOC.txt” trong gói ZIP để biết thêm thông tin."
       }
     ],
-    "series": "The Weeping Swan"
+    "series": "Zerocreation Games"
   },
   {
     "id": "kuon-no-kanata",
