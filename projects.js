@@ -780,11 +780,11 @@ window.HAKO_PROJECTS = [
     "id": "sengoku-rance",
     "page": "sengoku-rance.html",
     "publishedAt": "2026-12-04T21:48:22+07:00",
-    "updatedAt": "2026-12-18T17:22:08+07:00",
+    "updatedAt": "2027-01-01T19:20:31+07:00",
     "genre": "tactics",
     "patchPlatforms": ["windows"],
     "needsOriginal": true,
-    "requires": "Bản tiếng Anh trên Steam, đã cài bản vá Kagura Games",
+    "requires": "Bản tiếng Anh trên Steam (kể cả bản cập nhật có thành tựu), đã cài bản vá Kagura Games",
     "downloadNote": "Hãy kiểm tra đúng phiên bản game trước khi cài đặt.",
     "banner": "img/sengoku-rance/cover/banner.jpg",
     "bannerAlt": "Ảnh quảng bá Sengoku Rance của AliceSoft",
@@ -818,13 +818,24 @@ window.HAKO_PROJECTS = [
     "age": "18+",
     "description": "Rance đặt chân đến vùng đất JAPAN giữa thời chiến loạn. Chiêu mộ tướng lĩnh, quản lý quân đội và tranh giành lãnh thổ trong các trận đánh theo lượt.",
     "note": "Trò chơi có nội dung người lớn. Dành cho người chơi từ 18 tuổi trở lên.",
-    "version": "v.1_Steam_Kagura",
-    "releaseNotes": "Bản vá Việt hóa toàn bộ lời thoại và lời dẫn truyện từ kịch bản tiếng Nhật gốc. Bản vá cũng Việt hóa giao diện, chữ trên các nút và bảng, lời dẫn trong phim mở đầu và danh đề cuối game, đồng thời bổ sung phông chữ có dấu tiếng Việt. Tên nhân vật giữ nguyên phiên âm. Một số chữ trang trí trên hình và tên bài nhạc giữ nguyên. Bản vá chỉ tương thích với bản tiếng Anh của Sengoku Rance trên Steam đã cài bản vá của Kagura Games.",
+    "version": "1.1",
+    "releaseNotes": "Bản Việt hóa 1.1 hiệu đính lại toàn bộ kịch bản, sửa hơn 19.000 dòng thoại và lời dẫn so với v1.0. Một gói cài đặt dùng được cho cả bản cập nhật Steam có thành tựu và phiên bản game cũ hơn. Bản vá Việt hóa toàn bộ lời thoại và lời dẫn truyện từ kịch bản tiếng Nhật gốc. Bản vá cũng Việt hóa giao diện, chữ trên các nút và bảng, lời dẫn trong phim mở đầu và danh đề cuối game, đồng thời bổ sung phông chữ có dấu tiếng Việt. Tên nhân vật giữ nguyên phiên âm. Một số chữ trang trí trên hình và tên bài nhạc giữ nguyên. Bản vá chỉ tương thích với bản tiếng Anh của Sengoku Rance trên Steam đã cài bản vá của Kagura Games.",
     "downloads": [
       {
-        "label": "Tải bản vá tiếng Việt v.1_Steam_Kagura (Google Drive)",
-        "size": "304 MB",
-        "url": "https://drive.google.com/file/d/1lXLoCqABucm4x2FC9Nm3U4_d-TALGq3q/view?usp=sharing"
+        "label": "Tải bản vá tiếng Việt v1.1 (Google Drive)",
+        "size": "314 MB",
+        "url": "https://drive.google.com/file/d/14j9rXXvo9n5iEVo8CyQE4iAmaFlngLse/view?usp=sharing"
+      }
+    ],
+    "changelog": [
+      {
+        "title": "01/01/2027 — Phiên bản 1.1",
+        "items": [
+          "Hiệu đính lại toàn bộ kịch bản: hơn 19.000 dòng thoại và lời dẫn được sửa so với v1.0.",
+          "Tiếp tục hỗ trợ bản cập nhật Steam có thành tựu. Gói 1.1 dùng chung cho cả bản này và phiên bản game cũ hơn; trình cài đặt tự nhận ra phiên bản game.",
+          "Việt hóa màn hình cảm ơn cuối game trong bản cập nhật Steam có thành tựu.",
+          "Các phần còn lại của giao diện, hình ảnh, phông chữ và hai đoạn phim giữ nguyên như v1.0."
+        ]
       }
     ],
     "installation": [
@@ -837,6 +848,10 @@ window.HAKO_PROJECTS = [
       {
         "title": "Cài bản Việt hóa",
         "text": "Sau khi cài bản vá Kagura Games, tắt game, giải nén gói ZIP Việt hóa vào thư mục game trên Steam rồi chạy Cai_dat.bat. Trình cài đặt sẽ kiểm tra các tệp game trước khi áp dụng bản Việt hóa."
+      },
+      {
+        "title": "Cập nhật từ bản Việt hóa cũ",
+        "text": "Đang dùng v1.0 hoặc v.1_Steam_Kagura: tắt game, chạy Go_cai_dat.bat của bản cũ để khôi phục tệp gốc, rồi chạy Cai_dat.bat của v1.1. Nếu trình cài đặt báo tệp không khớp, hãy dùng Steam kiểm tra lại tệp game, cài lại bản vá Kagura Games rồi chạy Cai_dat.bat lần nữa."
       }
     ],
     "series": "Rance"
